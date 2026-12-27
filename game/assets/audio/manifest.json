@@ -1,0 +1,958 @@
+{
+ "sounds": {
+  "eng_850_on": {
+   "file": "eng_850_on.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 2.4,
+   "bytes": 153644
+  },
+  "eng_850_off": {
+   "file": "eng_850_off.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 2.4,
+   "bytes": 153644
+  },
+  "eng_1200_on": {
+   "file": "eng_1200_on.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 2.4,
+   "bytes": 153644
+  },
+  "eng_1200_off": {
+   "file": "eng_1200_off.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 2.4,
+   "bytes": 153644
+  },
+  "eng_1700_on": {
+   "file": "eng_1700_on.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 2.4,
+   "bytes": 153644
+  },
+  "eng_1700_off": {
+   "file": "eng_1700_off.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 2.4,
+   "bytes": 153644
+  },
+  "eng_2300_on": {
+   "file": "eng_2300_on.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 2.4,
+   "bytes": 153644
+  },
+  "eng_2300_off": {
+   "file": "eng_2300_off.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 2.4,
+   "bytes": 153644
+  },
+  "eng_3000_on": {
+   "file": "eng_3000_on.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 2.4,
+   "bytes": 153644
+  },
+  "eng_3000_off": {
+   "file": "eng_3000_off.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 2.4,
+   "bytes": 153644
+  },
+  "eng_3800_on": {
+   "file": "eng_3800_on.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 2.4,
+   "bytes": 153644
+  },
+  "eng_3800_off": {
+   "file": "eng_3800_off.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 2.4,
+   "bytes": 153644
+  },
+  "engine_start": {
+   "file": "engine_start.mp3",
+   "loop": false,
+   "bytes": 56885
+  },
+  "engine_stop": {
+   "file": "engine_stop.mp3",
+   "loop": false,
+   "bytes": 39331
+  },
+  "turbo": {
+   "file": "turbo.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 2.0,
+   "bytes": 128044
+  },
+  "tyre_asphalt": {
+   "file": "tyre_asphalt.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 7.0,
+   "bytes": 448044
+  },
+  "road_interior": {
+   "file": "road_interior.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 8.0,
+   "bytes": 352844
+  },
+  "tyre_gravel": {
+   "file": "tyre_gravel.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 7.0,
+   "bytes": 448044
+  },
+  "tyre_cobble": {
+   "file": "tyre_cobble.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 4.0,
+   "bytes": 256044
+  },
+  "tyre_grass": {
+   "file": "tyre_grass.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 5.0,
+   "bytes": 320044
+  },
+  "skid": {
+   "file": "skid.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 0.8,
+   "bytes": 51244
+  },
+  "wind_drive": {
+   "file": "wind_drive.wav",
+   "loop": true,
+   "loopStart": 0,
+   "loopEnd": 6.0,
+   "bytes": 264644
+  },
+  "hit_light_1": {
+   "file": "hit_light_1.mp3",
+   "loop": false,
+   "bytes": 10388
+  },
+  "hit_light_2": {
+   "file": "hit_light_2.mp3",
+   "loop": false,
+   "bytes": 10388
+  },
+  "hit_light_3": {
+   "file": "hit_light_3.mp3",
+   "loop": false,
+   "bytes": 10388
+  },
+  "hit_heavy_1": {
+   "file": "hit_heavy_1.mp3",
+   "loop": false,
+   "bytes": 29718
+  },
+  "hit_heavy_2": {
+   "file": "hit_heavy_2.mp3",
+   "loop": false,
+   "bytes": 29718
+  },
+  "hit_heavy_3": {
+   "file": "hit_heavy_3.mp3",
+   "loop": false,
+   "bytes": 29718
+  },
+  "thud_1": {
+   "file": "thud_1.mp3",
+   "loop": false,
+   "bytes": 7567
+  },
+  "thud_2": {
+   "file": "thud_2.mp3",
+   "loop": false,
+   "bytes": 7567
+  },
+  "thud_3": {
+   "file": "thud_3.mp3",
+   "loop": false,
+   "bytes": 7567
+  },
+  "door_open_1": {
+   "file": "door_open_1.mp3",
+   "loop": false,
+   "bytes": 15717
+  },
+  "door_close_1": {
+   "file": "door_close_1.mp3",
+   "loop": false,
+   "bytes": 11015
+  },
+  "door_close_2": {
+   "file": "door_close_2.mp3",
+   "loop": false,
+   "bytes": 11015
+  },
+  "handbrake_on_1": {
+   "file": "handbrake_on_1.mp3",
+   "loop": false,
+   "bytes": 18538
+  },
+  "handbrake_off_1": {
+   "file": "handbrake_off_1.mp3",
+   "loop": false,
+   "bytes": 18852
+  },
+  "tick_1": {
+   "file": "tick_1.mp3",
+   "loop": false,
+   "bytes": 2865
+  },
+  "tock_1": {
+   "file": "tock_1.mp3",
+   "loop": false,
+   "bytes": 2865
+  },
+  "horn_1": {
+   "file": "horn_1.mp3",
+   "loop": false,
+   "bytes": 6730
+  },
+  "step_asphalt_1": {
+   "file": "step_asphalt_1.mp3",
+   "loop": false,
+   "bytes": 4432
+  },
+  "step_asphalt_2": {
+   "file": "step_asphalt_2.mp3",
+   "loop": false,
+   "bytes": 4432
+  },
+  "step_asphalt_3": {
+   "file": "step_asphalt_3.mp3",
+   "loop": false,
+   "bytes": 4432
+  },
+  "step_asphalt_4": {
+   "file": "step_asphalt_4.mp3",
+   "loop": false,
+   "bytes": 4432
+  },
+  "step_asphalt_5": {
+   "file": "step_asphalt_5.mp3",
+   "loop": false,
+   "bytes": 4432
+  },
+  "step_asphalt_6": {
+   "file": "step_asphalt_6.mp3",
+   "loop": false,
+   "bytes": 4432
+  },
+  "step_asphalt_7": {
+   "file": "step_asphalt_7.mp3",
+   "loop": false,
+   "bytes": 4432
+  },
+  "step_asphalt_8": {
+   "file": "step_asphalt_8.mp3",
+   "loop": false,
+   "bytes": 4432
+  },
+  "step_gravel_1": {
+   "file": "step_gravel_1.mp3",
+   "loop": false,
+   "bytes": 5999
+  },
+  "step_gravel_2": {
+   "file": "step_gravel_2.mp3",
+   "loop": false,
+   "bytes": 5999
+  },
+  "step_gravel_3": {
+   "file": "step_gravel_3.mp3",
+   "loop": false,
+   "bytes": 5999
+  },
+  "step_gravel_4": {
+   "file": "step_gravel_4.mp3",
+   "loop": false,
+   "bytes": 5999
+  },
+  "step_gravel_5": {
+   "file": "step_gravel_5.mp3",
+   "loop": false,
+   "bytes": 5999
+  },
+  "step_gravel_6": {
+   "file": "step_gravel_6.mp3",
+   "loop": false,
+   "bytes": 5999
+  },
+  "step_gravel_7": {
+   "file": "step_gravel_7.mp3",
+   "loop": false,
+   "bytes": 5999
+  },
+  "step_gravel_8": {
+   "file": "step_gravel_8.mp3",
+   "loop": false,
+   "bytes": 5999
+  },
+  "step_cobble_1": {
+   "file": "step_cobble_1.mp3",
+   "loop": false,
+   "bytes": 4746
+  },
+  "step_cobble_2": {
+   "file": "step_cobble_2.mp3",
+   "loop": false,
+   "bytes": 4746
+  },
+  "step_cobble_3": {
+   "file": "step_cobble_3.mp3",
+   "loop": false,
+   "bytes": 4746
+  },
+  "step_cobble_4": {
+   "file": "step_cobble_4.mp3",
+   "loop": false,
+   "bytes": 4746
+  },
+  "step_cobble_5": {
+   "file": "step_cobble_5.mp3",
+   "loop": false,
+   "bytes": 4746
+  },
+  "step_cobble_6": {
+   "file": "step_cobble_6.mp3",
+   "loop": false,
+   "bytes": 4746
+  },
+  "step_cobble_7": {
+   "file": "step_cobble_7.mp3",
+   "loop": false,
+   "bytes": 4746
+  },
+  "step_cobble_8": {
+   "file": "step_cobble_8.mp3",
+   "loop": false,
+   "bytes": 4746
+  },
+  "step_grass_1": {
+   "file": "step_grass_1.mp3",
+   "loop": false,
+   "bytes": 6313
+  },
+  "step_grass_2": {
+   "file": "step_grass_2.mp3",
+   "loop": false,
+   "bytes": 6313
+  },
+  "step_grass_3": {
+   "file": "step_grass_3.mp3",
+   "loop": false,
+   "bytes": 6313
+  },
+  "step_grass_4": {
+   "file": "step_grass_4.mp3",
+   "loop": false,
+   "bytes": 6313
+  },
+  "step_grass_5": {
+   "file": "step_grass_5.mp3",
+   "loop": false,
+   "bytes": 6313
+  },
+  "step_grass_6": {
+   "file": "step_grass_6.mp3",
+   "loop": false,
+   "bytes": 6313
+  },
+  "step_grass_7": {
+   "file": "step_grass_7.mp3",
+   "loop": false,
+   "bytes": 6313
+  },
+  "step_grass_8": {
+   "file": "step_grass_8.mp3",
+   "loop": false,
+   "bytes": 6313
+  },
+  "step_wood_1": {
+   "file": "step_wood_1.mp3",
+   "loop": false,
+   "bytes": 5059
+  },
+  "step_wood_2": {
+   "file": "step_wood_2.mp3",
+   "loop": false,
+   "bytes": 5059
+  },
+  "step_wood_3": {
+   "file": "step_wood_3.mp3",
+   "loop": false,
+   "bytes": 5059
+  },
+  "step_wood_4": {
+   "file": "step_wood_4.mp3",
+   "loop": false,
+   "bytes": 5059
+  },
+  "step_wood_5": {
+   "file": "step_wood_5.mp3",
+   "loop": false,
+   "bytes": 5059
+  },
+  "step_wood_6": {
+   "file": "step_wood_6.mp3",
+   "loop": false,
+   "bytes": 5059
+  },
+  "step_wood_7": {
+   "file": "step_wood_7.mp3",
+   "loop": false,
+   "bytes": 5059
+  },
+  "step_wood_8": {
+   "file": "step_wood_8.mp3",
+   "loop": false,
+   "bytes": 5059
+  },
+  "step_dirt_1": {
+   "file": "step_dirt_1.mp3",
+   "loop": false,
+   "bytes": 5059
+  },
+  "step_dirt_2": {
+   "file": "step_dirt_2.mp3",
+   "loop": false,
+   "bytes": 5059
+  },
+  "step_dirt_3": {
+   "file": "step_dirt_3.mp3",
+   "loop": false,
+   "bytes": 5059
+  },
+  "step_dirt_4": {
+   "file": "step_dirt_4.mp3",
+   "loop": false,
+   "bytes": 5059
+  },
+  "step_dirt_5": {
+   "file": "step_dirt_5.mp3",
+   "loop": false,
+   "bytes": 5059
+  },
+  "step_dirt_6": {
+   "file": "step_dirt_6.mp3",
+   "loop": false,
+   "bytes": 5059
+  },
+  "step_water_1": {
+   "file": "step_water_1.mp3",
+   "loop": false,
+   "bytes": 9761
+  },
+  "step_water_2": {
+   "file": "step_water_2.mp3",
+   "loop": false,
+   "bytes": 9761
+  },
+  "step_water_3": {
+   "file": "step_water_3.mp3",
+   "loop": false,
+   "bytes": 9761
+  },
+  "step_water_4": {
+   "file": "step_water_4.mp3",
+   "loop": false,
+   "bytes": 9761
+  },
+  "step_water_5": {
+   "file": "step_water_5.mp3",
+   "loop": false,
+   "bytes": 9761
+  },
+  "step_water_6": {
+   "file": "step_water_6.mp3",
+   "loop": false,
+   "bytes": 9761
+  },
+  "jump_1": {
+   "file": "jump_1.mp3",
+   "loop": false,
+   "bytes": 5686
+  },
+  "jump_2": {
+   "file": "jump_2.mp3",
+   "loop": false,
+   "bytes": 5686
+  },
+  "jump_3": {
+   "file": "jump_3.mp3",
+   "loop": false,
+   "bytes": 5686
+  },
+  "land_1": {
+   "file": "land_1.mp3",
+   "loop": false,
+   "bytes": 7567
+  },
+  "land_2": {
+   "file": "land_2.mp3",
+   "loop": false,
+   "bytes": 7567
+  },
+  "land_3": {
+   "file": "land_3.mp3",
+   "loop": false,
+   "bytes": 6313
+  },
+  "land_4": {
+   "file": "land_4.mp3",
+   "loop": false,
+   "bytes": 7253
+  },
+  "cloth_1": {
+   "file": "cloth_1.mp3",
+   "loop": false,
+   "bytes": 5686
+  },
+  "cloth_2": {
+   "file": "cloth_2.mp3",
+   "loop": false,
+   "bytes": 5686
+  },
+  "cloth_3": {
+   "file": "cloth_3.mp3",
+   "loop": false,
+   "bytes": 5686
+  },
+  "cloth_4": {
+   "file": "cloth_4.mp3",
+   "loop": false,
+   "bytes": 5686
+  },
+  "cloth_5": {
+   "file": "cloth_5.mp3",
+   "loop": false,
+   "bytes": 5686
+  },
+  "amb_birds": {
+   "file": "amb_birds.mp3",
+   "loop": true,
+   "loopStart": 0.5,
+   "loopEnd": 42.5,
+   "bytes": 603106
+  },
+  "amb_crickets": {
+   "file": "amb_crickets.mp3",
+   "loop": true,
+   "loopStart": 0.5,
+   "loopEnd": 40.5,
+   "bytes": 492817
+  },
+  "amb_frogs": {
+   "file": "amb_frogs.mp3",
+   "loop": true,
+   "loopStart": 0.5,
+   "loopEnd": 40.5,
+   "bytes": 492817
+  },
+  "amb_river": {
+   "file": "amb_river.mp3",
+   "loop": true,
+   "loopStart": 0.5,
+   "loopEnd": 40.5,
+   "bytes": 492817
+  },
+  "amb_forest": {
+   "file": "amb_forest.mp3",
+   "loop": true,
+   "loopStart": 0.5,
+   "loopEnd": 40.5,
+   "bytes": 492817
+  },
+  "amb_leaves": {
+   "file": "amb_leaves.mp3",
+   "loop": true,
+   "loopStart": 0.5,
+   "loopEnd": 40.5,
+   "bytes": 492817
+  },
+  "blackbird_1": {
+   "file": "blackbird_1.mp3",
+   "loop": false,
+   "bytes": 44243
+  },
+  "blackbird_2": {
+   "file": "blackbird_2.mp3",
+   "loop": false,
+   "bytes": 62424
+  },
+  "blackbird_3": {
+   "file": "blackbird_3.mp3",
+   "loop": false,
+   "bytes": 46437
+  },
+  "sparrow_1": {
+   "file": "sparrow_1.mp3",
+   "loop": false,
+   "bytes": 7880
+  },
+  "sparrow_2": {
+   "file": "sparrow_2.mp3",
+   "loop": false,
+   "bytes": 7880
+  },
+  "sparrow_3": {
+   "file": "sparrow_3.mp3",
+   "loop": false,
+   "bytes": 7880
+  },
+  "sparrow_4": {
+   "file": "sparrow_4.mp3",
+   "loop": false,
+   "bytes": 7880
+  },
+  "sparrow_5": {
+   "file": "sparrow_5.mp3",
+   "loop": false,
+   "bytes": 20106
+  },
+  "swallow_1": {
+   "file": "swallow_1.mp3",
+   "loop": false,
+   "bytes": 43929
+  },
+  "swallow_2": {
+   "file": "swallow_2.mp3",
+   "loop": false,
+   "bytes": 34525
+  },
+  "swallow_3": {
+   "file": "swallow_3.mp3",
+   "loop": false,
+   "bytes": 39227
+  },
+  "dog_1": {
+   "file": "dog_1.mp3",
+   "loop": false,
+   "bytes": 14150
+  },
+  "dog_2": {
+   "file": "dog_2.mp3",
+   "loop": false,
+   "bytes": 14150
+  },
+  "dog_3": {
+   "file": "dog_3.mp3",
+   "loop": false,
+   "bytes": 14150
+  },
+  "dog_4": {
+   "file": "dog_4.mp3",
+   "loop": false,
+   "bytes": 14150
+  },
+  "rooster_1": {
+   "file": "rooster_1.mp3",
+   "loop": false,
+   "bytes": 28256
+  },
+  "rooster_2": {
+   "file": "rooster_2.mp3",
+   "loop": false,
+   "bytes": 27315
+  },
+  "bell_1": {
+   "file": "bell_1.mp3",
+   "loop": false,
+   "bytes": 92412
+  },
+  "stork_1": {
+   "file": "stork_1.mp3",
+   "loop": false,
+   "bytes": 52706
+  },
+  "stork_2": {
+   "file": "stork_2.mp3",
+   "loop": false,
+   "bytes": 60857
+  },
+  "tractor": {
+   "file": "tractor.mp3",
+   "loop": true,
+   "loopStart": 0.5,
+   "loopEnd": 20.5,
+   "bytes": 168480
+  },
+  "gate_open_1": {
+   "file": "gate_open_1.mp3",
+   "loop": false,
+   "bytes": 46437
+  },
+  "gate_close_1": {
+   "file": "gate_close_1.mp3",
+   "loop": false,
+   "bytes": 51139
+  }
+ },
+ "groups": {
+  "hit_light": [
+   "hit_light_1",
+   "hit_light_2",
+   "hit_light_3"
+  ],
+  "hit_heavy": [
+   "hit_heavy_1",
+   "hit_heavy_2",
+   "hit_heavy_3"
+  ],
+  "thud": [
+   "thud_1",
+   "thud_2",
+   "thud_3"
+  ],
+  "door_open": [
+   "door_open_1"
+  ],
+  "door_close": [
+   "door_close_1",
+   "door_close_2"
+  ],
+  "handbrake_on": [
+   "handbrake_on_1"
+  ],
+  "handbrake_off": [
+   "handbrake_off_1"
+  ],
+  "tick": [
+   "tick_1"
+  ],
+  "tock": [
+   "tock_1"
+  ],
+  "horn": [
+   "horn_1"
+  ],
+  "step_asphalt": [
+   "step_asphalt_1",
+   "step_asphalt_2",
+   "step_asphalt_3",
+   "step_asphalt_4",
+   "step_asphalt_5",
+   "step_asphalt_6",
+   "step_asphalt_7",
+   "step_asphalt_8"
+  ],
+  "step_gravel": [
+   "step_gravel_1",
+   "step_gravel_2",
+   "step_gravel_3",
+   "step_gravel_4",
+   "step_gravel_5",
+   "step_gravel_6",
+   "step_gravel_7",
+   "step_gravel_8"
+  ],
+  "step_cobble": [
+   "step_cobble_1",
+   "step_cobble_2",
+   "step_cobble_3",
+   "step_cobble_4",
+   "step_cobble_5",
+   "step_cobble_6",
+   "step_cobble_7",
+   "step_cobble_8"
+  ],
+  "step_grass": [
+   "step_grass_1",
+   "step_grass_2",
+   "step_grass_3",
+   "step_grass_4",
+   "step_grass_5",
+   "step_grass_6",
+   "step_grass_7",
+   "step_grass_8"
+  ],
+  "step_wood": [
+   "step_wood_1",
+   "step_wood_2",
+   "step_wood_3",
+   "step_wood_4",
+   "step_wood_5",
+   "step_wood_6",
+   "step_wood_7",
+   "step_wood_8"
+  ],
+  "step_dirt": [
+   "step_dirt_1",
+   "step_dirt_2",
+   "step_dirt_3",
+   "step_dirt_4",
+   "step_dirt_5",
+   "step_dirt_6"
+  ],
+  "step_water": [
+   "step_water_1",
+   "step_water_2",
+   "step_water_3",
+   "step_water_4",
+   "step_water_5",
+   "step_water_6"
+  ],
+  "jump": [
+   "jump_1",
+   "jump_2",
+   "jump_3"
+  ],
+  "land": [
+   "land_1",
+   "land_2",
+   "land_3",
+   "land_4"
+  ],
+  "cloth": [
+   "cloth_1",
+   "cloth_2",
+   "cloth_3",
+   "cloth_4",
+   "cloth_5"
+  ],
+  "blackbird": [
+   "blackbird_1",
+   "blackbird_2",
+   "blackbird_3"
+  ],
+  "sparrow": [
+   "sparrow_1",
+   "sparrow_2",
+   "sparrow_3",
+   "sparrow_4",
+   "sparrow_5"
+  ],
+  "swallow": [
+   "swallow_1",
+   "swallow_2",
+   "swallow_3"
+  ],
+  "dog": [
+   "dog_1",
+   "dog_2",
+   "dog_3",
+   "dog_4"
+  ],
+  "rooster": [
+   "rooster_1",
+   "rooster_2"
+  ],
+  "bell": [
+   "bell_1"
+  ],
+  "stork": [
+   "stork_1",
+   "stork_2"
+  ],
+  "gate_open": [
+   "gate_open_1"
+  ],
+  "gate_close": [
+   "gate_close_1"
+  ]
+ },
+ "engineBands": [
+  850.0,
+  1200.0,
+  1700.0,
+  2300.0,
+  3000.0,
+  3800.0
+ ],
+ "engineLoops": [
+  850,
+  1200,
+  1700,
+  2300,
+  3000,
+  3800
+ ],
+ "mix": {
+  "engine": {
+   "exterior": 0.66,
+   "interior": 0.45,
+   "startGain": 0.48,
+   "idleRpm": 850,
+   "maxRpm": 4500,
+   "rpmGain": [
+    0.74,
+    0.26
+   ],
+   "extLowpass": 9000,
+   "intLowpass": 2400,
+   "intBoomHz": 95,
+   "intBoomDb": 6,
+   "turbo": 0.085
+  },
+  "tyre": {
+   "gain": {
+    "asphalt": 0.5,
+    "cobble": 0.75,
+    "gravel": 0.8,
+    "grass": 0.55,
+    "dirt": 0.55,
+    "wood": 0.6,
+    "water": 0.6
+   },
+   "loop": {
+    "asphalt": "tyre_asphalt",
+    "cobble": "tyre_cobble",
+    "gravel": "tyre_gravel",
+    "grass": "tyre_grass",
+    "dirt": "tyre_gravel",
+    "wood": "tyre_cobble",
+    "water": "tyre_grass"
+   },
+   "refSpeed": 14,
+   "interiorScale": 0.5,
+   "interiorRoad": 0.42
+  },
+  "wind": {
+   "gain": 0.55,
+   "refSpeed": 28,
+   "interiorScale": 0.45
+  },
+  "skid": {
+   "gain": 0.6,
+   "threshold": 0.18
+  },
+  "amb": {
+   "birds": 0.3,
+   "crickets": 0.2,
+   "frogs": 0.55,
+   "river": 0.75,
+   "riverRange": 90,
+   "forest": 0.55,
+   "leaves": 0.22,
+   "interiorScale": 0.22,
+   "engineDuck": 0.6
+  }
+ }
+}

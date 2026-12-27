@@ -1,0 +1,17 @@
+.venv/
+data/raw/
+node_modules/
+docs/ref/
+*.blend1
+.DS_Store
+__pycache__/
+.ruff_cache/
+.claude/
+dist/
+data/build/
+data/survey_src/
+docs/PRZEKAZANIE*.md
+docs/POSTEP.md
+docs/BRIEF.md
+docs/PODOLE10.md
+docs/REFERENCES.md

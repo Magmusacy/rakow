@@ -1,0 +1,5005 @@
+{
+ "zone": "zaulki_zachod",
+ "remove": [
+  "osm428422494"
+ ],
+ "clear_fences": [
+  [
+   [
+    -262,
+    -118
+   ],
+   [
+    -292,
+    -155
+   ],
+   [
+    -306,
+    -178
+   ],
+   [
+    -300,
+    -184
+   ],
+   [
+    -286,
+    -164
+   ],
+   [
+    -256,
+    -125
+   ]
+  ],
+  [
+   [
+    -300,
+    -184
+   ],
+   [
+    -306,
+    -178
+   ],
+   [
+    -296,
+    -162
+   ],
+   [
+    -280,
+    -150
+   ],
+   [
+    -276,
+    -156
+   ],
+   [
+    -290,
+    -170
+   ]
+  ],
+  [
+   [
+    -715,
+    779
+   ],
+   [
+    -765,
+    785
+   ],
+   [
+    -765,
+    797
+   ],
+   [
+    -715,
+    792
+   ]
+  ],
+  [
+   [
+    -372,
+    -270
+   ],
+   [
+    -403,
+    -275
+   ],
+   [
+    -436,
+    -320
+   ],
+   [
+    -420,
+    -350
+   ],
+   [
+    -375,
+    -325
+   ]
+  ]
+ ],
+ "clear_poles": [
+  [
+   [
+    -268,
+    -138
+   ],
+   [
+    -283,
+    -157
+   ]
+  ],
+  [
+   [
+    -384,
+    -295
+   ],
+   [
+    -402,
+    -326
+   ]
+  ],
+  [
+   [
+    -389,
+    -289
+   ],
+   [
+    -410,
+    -322
+   ]
+  ],
+  [
+   [
+    -372,
+    -294
+   ],
+   [
+    -390,
+    -328
+   ]
+  ]
+ ],
+ "clear_plants": [
+  [
+   [
+    -300,
+    -150
+   ],
+   [
+    -322,
+    -172
+   ],
+   [
+    -312,
+    -180
+   ],
+   [
+    -292,
+    -158
+   ]
+  ]
+ ],
+ "buildings": [
+  {
+   "id": "zz_5061",
+   "replaces": [
+    "260416_2.0115.5061_BUD"
+   ],
+   "note": "parterowy, bialo-szary tynk, ciemna blachodachowka, 2 okna polaciowe",
+   "ring": [
+    [
+     -267.4,
+     -144.9
+    ],
+    [
+     -276.4,
+     -155.5
+    ],
+    [
+     -269.5,
+     -161.4
+    ],
+    [
+     -260.5,
+     -150.8
+    ]
+   ],
+   "ground": 10.4,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -267.4,
+       -144.9
+      ],
+      [
+       -276.4,
+       -155.5
+      ],
+      [
+       -269.5,
+       -161.4
+      ],
+      [
+       -260.5,
+       -150.8
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 13.9,
+     "ridge": 15.55,
+     "over": 0.6,
+     "over_gable": 0.75,
+     "mat": "roof_gloss",
+     "col": "#3a2f2c",
+     "gutter": "#3a2a24",
+     "fascia": "#3a2a24"
+    }
+   ],
+   "wall": {
+    "col": "#d8d6d0",
+    "mat": "plaster_old"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.14,
+       "z": 11.82,
+       "w": 1.46,
+       "h": 1.52,
+       "frame": "#efeee9",
+       "panes": [
+        3,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 6.8,
+       "z": 11.92,
+       "w": 1.43,
+       "h": 1.44,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 11.33,
+       "z": 11.96,
+       "w": 1.38,
+       "h": 1.39,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ],
+     "bands": [
+      {
+       "u0": 8.77,
+       "u1": 13.91,
+       "z0": 10.95,
+       "z1": 13.9,
+       "col": "#b4b0a8",
+       "mat": "plaster_old",
+       "d": 0.012
+      }
+     ],
+     "items": [
+      {
+       "t": "number",
+       "u": 12.75,
+       "z": 12.8,
+       "col": "#e8e8e4"
+      },
+      {
+       "t": "downpipe",
+       "u": 0.1,
+       "z": 10.4,
+       "col": "#3a2a24"
+      }
+     ]
+    },
+    "1": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 11.9,
+       "w": 1.1,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 6.4,
+       "z": 11.9,
+       "w": 1.1,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "2": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.5,
+       "z": 11.9,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "door",
+       "u": 9.0,
+       "z": 10.5,
+       "w": 1.0,
+       "h": 2.1,
+       "col": "#6a3e28",
+       "steps": 0
+      }
+     ]
+    },
+    "3": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 11.9,
+       "w": 1.1,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 7.0,
+       "z": 11.9,
+       "w": 1.1,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 0.55,
+    "col": "#6a4238",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": -267.9,
+     "n": -150.12,
+     "top": 16.1,
+     "w": 0.45,
+     "d": 0.45,
+     "mat": "brick_red"
+    }
+   ],
+   "skylights": [
+    {
+     "x": -268.25,
+     "n": -148.37,
+     "w": 0.8,
+     "h": 0.7
+    },
+    {
+     "x": -270.66,
+     "n": -151.84,
+     "w": 0.8,
+     "h": 0.7
+    }
+   ]
+  },
+  {
+   "id": "zz_5062",
+   "replaces": [
+    "260416_2.0115.5062_BUD"
+   ],
+   "note": "zolty dom 29A: szczyt z dwoma balkonami, czesc srodkowa z lukarna, oszklona weranda na lewo",
+   "ring": [
+    [
+     -254.6,
+     -129.0
+    ],
+    [
+     -261.4,
+     -137.7
+    ],
+    [
+     -253.6,
+     -143.7
+    ],
+    [
+     -246.8,
+     -135.0
+    ]
+   ],
+   "ground": 9.8,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -259.03,
+       -134.67
+      ],
+      [
+       -261.4,
+       -137.7
+      ],
+      [
+       -254.31,
+       -143.24
+      ],
+      [
+       -251.94,
+       -140.22
+      ]
+     ],
+     "model": "gable_v",
+     "eave": 13.45,
+     "ridge": 17.2,
+     "over": 0.55,
+     "over_gable": 0.55,
+     "mat": "roof_satin",
+     "col": "#3b2a24",
+     "fascia": "#4a2c20",
+     "gutter": "#4a2c20"
+    },
+    {
+     "poly": [
+      [
+       -256.51,
+       -131.44
+      ],
+      [
+       -259.03,
+       -134.67
+      ],
+      [
+       -251.31,
+       -140.71
+      ],
+      [
+       -248.79,
+       -137.48
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 13.5,
+     "ridge": 15.8,
+     "over": 0.35,
+     "over_gable": 0.0,
+     "mat": "roof_satin",
+     "col": "#3b2a24",
+     "gutter": "#4a2c20"
+    },
+    {
+     "poly": [
+      [
+       -254.6,
+       -129.0
+      ],
+      [
+       -256.51,
+       -131.44
+      ],
+      [
+       -248.79,
+       -137.48
+      ],
+      [
+       -246.88,
+       -135.04
+      ]
+     ],
+     "model": "shed",
+     "eave": 13.55,
+     "ridge": 14.35,
+     "over": 0.65,
+     "over_gable": 0.6,
+     "mat": "roof_metal",
+     "col": "#4a2e22",
+     "high": 2,
+     "fascia": "#6a3a28",
+     "soffit": "#7a4430"
+    }
+   ],
+   "wall": {
+    "col": "#e2cc62",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 9.1,
+       "z": 10.86,
+       "w": 1.8,
+       "h": 1.6,
+       "frame": "#4a2c22",
+       "panes": [
+        3,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 9.05,
+       "z": 13.45,
+       "w": 1.65,
+       "h": 1.15,
+       "frame": "#4a2c22",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 5.65,
+       "z": 11.42,
+       "w": 1.25,
+       "h": 1.05,
+       "frame": "#4a2c22",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 1.6,
+       "z": 11.95,
+       "w": 2.7,
+       "h": 1.15,
+       "frame": "#e8e8e4",
+       "panes": [
+        6,
+        2
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 1.45,
+       "z": 10.25,
+       "w": 1.0,
+       "h": 1.1,
+       "frame": "#4a2c22",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "door",
+       "u": 3.6,
+       "z": 10.25,
+       "w": 0.9,
+       "h": 2.0,
+       "col": "#7a3a22",
+       "steps": 0
+      },
+      {
+       "t": "window",
+       "u": 9.2,
+       "z": 9.95,
+       "w": 1.2,
+       "h": 0.45,
+       "frame": "#4a2c22",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 5.6,
+       "z": 9.95,
+       "w": 0.9,
+       "h": 0.45,
+       "frame": "#4a2c22",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      }
+     ],
+     "balconies": [
+      {
+       "u0": 7.25,
+       "u1": 11.1,
+       "z": 10.65,
+       "d": 0.95,
+       "rail": "wrought",
+       "rail_col": "#22222a",
+       "rail_h": 1.05,
+       "slab": "#8a5a40"
+      },
+      {
+       "u0": 7.3,
+       "u1": 11.05,
+       "z": 13.15,
+       "d": 0.85,
+       "rail": "wrought",
+       "rail_col": "#22222a",
+       "rail_h": 1.0,
+       "slab": "#8a5a40"
+      },
+      {
+       "u0": 0.15,
+       "u1": 3.05,
+       "z": 11.75,
+       "d": 0.7,
+       "rail": "wrought",
+       "rail_col": "#22222a",
+       "rail_h": 0.95,
+       "slab": "#8a5a40"
+      }
+     ],
+     "items": [
+      {
+       "t": "number",
+       "u": 4.1,
+       "z": 12.2,
+       "col": "#e8e8e4"
+      },
+      {
+       "t": "downpipe",
+       "u": 7.1,
+       "z": 9.8,
+       "col": "#4a2c20"
+      },
+      {
+       "t": "downpipe",
+       "u": 3.2,
+       "z": 9.8,
+       "col": "#4a2c20"
+      }
+     ]
+    },
+    "1": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 11.3,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 6.6,
+       "z": 11.3,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "2": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 11.3,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 8.0,
+       "z": 11.3,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "3": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 11.3,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 7.0,
+       "z": 11.3,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 0.65,
+    "col": "#6e4a38",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": -256.55,
+     "n": -136.36,
+     "top": 16.6,
+     "w": 0.45,
+     "d": 0.45,
+     "mat": "brick_red",
+     "col": "#6a3a30"
+    }
+   ],
+   "dormers": [
+    {
+     "x": -257.07,
+     "n": -134.11,
+     "w": 1.9,
+     "h": 1.15,
+     "model": "shed",
+     "col": "#e8d68a",
+     "face": 0
+    }
+   ],
+   "pv": [
+    {
+     "poly": [
+      [
+       -258.77,
+       -135.64
+      ],
+      [
+       -259.45,
+       -136.5
+      ],
+      [
+       -254.17,
+       -140.63
+      ],
+      [
+       -253.49,
+       -139.76
+      ]
+     ]
+    }
+   ],
+   "extras": [
+    {
+     "t": "stairs",
+     "poly": [
+      [
+       -257.74,
+       -130.42
+      ],
+      [
+       -258.48,
+       -131.36
+      ],
+      [
+       -257.22,
+       -132.35
+      ],
+      [
+       -256.48,
+       -131.4
+      ]
+     ],
+     "z0": 9.3,
+     "z1": 10.25,
+     "col": "#d8d6d0",
+     "mat": "concrete"
+    }
+   ]
+  },
+  {
+   "id": "zz_5057",
+   "replaces": [
+    "260416_2.0115.5057_BUD"
+   ],
+   "note": "bialy parterowy z wysokimi scianami, okienka strychu, dach kopertowy z ciemnej blachy",
+   "ring": [
+    [
+     -297.1,
+     -179.7
+    ],
+    [
+     -302.5,
+     -187.7
+    ],
+    [
+     -294.3,
+     -193.2
+    ],
+    [
+     -288.9,
+     -185.2
+    ]
+   ],
+   "ground": 11.95,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -297.1,
+       -179.7
+      ],
+      [
+       -302.5,
+       -187.7
+      ],
+      [
+       -294.3,
+       -193.2
+      ],
+      [
+       -288.9,
+       -185.2
+      ]
+     ],
+     "model": "hip",
+     "eave": 16.2,
+     "ridge": 18.4,
+     "over": 0.35,
+     "over_gable": 0.3,
+     "mat": "roof_corrugated",
+     "col": "#4a4a4e",
+     "gutter": "#b8bcc0"
+    }
+   ],
+   "wall": {
+    "col": "#c6c6c1",
+    "mat": "plaster_old"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.15,
+       "z": 13.48,
+       "w": 1.28,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 6.96,
+       "z": 13.54,
+       "w": 1.2,
+       "h": 1.32,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 2.15,
+       "z": 15.52,
+       "w": 0.8,
+       "h": 0.36,
+       "frame": "#3a3a3c",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 7.03,
+       "z": 15.57,
+       "w": 0.82,
+       "h": 0.39,
+       "frame": "#3a3a3c",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      }
+     ],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 0.3,
+       "z": 11.9,
+       "col": "#8a9094"
+      },
+      {
+       "t": "downpipe",
+       "u": 8.8,
+       "z": 11.9,
+       "col": "#d9d9d6"
+      }
+     ]
+    },
+    "1": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 13.5,
+       "w": 1.1,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 7.0,
+       "z": 13.5,
+       "w": 1.1,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "2": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "door",
+       "u": 1.0,
+       "z": 12.5,
+       "w": 1.0,
+       "h": 2.1,
+       "col": "#6a3e28",
+       "steps": 0
+      },
+      {
+       "t": "window",
+       "u": 6.0,
+       "z": 13.5,
+       "w": 1.1,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 0.62,
+    "col": "#e6e6e3",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": -297.49,
+     "n": -183.14,
+     "top": 17.95,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick",
+     "col": "#8a7468"
+    }
+   ],
+   "extras": [
+    {
+     "t": "carport",
+     "poly": [
+      [
+       -292.82,
+       -178.73
+      ],
+      [
+       -294.61,
+       -181.38
+      ],
+      [
+       -292.13,
+       -183.06
+      ],
+      [
+       -290.34,
+       -180.4
+      ]
+     ],
+     "z0": 11.6,
+     "z1": 13.6,
+     "col": "#33415a",
+     "mat": "roof_metal"
+    }
+   ]
+  },
+  {
+   "id": "zz_5168",
+   "replaces": [
+    "260416_2.0115.5168_BUD"
+   ],
+   "note": "bialy z czerwonobrazowym dachem, balkon na szczycie SW",
+   "ring": [
+    [
+     -287.5,
+     -167.6
+    ],
+    [
+     -279.7,
+     -173.8
+    ],
+    [
+     -272.9,
+     -165.0
+    ],
+    [
+     -280.7,
+     -158.8
+    ]
+   ],
+   "ground": 11.3,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -287.5,
+       -167.6
+      ],
+      [
+       -279.7,
+       -173.8
+      ],
+      [
+       -272.9,
+       -165.0
+      ],
+      [
+       -280.7,
+       -158.8
+      ]
+     ],
+     "model": "gable_v",
+     "eave": 15.8,
+     "ridge": 19.1,
+     "over": 0.55,
+     "over_gable": 0.7,
+     "mat": "roof_satin",
+     "col": "#6e352c",
+     "fascia": "#4a2a22",
+     "gutter": "#4a2a22"
+    }
+   ],
+   "wall": {
+    "col": "#ebe9e2",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.9,
+       "z": 14.95,
+       "w": 1.55,
+       "h": 1.8,
+       "frame": "#4a2c22",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "blinds",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 6.8,
+       "z": 15.6,
+       "w": 1.15,
+       "h": 1.05,
+       "frame": "#4a2c22",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 2.6,
+       "z": 12.2,
+       "w": 1.1,
+       "h": 1.1,
+       "frame": "#4a2c22",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 7.0,
+       "z": 12.2,
+       "w": 1.1,
+       "h": 1.1,
+       "frame": "#4a2c22",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ],
+     "balconies": [
+      {
+       "u0": 1.6,
+       "u1": 8.4,
+       "z": 14.75,
+       "d": 0.9,
+       "rail": "wrought",
+       "rail_col": "#d8d8d4",
+       "rail_h": 1.05,
+       "slab": "#a85a40"
+      }
+     ],
+     "items": [
+      {
+       "t": "dish",
+       "u": 8.9,
+       "z": 15.3
+      },
+      {
+       "t": "downpipe",
+       "u": 0.15,
+       "z": 11.3,
+       "col": "#4a2a22"
+      }
+     ]
+    },
+    "3": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.2,
+       "z": 12.7,
+       "w": 1.0,
+       "h": 1.65,
+       "frame": "#4a2c22",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 5.1,
+       "z": 12.75,
+       "w": 0.8,
+       "h": 1.65,
+       "frame": "#4a2c22",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 8.5,
+       "z": 12.75,
+       "w": 1.3,
+       "h": 1.65,
+       "frame": "#4a2c22",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 11.55,
+       "w": 1.0,
+       "h": 0.5,
+       "frame": "#4a2c22",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 8.5,
+       "z": 11.55,
+       "w": 1.0,
+       "h": 0.5,
+       "frame": "#4a2c22",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      }
+     ],
+     "balconies": [
+      {
+       "u0": 0.0,
+       "u1": 2.6,
+       "z": 12.6,
+       "d": 0.9,
+       "rail": "wrought",
+       "rail_col": "#22222a",
+       "rail_h": 1.0,
+       "slab": "#a85a40"
+      }
+     ],
+     "items": [
+      {
+       "t": "number",
+       "u": 10.3,
+       "z": 13.4,
+       "col": "#3a3a3a"
+      },
+      {
+       "t": "downpipe",
+       "u": 10.95,
+       "z": 11.3,
+       "col": "#4a2a22"
+      }
+     ]
+    },
+    "1": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 13.0,
+       "w": 1.1,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 7.5,
+       "z": 13.0,
+       "w": 1.1,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "2": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 5.0,
+       "z": 13.0,
+       "w": 1.1,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 5.0,
+       "z": 16.0,
+       "w": 1.2,
+       "h": 1.2,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 0.5,
+    "col": "#b8b4aa",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": -279.4,
+     "n": -164.8,
+     "top": 19.8,
+     "w": 0.55,
+     "d": 0.55,
+     "mat": "brick",
+     "col": "#c9bfa8"
+    }
+   ],
+   "dormers": [
+    {
+     "x": -283.17,
+     "n": -163.96,
+     "w": 1.8,
+     "h": 1.1,
+     "model": "shed",
+     "col": "#ebe9e2",
+     "face": 3
+    }
+   ]
+  },
+  {
+   "id": "zz_5167",
+   "replaces": [
+    "260416_2.0115.5167_BUD",
+    "260416_2.0115.5086_BUD"
+   ],
+   "note": "niski seledynowy dom, eternit",
+   "ring": [
+    [
+     -243.4,
+     -115.4
+    ],
+    [
+     -253.7,
+     -128.7
+    ],
+    [
+     -249.5,
+     -131.9
+    ],
+    [
+     -239.3,
+     -118.6
+    ]
+   ],
+   "ground": 8.6,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -243.4,
+       -115.4
+      ],
+      [
+       -253.7,
+       -128.7
+      ],
+      [
+       -249.5,
+       -131.9
+      ],
+      [
+       -239.3,
+       -118.6
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 11.05,
+     "ridge": 12.45,
+     "over": 0.45,
+     "over_gable": 0.25,
+     "mat": "roof_corrugated",
+     "col": "#6e6c6a",
+     "gutter": "#c8ccc8"
+    }
+   ],
+   "wall": {
+    "col": "#bfdca4",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.6,
+       "z": 9.45,
+       "w": 1.5,
+       "h": 1.05,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 10.4,
+       "z": 9.75,
+       "w": 0.95,
+       "h": 1.05,
+       "frame": "#efeee9",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "door",
+       "u": 12.4,
+       "z": 8.75,
+       "w": 0.95,
+       "h": 2.0,
+       "col": "#6a3428",
+       "steps": 0
+      }
+     ],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 13.3,
+       "z": 8.7,
+       "col": "#c8ccc8"
+      }
+     ]
+    },
+    "1": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.6,
+       "z": 9.6,
+       "w": 0.9,
+       "h": 1.0,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "3": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.6,
+       "z": 9.6,
+       "w": 0.9,
+       "h": 1.0,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 0.35,
+    "col": "#8a8880",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": -246.89,
+     "n": -123.83,
+     "top": 13.35,
+     "w": 0.45,
+     "d": 0.45,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "zz_2794_1",
+   "replaces": [
+    "260416_2.0018.2794.1_BUD"
+   ],
+   "note": "zolty parterowy z eternitem, przybudowka z brazowym oknem od poludnia",
+   "ring": [
+    [
+     -307.5,
+     568.4
+    ],
+    [
+     -296,
+     565.7
+    ],
+    [
+     -296.7,
+     562.8
+    ],
+    [
+     -294.1,
+     562.2
+    ],
+    [
+     -292,
+     571.2
+    ],
+    [
+     -302.8,
+     573.7
+    ],
+    [
+     -302.5,
+     575
+    ],
+    [
+     -305.8,
+     575.7
+    ]
+   ],
+   "ground": 6.4,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -307.5,
+       568.4
+      ],
+      [
+       -294.5,
+       565.4
+      ],
+      [
+       -292.9,
+       572.2
+      ],
+      [
+       -305.9,
+       575.2
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 9.7,
+     "ridge": 12.3,
+     "over": 0.35,
+     "over_gable": 0.2,
+     "mat": "roof_corrugated",
+     "col": "#8a867e",
+     "gutter": "#b9bcba"
+    },
+    {
+     "poly": [
+      [
+       -296.7,
+       562.8
+      ],
+      [
+       -294.1,
+       562.2
+      ],
+      [
+       -293.1,
+       566.5
+      ],
+      [
+       -295.7,
+       567.1
+      ]
+     ],
+     "model": "shed",
+     "eave": 9.15,
+     "ridge": 9.55,
+     "over": 0.35,
+     "over_gable": 0.3,
+     "mat": "roof_corrugated",
+     "col": "#8a867e",
+     "high": 2,
+     "gutter": "#b9bcba"
+    }
+   ],
+   "wall": {
+    "col": "#efe29a",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.85,
+       "z": 7.75,
+       "w": 1.1,
+       "h": 1.33,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 10.1,
+       "z": 7.79,
+       "w": 1.27,
+       "h": 1.27,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "1": {
+     "src": "guess",
+     "ops": [],
+     "wall": {
+      "col": "#d8b050",
+      "mat": "plaster"
+     }
+    },
+    "2": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.45,
+       "z": 7.55,
+       "w": 1.7,
+       "h": 1.3,
+       "frame": "#8a4a2a",
+       "panes": [
+        3,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 0.1,
+       "z": 6.4,
+       "col": "#b9bcba"
+      }
+     ],
+     "wall": {
+      "col": "#dcb84e",
+      "mat": "plaster"
+     }
+    },
+    "3": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "door",
+       "u": 1.3,
+       "z": 6.6,
+       "w": 0.95,
+       "h": 2.0,
+       "col": "#6a3428",
+       "steps": 0
+      },
+      {
+       "t": "window",
+       "u": 2.35,
+       "z": 7.6,
+       "w": 0.6,
+       "h": 1.05,
+       "frame": "#5a3424",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 5.85,
+       "z": 7.65,
+       "w": 0.95,
+       "h": 1.15,
+       "frame": "#5a3424",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 6.1,
+       "z": 9.65,
+       "w": 1.0,
+       "h": 1.3,
+       "frame": "#3a2418",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 5.9,
+       "z": 11.2,
+       "w": 0.22,
+       "h": 0.25,
+       "frame": "#3a2a20",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      }
+     ],
+     "canopies": [
+      {
+       "u0": 0.3,
+       "u1": 2.8,
+       "z": 8.75,
+       "d": 0.8,
+       "col": "#8a867e",
+       "mat": "roof_corrugated"
+      }
+     ],
+     "wall": {
+      "col": "#d9ae50",
+      "mat": "plaster_old"
+     }
+    },
+    "4": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 7.7,
+       "w": 1.1,
+       "h": 1.2,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 7.5,
+       "z": 7.7,
+       "w": 1.1,
+       "h": 1.2,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "7": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.5,
+       "z": 7.7,
+       "w": 1.0,
+       "h": 1.2,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ],
+     "wall": {
+      "col": "#d9ae50",
+      "mat": "plaster_old"
+     }
+    }
+   },
+   "plinth": {
+    "h": 0.3,
+    "col": "#a8a294",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": -293.0,
+     "n": 569.4,
+     "top": 12.7,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "plaster",
+     "col": "#d9ae50"
+    }
+   ]
+  },
+  {
+   "id": "zz_2794_2",
+   "replaces": [
+    "260416_2.0018.2794.2_BUD"
+   ],
+   "note": "zolty dom z poddaszem, brazowa blachodachowka, loggia w lukarnie, schody do wejscia",
+   "ring": [
+    [
+     -292.9,
+     579.4
+    ],
+    [
+     -287.4,
+     587.4
+    ],
+    [
+     -295.2,
+     592.9
+    ],
+    [
+     -300.8,
+     584.9
+    ]
+   ],
+   "ground": 6.6,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -292.9,
+       579.4
+      ],
+      [
+       -287.4,
+       587.4
+      ],
+      [
+       -295.2,
+       592.9
+      ],
+      [
+       -300.8,
+       584.9
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 12.0,
+     "ridge": 17.0,
+     "over": 0.55,
+     "over_gable": 0.65,
+     "mat": "roof_gloss",
+     "col": "#4e342a",
+     "fascia": "#a8622a",
+     "soffit": "#b87a38",
+     "gutter": "#4a3028"
+    },
+    {
+     "poly": [
+      [
+       -291.6,
+       581.3
+      ],
+      [
+       -288.71,
+       585.5
+      ],
+      [
+       -290.52,
+       586.74
+      ],
+      [
+       -293.41,
+       582.54
+      ]
+     ],
+     "model": "shed",
+     "eave": 13.4,
+     "ridge": 13.9,
+     "over": 0.55,
+     "over_gable": 0.1,
+     "mat": "roof_gloss",
+     "col": "#4e342a",
+     "high": 2,
+     "fascia": "#a8622a",
+     "soffit": "#b87a38"
+    }
+   ],
+   "wall": {
+    "col": "#f0c95c",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.65,
+       "z": 9.19,
+       "w": 1.47,
+       "h": 1.42,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "door",
+       "u": 5.75,
+       "z": 8.27,
+       "w": 0.9,
+       "h": 2.1,
+       "col": "#4a2a20",
+       "steps": 0
+      },
+      {
+       "t": "window",
+       "u": 8.15,
+       "z": 9.2,
+       "w": 1.31,
+       "h": 1.41,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "door",
+       "u": 3.7,
+       "z": 11.15,
+       "w": 1.6,
+       "h": 2.0,
+       "col": "#e8e8e4",
+       "steps": 0,
+       "glass": true
+      },
+      {
+       "t": "window",
+       "u": 6.2,
+       "z": 11.95,
+       "w": 1.7,
+       "h": 1.2,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ],
+     "balconies": [
+      {
+       "u0": 2.3,
+       "u1": 7.3,
+       "z": 11.1,
+       "d": 0.55,
+       "rail": "wrought",
+       "rail_col": "#22222a",
+       "rail_h": 1.0,
+       "slab": "#d8c878",
+       "roof": false
+      }
+     ],
+     "items": [
+      {
+       "t": "lamp",
+       "u": 5.7,
+       "z": 10.55
+      },
+      {
+       "t": "vent",
+       "u": 5.75,
+       "z": 10.75
+      }
+     ]
+    },
+    "3": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 9.3,
+       "w": 0.6,
+       "h": 1.2,
+       "frame": "#efeee9",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 4.8,
+       "z": 13.0,
+       "w": 0.6,
+       "h": 0.8,
+       "frame": "#efeee9",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ],
+     "items": [
+      {
+       "t": "dish",
+       "u": 5.7,
+       "z": 12.0
+      },
+      {
+       "t": "downpipe",
+       "u": 9.55,
+       "z": 6.6,
+       "col": "#4a3028"
+      }
+     ],
+     "canopies": [
+      {
+       "u0": 4.6,
+       "u1": 8.0,
+       "z": 11.0,
+       "d": 0.8,
+       "col": "#3a4a6a",
+       "mat": "roof_metal"
+      }
+     ],
+     "wall": {
+      "col": "#f4eecb",
+      "mat": "plaster"
+     }
+    },
+    "1": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 9.3,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 13.0,
+       "w": 1.1,
+       "h": 1.1,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "2": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.5,
+       "z": 9.3,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 6.5,
+       "z": 9.3,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 1.5,
+    "col": "#cdb46a",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": -293.86,
+     "n": 586.13,
+     "top": 17.9,
+     "w": 0.6,
+     "d": 0.5,
+     "mat": "brick",
+     "col": "#5a3a2c"
+    }
+   ],
+   "extras": [
+    {
+     "t": "stairs",
+     "poly": [
+      [
+       -291.26,
+       579.49
+      ],
+      [
+       -288.88,
+       582.95
+      ],
+      [
+       -289.95,
+       583.69
+      ],
+      [
+       -292.33,
+       580.22
+      ]
+     ],
+     "z0": 6.6,
+     "z1": 8.27,
+     "col": "#a8786a",
+     "mat": "concrete"
+    },
+    {
+     "t": "terrace",
+     "poly": [
+      [
+       -289.0,
+       582.78
+      ],
+      [
+       -287.98,
+       584.27
+      ],
+      [
+       -289.05,
+       585.0
+      ],
+      [
+       -290.07,
+       583.52
+      ]
+     ],
+     "z0": 6.6,
+     "z1": 8.27,
+     "col": "#c8b8a0",
+     "mat": "concrete"
+    }
+   ]
+  },
+  {
+   "id": "zz_2812",
+   "replaces": [
+    "260416_2.0018.2812.1_BUD"
+   ],
+   "note": "kostka pietrowa, niemalowany tynk, dach kopertowy z blachy; numer 34",
+   "ring": [
+    [
+     -219,
+     529.4
+    ],
+    [
+     -230.9,
+     532.4
+    ],
+    [
+     -233.5,
+     522
+    ],
+    [
+     -221.6,
+     519
+    ]
+   ],
+   "ground": 6.7,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -219,
+       529.4
+      ],
+      [
+       -230.9,
+       532.4
+      ],
+      [
+       -233.5,
+       522
+      ],
+      [
+       -221.6,
+       519
+      ]
+     ],
+     "model": "hip",
+     "eave": 12.75,
+     "ridge": 15.6,
+     "over": 0.55,
+     "over_gable": 0.55,
+     "mat": "roof_metal",
+     "col": "#7a5a4c",
+     "fascia": "#4a2e24",
+     "gutter": "#4a2e24"
+    }
+   ],
+   "wall": {
+    "col": "#b8a276",
+    "mat": "plaster_old"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 10.6,
+       "z": 11.0,
+       "w": 1.0,
+       "h": 1.1,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ],
+     "items": [
+      {
+       "t": "number",
+       "u": 11.5,
+       "z": 9.8,
+       "col": "#3a3a3a"
+      },
+      {
+       "t": "downpipe",
+       "u": 11.9,
+       "z": 6.7,
+       "col": "#4a2e24"
+      }
+     ]
+    },
+    "1": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 8.0,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 7.5,
+       "z": 8.0,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 10.9,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 7.5,
+       "z": 10.9,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "2": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.5,
+       "z": 8.0,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 8.5,
+       "z": 10.9,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 3.5,
+       "z": 10.9,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "3": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 8.0,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 10.9,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 8.0,
+       "z": 10.9,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 0.4,
+    "col": "#9a9488",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": -227.5,
+     "n": 527.0,
+     "top": 16.4,
+     "w": 0.3,
+     "d": 0.3,
+     "mat": "metal",
+     "col": "#8a8c8c"
+    }
+   ]
+  },
+  {
+   "id": "zz_2812_dobud",
+   "replaces": [],
+   "note": "dobudowka z garazem i oknem na pietrze (poza katastrem)",
+   "ring": [
+    [
+     -220.4,
+     533.0
+    ],
+    [
+     -227.4,
+     534.75
+    ],
+    [
+     -226.4,
+     531.25
+    ],
+    [
+     -219.5,
+     529.5
+    ]
+   ],
+   "ground": 6.65,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -220.4,
+       533.0
+      ],
+      [
+       -227.4,
+       534.75
+      ],
+      [
+       -226.4,
+       531.25
+      ],
+      [
+       -219.5,
+       529.5
+      ]
+     ],
+     "model": "shed",
+     "eave": 10.9,
+     "ridge": 11.1,
+     "over": 0.35,
+     "over_gable": 0.3,
+     "mat": "roof_corrugated",
+     "col": "#6a5a50",
+     "high": 2,
+     "gutter": "#5a4a40"
+    }
+   ],
+   "wall": {
+    "col": "#aca89a",
+    "mat": "plaster_old"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.85,
+       "z": 9.75,
+       "w": 1.04,
+       "h": 0.86,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "garage",
+       "u": 6.0,
+       "z": 6.7,
+       "w": 2.2,
+       "h": 1.85,
+       "col": "#3a2c24"
+      }
+     ],
+     "bands": [
+      {
+       "u0": 0.0,
+       "u1": 7.2,
+       "z0": 8.55,
+       "z1": 8.75,
+       "col": "#d6d4ce",
+       "mat": "plaster",
+       "d": 0.08
+      }
+     ]
+    },
+    "1": {
+     "src": "guess",
+     "ops": []
+    },
+    "3": {
+     "src": "guess",
+     "ops": []
+    }
+   }
+  },
+  {
+   "id": "zz_1346_1",
+   "replaces": [
+    "260416_2.0018.1346/1.1_BUD"
+   ],
+   "note": "nowy sklep/biuro: kremowy tynk, antracytowa dachowka, naczolki, bialy komin",
+   "ring": [
+    [
+     -404.4,
+     -311.2
+    ],
+    [
+     -399,
+     -301.9
+    ],
+    [
+     -409.6,
+     -295.8
+    ],
+    [
+     -414.9,
+     -305.1
+    ]
+   ],
+   "ground": 17.2,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -404.4,
+       -311.2
+      ],
+      [
+       -399,
+       -301.9
+      ],
+      [
+       -409.6,
+       -295.8
+      ],
+      [
+       -414.9,
+       -305.1
+      ]
+     ],
+     "model": "half_hip",
+     "eave": 21.05,
+     "ridge": 25.3,
+     "over": 0.6,
+     "over_gable": 0.55,
+     "mat": "roof_gloss",
+     "col": "#2c2e33",
+     "fascia": "#2c2e33",
+     "gutter": "#2c2e33"
+    }
+   ],
+   "wall": {
+    "col": "#f0ebd2",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "shopwindow",
+       "u": 2.75,
+       "z": 17.75,
+       "w": 3.45,
+       "h": 2.25,
+       "frame": "#2a2c30",
+       "panes": [
+        3,
+        1
+       ]
+      },
+      {
+       "t": "door",
+       "u": 5.4,
+       "z": 17.35,
+       "w": 1.05,
+       "h": 2.6,
+       "col": "#2a2c30",
+       "steps": 0,
+       "glass": true
+      },
+      {
+       "t": "window",
+       "u": 8.35,
+       "z": 18.3,
+       "w": 1.5,
+       "h": 1.75,
+       "frame": "#2a2c30",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      }
+     ],
+     "signs": [
+      {
+       "u0": 6.35,
+       "u1": 7.3,
+       "z0": 19.0,
+       "z1": 19.95,
+       "bg": "#e8d87a",
+       "fg": "#3a3a2a",
+       "text": "",
+       "font": "sans",
+       "lit": false
+      }
+     ],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 0.15,
+       "z": 17.2,
+       "col": "#2c2e33"
+      },
+      {
+       "t": "downpipe",
+       "u": 10.6,
+       "z": 17.2,
+       "col": "#2c2e33"
+      }
+     ]
+    },
+    "1": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "door",
+       "u": 1.7,
+       "z": 17.25,
+       "w": 1.0,
+       "h": 2.45,
+       "col": "#d8d8d4",
+       "steps": 0
+      },
+      {
+       "t": "window",
+       "u": 7.3,
+       "z": 17.45,
+       "w": 0.9,
+       "h": 2.15,
+       "frame": "#2a2c30",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "2": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 18.2,
+       "w": 1.4,
+       "h": 1.4,
+       "frame": "#2a2c30",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 7.5,
+       "z": 18.2,
+       "w": 1.4,
+       "h": 1.4,
+       "frame": "#2a2c30",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "3": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 5.5,
+       "z": 18.2,
+       "w": 1.2,
+       "h": 1.4,
+       "frame": "#2a2c30",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 0.25,
+    "col": "#8a8884",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": -405.6,
+     "n": -302.6,
+     "top": 25.9,
+     "w": 0.7,
+     "d": 0.55,
+     "mat": "plaster",
+     "col": "#f2f0ea"
+    }
+   ],
+   "extras": [
+    {
+     "t": "terrace",
+     "poly": [
+      [
+       -397.55,
+       -295.55
+      ],
+      [
+       -396.86,
+       -293.67
+      ],
+      [
+       -399.68,
+       -292.64
+      ],
+      [
+       -400.37,
+       -294.52
+      ]
+     ],
+     "z0": 17.0,
+     "z1": 19.45,
+     "col": "#7a4632",
+     "mat": "metal"
+    },
+    {
+     "t": "terrace",
+     "poly": [
+      [
+       -396.81,
+       -293.53
+      ],
+      [
+       -396.12,
+       -291.65
+      ],
+      [
+       -398.94,
+       -290.62
+      ],
+      [
+       -399.63,
+       -292.5
+      ]
+     ],
+     "z0": 17.0,
+     "z1": 19.45,
+     "col": "#8a4a30",
+     "mat": "metal"
+    },
+    {
+     "t": "terrace",
+     "poly": [
+      [
+       -396.07,
+       -291.51
+      ],
+      [
+       -395.32,
+       -289.45
+      ],
+      [
+       -398.13,
+       -288.41
+      ],
+      [
+       -398.89,
+       -290.48
+      ]
+     ],
+     "z0": 17.0,
+     "z1": 19.45,
+     "col": "#e4e4e0",
+     "mat": "roof_corrugated"
+    }
+   ]
+  },
+  {
+   "id": "zz_1346_2",
+   "replaces": [
+    "260416_2.0018.1346/1.2_BUD"
+   ],
+   "note": "magazyn z blachy falistej, szczyt od drogi z tablica",
+   "ring": [
+    [
+     -417.4,
+     -340.7
+    ],
+    [
+     -413.3,
+     -333.4
+    ],
+    [
+     -425.9,
+     -326.2
+    ],
+    [
+     -430.1,
+     -333.5
+    ]
+   ],
+   "ground": 17.95,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -417.4,
+       -340.7
+      ],
+      [
+       -413.3,
+       -333.4
+      ],
+      [
+       -425.9,
+       -326.2
+      ],
+      [
+       -430.1,
+       -333.5
+      ]
+     ],
+     "model": "gable_v",
+     "eave": 21.3,
+     "ridge": 23.0,
+     "over": 0.3,
+     "over_gable": 0.35,
+     "mat": "roof_metal",
+     "col": "#b4b8ba",
+     "gutter": "#9a9ea0"
+    }
+   ],
+   "wall": {
+    "col": "#a9adaf",
+    "mat": "roof_corrugated"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [],
+     "blank": true,
+     "signs": [
+      {
+       "u0": 3.0,
+       "u1": 4.7,
+       "z0": 21.2,
+       "z1": 21.95,
+       "bg": "#eeeee8",
+       "fg": "#33404a",
+       "text": "SKŁAD",
+       "font": "sans",
+       "lit": false
+      }
+     ],
+     "bands": [
+      {
+       "u0": 0,
+       "u1": 8.4,
+       "z0": 17.95,
+       "z1": 18.9,
+       "col": "#8a8478",
+       "mat": "roof_corrugated",
+       "d": 0.012
+      }
+     ]
+    },
+    "1": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 8.2,
+       "z": 17.95,
+       "w": 3.4,
+       "h": 3.1,
+       "col": "#9a9ea0"
+      },
+      {
+       "t": "window",
+       "u": 12.6,
+       "z": 20.0,
+       "w": 2.6,
+       "h": 0.9,
+       "frame": "#5a4a40",
+       "panes": [
+        4,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "2": {
+     "src": "guess",
+     "ops": []
+    },
+    "3": {
+     "src": "guess",
+     "ops": []
+    }
+   }
+  },
+  {
+   "id": "zz_3158",
+   "replaces": [
+    "260416_2.0018.3158/5.1_BUD"
+   ],
+   "note": "dlugi budynek z sala o duzych przeszkleniach, dach plaski z ciemnym okapem (polnocna strona z drogi)",
+   "ring": [
+    [
+     -750.7,
+     758.2
+    ],
+    [
+     -750.3,
+     761.6
+    ],
+    [
+     -724.9,
+     758.3
+    ],
+    [
+     -722.5,
+     776.9
+    ],
+    [
+     -759,
+     781.7
+    ],
+    [
+     -761.4,
+     763.1
+    ],
+    [
+     -753,
+     762
+    ],
+    [
+     -753.5,
+     758.6
+    ]
+   ],
+   "ground": 8.4,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -722.5,
+       776.9
+      ],
+      [
+       -739.31,
+       779.11
+      ],
+      [
+       -741.75,
+       760.52
+      ],
+      [
+       -724.94,
+       758.31
+      ]
+     ],
+     "model": "flat",
+     "eave": 12.75,
+     "ridge": 12.75,
+     "over": 0.25,
+     "over_gable": 0.25,
+     "mat": "roof_bitumen",
+     "col": "#6e463c",
+     "fascia": "#3f2c26"
+    },
+    {
+     "poly": [
+      [
+       -739.31,
+       779.11
+      ],
+      [
+       -750.71,
+       780.61
+      ],
+      [
+       -753.15,
+       762.02
+      ],
+      [
+       -741.75,
+       760.52
+      ]
+     ],
+     "model": "flat",
+     "eave": 14.2,
+     "ridge": 14.2,
+     "over": 0.25,
+     "over_gable": 0.25,
+     "mat": "roof_bitumen",
+     "col": "#6e463c",
+     "fascia": "#3f2c26"
+    },
+    {
+     "poly": [
+      [
+       -750.71,
+       780.61
+      ],
+      [
+       -759.0,
+       781.7
+      ],
+      [
+       -761.44,
+       763.11
+      ],
+      [
+       -753.15,
+       762.02
+      ]
+     ],
+     "model": "flat",
+     "eave": 13.1,
+     "ridge": 13.1,
+     "over": 0.25,
+     "over_gable": 0.25,
+     "mat": "roof_bitumen",
+     "col": "#6e463c",
+     "fascia": "#3f2c26"
+    }
+   ],
+   "wall": {
+    "col": "#ded2a6",
+    "mat": "plaster"
+   },
+   "faces": {
+    "3": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.6,
+       "z": 11.3,
+       "w": 0.72,
+       "h": 0.8,
+       "frame": "#5a3a2c",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 3.65,
+       "z": 11.3,
+       "w": 0.72,
+       "h": 0.8,
+       "frame": "#5a3a2c",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 5.7,
+       "z": 11.3,
+       "w": 0.72,
+       "h": 0.8,
+       "frame": "#5a3a2c",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 6.95,
+       "z": 11.3,
+       "w": 0.72,
+       "h": 0.8,
+       "frame": "#5a3a2c",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 9.0,
+       "z": 11.3,
+       "w": 0.72,
+       "h": 0.8,
+       "frame": "#5a3a2c",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 11.1,
+       "z": 11.3,
+       "w": 0.72,
+       "h": 0.8,
+       "frame": "#5a3a2c",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 12.35,
+       "z": 11.3,
+       "w": 0.72,
+       "h": 0.8,
+       "frame": "#5a3a2c",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 14.35,
+       "z": 11.3,
+       "w": 0.72,
+       "h": 0.8,
+       "frame": "#5a3a2c",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 16.45,
+       "z": 11.3,
+       "w": 0.72,
+       "h": 0.8,
+       "frame": "#5a3a2c",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 19.8,
+       "z": 10.2,
+       "w": 4.75,
+       "h": 3.1,
+       "frame": "#e8e8e4",
+       "panes": [
+        3,
+        3
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 25.3,
+       "z": 10.2,
+       "w": 4.85,
+       "h": 3.1,
+       "frame": "#e8e8e4",
+       "panes": [
+        3,
+        3
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 29.0,
+       "z": 11.39,
+       "w": 0.75,
+       "h": 0.8,
+       "frame": "#5a3a2c",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 30.8,
+       "z": 11.39,
+       "w": 0.75,
+       "h": 0.8,
+       "frame": "#5a3a2c",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 33.0,
+       "z": 11.39,
+       "w": 0.75,
+       "h": 0.8,
+       "frame": "#5a3a2c",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 35.0,
+       "z": 11.39,
+       "w": 0.75,
+       "h": 0.8,
+       "frame": "#5a3a2c",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      }
+     ],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 16.8,
+       "z": 8.4,
+       "col": "#4a3028"
+      }
+     ],
+     "bands": [
+      {
+       "u0": 0,
+       "u1": 16.95,
+       "z0": 12.55,
+       "z1": 12.82,
+       "col": "#3f2c26",
+       "mat": "plaster",
+       "d": 0.1
+      },
+      {
+       "u0": 16.95,
+       "u1": 28.45,
+       "z0": 13.95,
+       "z1": 14.25,
+       "col": "#3f2c26",
+       "mat": "plaster",
+       "d": 0.1
+      },
+      {
+       "u0": 28.45,
+       "u1": 36.81,
+       "z0": 12.9,
+       "z1": 13.15,
+       "col": "#3f2c26",
+       "mat": "plaster",
+       "d": 0.1
+      }
+     ]
+    },
+    "2": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3,
+       "z": 11.3,
+       "w": 1.0,
+       "h": 1.1,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 7,
+       "z": 11.3,
+       "w": 1.0,
+       "h": 1.1,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 11,
+       "z": 11.3,
+       "w": 1.0,
+       "h": 1.1,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 15,
+       "z": 11.3,
+       "w": 1.0,
+       "h": 1.1,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "4": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3,
+       "z": 11.3,
+       "w": 1.0,
+       "h": 1.1,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 7,
+       "z": 11.3,
+       "w": 1.0,
+       "h": 1.1,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 11,
+       "z": 11.3,
+       "w": 1.0,
+       "h": 1.1,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 15,
+       "z": 11.3,
+       "w": 1.0,
+       "h": 1.1,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "0": {
+     "src": "guess",
+     "ops": []
+    },
+    "1": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 4,
+       "z": 11.3,
+       "w": 1.0,
+       "h": 1.1,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 8,
+       "z": 11.3,
+       "w": 1.0,
+       "h": 1.1,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 12,
+       "z": 11.3,
+       "w": 1.0,
+       "h": 1.1,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 16,
+       "z": 11.3,
+       "w": 1.0,
+       "h": 1.1,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 20,
+       "z": 11.3,
+       "w": 1.0,
+       "h": 1.1,
+       "frame": "#efeee9",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 0.4,
+    "col": "#9a9488",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": -740.35,
+     "n": 778.04,
+     "top": 15.25,
+     "w": 1.1,
+     "d": 0.8,
+     "mat": "plaster",
+     "col": "#6a6660"
+    }
+   ]
+  },
+  {
+   "id": "zz_1413_1",
+   "replaces": [
+    "260416_2.0018.1413/1.1_BUD"
+   ],
+   "note": "biurowiec 3 kondygnacje w szare i biale pasy, czerwony szyld, ciemny dach dwuspadowy",
+   "ring": [
+    [
+     -340.7,
+     -52.9
+    ],
+    [
+     -333.0,
+     -39.3
+    ],
+    [
+     -338.7,
+     -36.1
+    ],
+    [
+     -346.4,
+     -49.7
+    ]
+   ],
+   "ground": 9.5,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -340.7,
+       -52.9
+      ],
+      [
+       -333.0,
+       -39.3
+      ],
+      [
+       -338.7,
+       -36.1
+      ],
+      [
+       -346.4,
+       -49.7
+      ]
+     ],
+     "model": "gable_v",
+     "eave": 17.1,
+     "ridge": 21.0,
+     "over": 0.6,
+     "over_gable": 0.55,
+     "mat": "roof_satin",
+     "col": "#33353a",
+     "fascia": "#2c2e33",
+     "gutter": "#2c2e33"
+    }
+   ],
+   "wall": {
+    "col": "#e6e7e6",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 4.3,
+       "z": 15.8,
+       "w": 1.05,
+       "h": 1.15,
+       "frame": "#3a3c40",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 4.3,
+       "z": 13.6,
+       "w": 1.05,
+       "h": 1.15,
+       "frame": "#3a3c40",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 7.1,
+       "z": 15.8,
+       "w": 1.05,
+       "h": 1.15,
+       "frame": "#3a3c40",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 7.1,
+       "z": 13.6,
+       "w": 1.05,
+       "h": 1.15,
+       "frame": "#3a3c40",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 10.6,
+       "z": 15.8,
+       "w": 1.05,
+       "h": 1.15,
+       "frame": "#3a3c40",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 10.6,
+       "z": 13.6,
+       "w": 1.05,
+       "h": 1.15,
+       "frame": "#3a3c40",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 13.0,
+       "z": 15.8,
+       "w": 1.05,
+       "h": 1.15,
+       "frame": "#3a3c40",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 13.0,
+       "z": 13.6,
+       "w": 1.05,
+       "h": 1.15,
+       "frame": "#3a3c40",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 4.3,
+       "z": 11.0,
+       "w": 1.05,
+       "h": 1.15,
+       "frame": "#3a3c40",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 10.6,
+       "z": 11.0,
+       "w": 1.05,
+       "h": 1.15,
+       "frame": "#3a3c40",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "door",
+       "u": 7.6,
+       "z": 9.5,
+       "w": 1.6,
+       "h": 2.4,
+       "col": "#3a3c40",
+       "steps": 0,
+       "glass": true
+      }
+     ],
+     "bands": [
+      {
+       "u0": 0,
+       "u1": 15.63,
+       "z0": 10.3,
+       "z1": 10.850000000000001,
+       "col": "#8e9296",
+       "mat": "plaster",
+       "d": 0.012
+      },
+      {
+       "u0": 0,
+       "u1": 15.63,
+       "z0": 11.6,
+       "z1": 12.15,
+       "col": "#8e9296",
+       "mat": "plaster",
+       "d": 0.012
+      },
+      {
+       "u0": 0,
+       "u1": 15.63,
+       "z0": 12.9,
+       "z1": 13.450000000000001,
+       "col": "#8e9296",
+       "mat": "plaster",
+       "d": 0.012
+      },
+      {
+       "u0": 0,
+       "u1": 15.63,
+       "z0": 14.2,
+       "z1": 14.75,
+       "col": "#8e9296",
+       "mat": "plaster",
+       "d": 0.012
+      },
+      {
+       "u0": 0,
+       "u1": 15.63,
+       "z0": 15.55,
+       "z1": 16.1,
+       "col": "#8e9296",
+       "mat": "plaster",
+       "d": 0.012
+      },
+      {
+       "u0": 0,
+       "u1": 15.63,
+       "z0": 16.55,
+       "z1": 17.1,
+       "col": "#8e9296",
+       "mat": "plaster",
+       "d": 0.012
+      }
+     ],
+     "signs": [
+      {
+       "u0": 5.6,
+       "u1": 9.3,
+       "z0": 15.3,
+       "z1": 16.15,
+       "bg": "#eeeeec",
+       "fg": "#d8321e",
+       "text": "KOBUD",
+       "font": "sans",
+       "lit": false
+      }
+     ]
+    },
+    "1": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 15.6,
+       "w": 1.05,
+       "h": 1.15,
+       "frame": "#3a3c40",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 13.3,
+       "w": 1.05,
+       "h": 1.15,
+       "frame": "#3a3c40",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 11.0,
+       "w": 1.05,
+       "h": 1.15,
+       "frame": "#3a3c40",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "3": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 15.6,
+       "w": 1.05,
+       "h": 1.15,
+       "frame": "#3a3c40",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 13.3,
+       "w": 1.05,
+       "h": 1.15,
+       "frame": "#3a3c40",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 11.0,
+       "w": 1.05,
+       "h": 1.15,
+       "frame": "#3a3c40",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "2": {
+     "src": "guess",
+     "ops": []
+    }
+   },
+   "plinth": {
+    "h": 0.3,
+    "col": "#7a7c7e",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": -341.6,
+     "n": -45.6,
+     "top": 21.6,
+     "w": 0.7,
+     "d": 0.55,
+     "mat": "plaster",
+     "col": "#3a3c40"
+    }
+   ]
+  },
+  {
+   "id": "zz_2978",
+   "replaces": [
+    "260416_2.0018.2978/1.1_BUD"
+   ],
+   "note": "dom z kremowym tynkiem i brazowa blachodachowka, garaz; widoczny z daleka zza tui",
+   "ring": [
+    [
+     -333.1,
+     512.3
+    ],
+    [
+     -331.1,
+     509.6
+    ],
+    [
+     -325.1,
+     514.1
+    ],
+    [
+     -328.8,
+     519.2
+    ],
+    [
+     -327.9,
+     519.9
+    ],
+    [
+     -328.7,
+     521
+    ],
+    [
+     -329.6,
+     520.3
+    ],
+    [
+     -333,
+     524.8
+    ],
+    [
+     -340.6,
+     519.2
+    ],
+    [
+     -334.7,
+     511.2
+    ]
+   ],
+   "ground": 6.4,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -333.0,
+       524.8
+      ],
+      [
+       -340.6,
+       519.2
+      ],
+      [
+       -334.7,
+       511.2
+      ],
+      [
+       -327.1,
+       516.8
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 10.3,
+     "ridge": 14.8,
+     "over": 0.5,
+     "over_gable": 0.6,
+     "mat": "roof_satin",
+     "col": "#54392e",
+     "gutter": "#4a3028"
+    },
+    {
+     "poly": [
+      [
+       -327.1,
+       516.8
+      ],
+      [
+       -333.1,
+       512.3
+      ],
+      [
+       -331.1,
+       509.6
+      ],
+      [
+       -325.1,
+       514.1
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 9.3,
+     "ridge": 11.9,
+     "over": 0.4,
+     "over_gable": 0.4,
+     "mat": "roof_satin",
+     "col": "#54392e",
+     "gutter": "#4a3028"
+    }
+   ],
+   "wall": {
+    "col": "#dcbc68",
+    "mat": "plaster"
+   },
+   "faces": {
+    "2": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 3.1,
+       "z": 6.45,
+       "w": 2.3,
+       "h": 2.3,
+       "col": "#4a2e22"
+      }
+     ]
+    },
+    "6": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.8,
+       "z": 7.4,
+       "w": 1.3,
+       "h": 1.3,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "7": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.5,
+       "z": 7.4,
+       "w": 1.3,
+       "h": 1.3,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 6.5,
+       "z": 7.4,
+       "w": 1.3,
+       "h": 1.3,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "8": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 7.4,
+       "w": 1.3,
+       "h": 1.3,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 7.0,
+       "z": 7.4,
+       "w": 1.3,
+       "h": 1.3,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      },
+      {
+       "t": "window",
+       "u": 5.0,
+       "z": 11.0,
+       "w": 1.3,
+       "h": 1.2,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    },
+    "1": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.6,
+       "z": 7.4,
+       "w": 1.2,
+       "h": 1.2,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a8a86"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 0.45,
+    "col": "#8a6a50",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": -334.5,
+     "n": 518.0,
+     "top": 15.4,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick",
+     "col": "#8a5a48"
+    }
+   ]
+  }
+ ],
+ "fences": [
+  {
+   "p": [
+    [
+     -267.9,
+     -137.4
+    ],
+    [
+     -271.2,
+     -141.2
+    ],
+    [
+     -275.4,
+     -146.6
+    ],
+    [
+     -280.0,
+     -152.3
+    ]
+   ],
+   "h": 1.25,
+   "type": "picket",
+   "col": "#3c2a24",
+   "posts": {
+    "every": 2.4,
+    "w": 0.08,
+    "mat": "wood",
+    "col": "#3c2a24",
+    "cap": "#3c2a24"
+   },
+   "base": {
+    "h": 0.3,
+    "col": "#b8b0a0",
+    "mat": "concrete"
+   }
+  },
+  {
+   "p": [
+    [
+     -258.2,
+     -126.3
+    ],
+    [
+     -260.1,
+     -128.5
+    ],
+    [
+     -260.8,
+     -129.3
+    ],
+    [
+     -262.3,
+     -131.4
+    ],
+    [
+     -263.9,
+     -133.4
+    ],
+    [
+     -265.5,
+     -136.2
+    ]
+   ],
+   "h": 1.45,
+   "type": "picket",
+   "col": "#6a3226",
+   "base": {
+    "h": 0.45,
+    "col": "#8a5a44",
+    "mat": "concrete"
+   },
+   "posts": {
+    "every": 2.6,
+    "w": 0.4,
+    "mat": "plaster",
+    "col": "#8a5a44",
+    "cap": "#5a3a30"
+   }
+  },
+  {
+   "p": [
+    [
+     -252.6,
+     -119.0
+    ],
+    [
+     -258.2,
+     -126.3
+    ]
+   ],
+   "h": 1.2,
+   "type": "picket",
+   "col": "#33262a",
+   "base": {
+    "h": 0.45,
+    "col": "#8a5a44",
+    "mat": "concrete"
+   }
+  },
+  {
+   "p": [
+    [
+     -293.5,
+     -174.3
+    ],
+    [
+     -295.3,
+     -176.8
+    ]
+   ],
+   "h": 1.9,
+   "type": "sheet",
+   "col": "#a2a6a8"
+  },
+  {
+   "p": [
+    [
+     -294.6,
+     -173.1
+    ],
+    [
+     -292.2,
+     -169.9
+    ],
+    [
+     -285.0,
+     -160.6
+    ],
+    [
+     -282.3,
+     -157.2
+    ]
+   ],
+   "h": 1.45,
+   "type": "wrought",
+   "col": "#2a2a30",
+   "base": {
+    "h": 0.35,
+    "col": "#c4a878",
+    "mat": "concrete"
+   },
+   "posts": {
+    "every": 2.5,
+    "w": 0.4,
+    "mat": "plaster",
+    "col": "#c4a878",
+    "cap": "#8a7a62"
+   }
+  },
+  {
+   "p": [
+    [
+     -318.0,
+     563.9
+    ],
+    [
+     -310.7,
+     562.8
+    ],
+    [
+     -302.3,
+     561.65
+    ],
+    [
+     -298.3,
+     560.8
+    ],
+    [
+     -296.2,
+     560.35
+    ],
+    [
+     -293.4,
+     559.9
+    ]
+   ],
+   "h": 1.5,
+   "type": "concrete_panel",
+   "col": "#cfcec6"
+  },
+  {
+   "p": [
+    [
+     -292.1,
+     559.75
+    ],
+    [
+     -289.3,
+     559.9
+    ]
+   ],
+   "h": 1.5,
+   "type": "concrete_panel",
+   "col": "#cfcec6"
+  },
+  {
+   "p": [
+    [
+     -289.3,
+     559.9
+    ],
+    [
+     -287.9,
+     565.05
+    ],
+    [
+     -289.34,
+     568.6
+    ],
+    [
+     -286.36,
+     571.3
+    ]
+   ],
+   "h": 1.45,
+   "type": "picket",
+   "col": "#b8a878",
+   "base": {
+    "h": 0.65,
+    "col": "#4a2c24",
+    "mat": "concrete"
+   },
+   "posts": {
+    "every": 2.6,
+    "w": 0.18,
+    "mat": "plaster",
+    "col": "#4a2c24",
+    "cap": "#4a2c24"
+   }
+  },
+  {
+   "p": [
+    [
+     -285.4,
+     575.1
+    ],
+    [
+     -285.3,
+     577.7
+    ],
+    [
+     -285.0,
+     580.5
+    ]
+   ],
+   "h": 1.45,
+   "type": "picket",
+   "col": "#b8a878",
+   "base": {
+    "h": 0.65,
+    "col": "#4a2c24",
+    "mat": "concrete"
+   },
+   "posts": {
+    "every": 2.6,
+    "w": 0.18,
+    "mat": "plaster",
+    "col": "#4a2c24",
+    "cap": "#4a2c24"
+   }
+  },
+  {
+   "p": [
+    [
+     -212.0,
+     536.4
+    ],
+    [
+     -216.15,
+     536.95
+    ]
+   ],
+   "h": 1.55,
+   "type": "picket",
+   "col": "#33261f",
+   "posts": {
+    "every": 3.0,
+    "w": 0.45,
+    "mat": "split_block",
+    "col": "#d8d0bc",
+    "cap": "#9a4a38"
+   }
+  },
+  {
+   "p": [
+    [
+     -216.95,
+     537.15
+    ],
+    [
+     -220.0,
+     538.15
+    ],
+    [
+     -223.0,
+     538.75
+    ],
+    [
+     -226.0,
+     539.45
+    ],
+    [
+     -234.0,
+     541.4
+    ]
+   ],
+   "h": 1.55,
+   "type": "picket",
+   "col": "#33261f",
+   "posts": {
+    "every": 3.0,
+    "w": 0.45,
+    "mat": "split_block",
+    "col": "#d8d0bc",
+    "cap": "#9a4a38"
+   }
+  },
+  {
+   "p": [
+    [
+     -300.0,
+     545.6
+    ],
+    [
+     -306.0,
+     545.65
+    ],
+    [
+     -309.1,
+     546.5
+    ],
+    [
+     -312.4,
+     546.65
+    ],
+    [
+     -315.7,
+     546.45
+    ],
+    [
+     -327.0,
+     546.2
+    ]
+   ],
+   "h": 1.6,
+   "type": "slat_h",
+   "col": "#3a3430",
+   "base": {
+    "h": 0.45,
+    "col": "#a89e8c",
+    "mat": "concrete"
+   },
+   "posts": {
+    "every": 3.2,
+    "w": 0.45,
+    "mat": "split_block",
+    "col": "#aca088",
+    "cap": "#8a8274"
+   }
+  },
+  {
+   "p": [
+    [
+     -731.07,
+     785.32
+    ],
+    [
+     -741.8,
+     786.7
+    ],
+    [
+     -752.0,
+     788.05
+    ],
+    [
+     -762.0,
+     789.35
+    ]
+   ],
+   "h": 2.2,
+   "type": "concrete_panel",
+   "col": "#a8a498"
+  },
+  {
+   "p": [
+    [
+     -398.0,
+     -286.0
+    ],
+    [
+     -412.0,
+     -289.0
+    ],
+    [
+     -420.0,
+     -300.0
+    ],
+    [
+     -428.0,
+     -316.0
+    ],
+    [
+     -434.0,
+     -327.0
+    ]
+   ],
+   "h": 1.8,
+   "type": "concrete_panel",
+   "col": "#a4a4a0"
+  },
+  {
+   "p": [
+    [
+     -312.5,
+     -170.9
+    ],
+    [
+     -306.6,
+     -167.3
+    ],
+    [
+     -302.0,
+     -164.3
+    ],
+    [
+     -293.0,
+     -156.0
+    ],
+    [
+     -281.0,
+     -141.0
+    ],
+    [
+     -270.0,
+     -126.0
+    ]
+   ],
+   "h": 1.7,
+   "type": "mesh",
+   "col": "#8a9094"
+  }
+ ],
+ "gates": [
+  {
+   "a": [
+    -280.0,
+    -152.3
+   ],
+   "b": [
+    -282.2,
+    -155.4
+   ],
+   "h": 1.55,
+   "type": "wood",
+   "col": "#33241e",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    -265.5,
+    -136.2
+   ],
+   "b": [
+    -267.4,
+    -139.7
+   ],
+   "h": 1.4,
+   "type": "bars",
+   "col": "#6a3226",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    -295.3,
+    -176.8
+   ],
+   "b": [
+    -297.1,
+    -179.6
+   ],
+   "h": 1.9,
+   "type": "sheet",
+   "col": "#a2a6a8",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    -293.4,
+    559.9
+   ],
+   "b": [
+    -292.1,
+    559.75
+   ],
+   "h": 1.6,
+   "type": "wood",
+   "col": "#a0603a",
+   "leaves": 1,
+   "top": "flat"
+  },
+  {
+   "a": [
+    -286.36,
+    571.3
+   ],
+   "b": [
+    -285.4,
+    575.1
+   ],
+   "h": 1.6,
+   "type": "sheet",
+   "col": "#4a2c24",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    -216.15,
+    536.95
+   ],
+   "b": [
+    -216.95,
+    537.15
+   ],
+   "h": 1.55,
+   "type": "wood",
+   "col": "#4a241e",
+   "leaves": 1,
+   "top": "flat"
+  }
+ ],
+ "ground": [
+  {
+   "poly": [
+    [
+     -712,
+     783.2
+    ],
+    [
+     -731,
+     785.5
+    ],
+    [
+     -765,
+     789.9
+    ],
+    [
+     -765,
+     797
+    ],
+    [
+     -712,
+     790.5
+    ]
+   ],
+   "mat": "concrete"
+  },
+  {
+   "poly": [
+    [
+     -397,
+     -292
+    ],
+    [
+     -392,
+     -297
+    ],
+    [
+     -413,
+     -345
+    ],
+    [
+     -432,
+     -350
+    ],
+    [
+     -436,
+     -327
+    ],
+    [
+     -416,
+     -296
+    ]
+   ],
+   "mat": "gravel"
+  }
+ ]
+}

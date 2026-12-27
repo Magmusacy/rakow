@@ -1,0 +1,13251 @@
+{
+ "zone": "podole",
+ "remove": [],
+ "buildings": [
+  {
+   "id": "podole_8",
+   "note": "Podole 8: front 2+2 okna i balkon nad drzwiami; szczyt SW z 2 oknami ostrolukowymi, 3 latarnie, luszczacy sie tynk",
+   "ring": [
+    [
+     6.39,
+     15.17
+    ],
+    [
+     14.01,
+     8.68
+    ],
+    [
+     19.63,
+     15.26
+    ],
+    [
+     12.0,
+     21.76
+    ]
+   ],
+   "ground": 5.0,
+   "roofs": [
+    {
+     "poly": [
+      [
+       12.0,
+       21.76
+      ],
+      [
+       6.39,
+       15.17
+      ],
+      [
+       14.01,
+       8.68
+      ],
+      [
+       19.63,
+       15.26
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 11.2,
+     "ridge": 15.1,
+     "mat": "roof_gloss",
+     "col": "#9a4434",
+     "over": 0.5,
+     "over_gable": 0.15,
+     "fascia": "#6a3527",
+     "soffit": "#7a3a28",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#d9d3c3",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.9,
+       "z": 11.25,
+       "w": 1.1,
+       "h": 1.5,
+       "frame": "#5a3222",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "arch": true,
+       "surround": "#ebe9e3",
+       "sill": "#5a3a2c"
+      },
+      {
+       "t": "window",
+       "u": 5.75,
+       "z": 11.25,
+       "w": 1.1,
+       "h": 1.5,
+       "frame": "#5a3222",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "arch": true,
+       "surround": "#ebe9e3",
+       "sill": "#5a3a2c"
+      }
+     ],
+     "items": [
+      {
+       "t": "lamp",
+       "u": 2.1,
+       "z": 7.8
+      },
+      {
+       "t": "lamp",
+       "u": 4.95,
+       "z": 7.8
+      },
+      {
+       "t": "lamp",
+       "u": 7.6,
+       "z": 7.85
+      },
+      {
+       "t": "meter",
+       "u": 3.1,
+       "z": 6.8,
+       "col": "#d8d8d4"
+      }
+     ],
+     "wall": {
+      "col": "#cfc4ac",
+      "mat": "plaster"
+     },
+     "balconies": [
+      {
+       "u0": 3.25,
+       "u1": 4.55,
+       "z": 11.25,
+       "d": 0.22,
+       "rail": "wrought",
+       "rail_col": "#1a1816",
+       "rail_h": 0.7
+      },
+      {
+       "u0": 5.1,
+       "u1": 6.4,
+       "z": 11.25,
+       "d": 0.22,
+       "rail": "wrought",
+       "rail_col": "#1a1816",
+       "rail_h": 0.7
+      }
+     ]
+    },
+    "3": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.38,
+       "z": 6.23,
+       "w": 1.3,
+       "h": 1.4,
+       "frame": "#5a3222",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "surround": "#ebe9e3",
+       "sill": "#5a3a2c"
+      },
+      {
+       "t": "window",
+       "u": 5.4,
+       "z": 6.23,
+       "w": 1.3,
+       "h": 1.4,
+       "frame": "#5a3222",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "surround": "#ebe9e3",
+       "sill": "#5a3a2c"
+      },
+      {
+       "t": "window",
+       "u": 2.38,
+       "z": 8.98,
+       "w": 1.3,
+       "h": 1.37,
+       "frame": "#5a3222",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "surround": "#ebe9e3",
+       "sill": "#5a3a2c"
+      },
+      {
+       "t": "window",
+       "u": 5.4,
+       "z": 8.98,
+       "w": 1.3,
+       "h": 1.37,
+       "frame": "#5a3222",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "surround": "#ebe9e3",
+       "sill": "#5a3a2c"
+      },
+      {
+       "t": "door",
+       "u": 7.55,
+       "z": 5.55,
+       "w": 0.9,
+       "h": 2.05,
+       "col": "#5c3424",
+       "glass": 0.35,
+       "surround": "#ebe9e3",
+       "steps": 4,
+       "step_dir": "front",
+       "step_col": "#77736c",
+       "rail_col": "#1a1816"
+      },
+      {
+       "t": "door",
+       "u": 7.55,
+       "z": 8.27,
+       "w": 0.85,
+       "h": 2.0,
+       "col": "#e8e6e0",
+       "glass": 0.7,
+       "steps": 0,
+       "frame": "#5a3222"
+      }
+     ],
+     "items": [
+      {
+       "t": "lamp",
+       "u": 7.5,
+       "z": 7.95
+      },
+      {
+       "t": "downpipe",
+       "u": 0.06,
+       "z": 11.1,
+       "col": "#4a2c24"
+      },
+      {
+       "t": "downpipe",
+       "u": 8.58,
+       "z": 11.1,
+       "col": "#4a2c24"
+      },
+      {
+       "t": "number",
+       "u": 8.2,
+       "z": 6.9,
+       "text": "8"
+      }
+     ],
+     "balconies": [
+      {
+       "u0": 6.75,
+       "u1": 8.62,
+       "z": 8.25,
+       "d": 0.6,
+       "rail": "wrought",
+       "rail_col": "#1a1816",
+       "rail_h": 1.0,
+       "slab": "#d8d4ca"
+      }
+     ]
+    },
+    "1": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.0,
+       "z": 6.0,
+       "w": 1.1,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 5.2,
+       "z": 8.9,
+       "w": 1.1,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    },
+    "2": {
+     "src": "guess",
+     "ops": []
+    }
+   },
+   "replaces": [
+    "podole:428444067"
+   ],
+   "plinth": {
+    "h": 0.35,
+    "col": "#9a958c",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": 13.3,
+     "n": 17.6,
+     "top": 16.0,
+     "w": 0.55,
+     "d": 0.55,
+     "mat": "brick_red"
+    },
+    {
+     "x": 16.0,
+     "n": 16.9,
+     "top": 15.9,
+     "w": 0.45,
+     "d": 0.45,
+     "mat": "brick_red"
+    }
+   ],
+   "dormers": [
+    {
+     "x": 11.13,
+     "n": 19.35,
+     "w": 1.7,
+     "h": 0.95,
+     "model": "gable",
+     "col": "#e8dfcc",
+     "face": 3
+    },
+    {
+     "x": 8.73,
+     "n": 16.53,
+     "w": 1.7,
+     "h": 0.95,
+     "model": "gable",
+     "col": "#e8dfcc",
+     "face": 3
+    }
+   ]
+  },
+  {
+   "id": "podole_8_loggia",
+   "note": "loggia za szczytem",
+   "ring": [
+    [
+     14.0,
+     8.69
+    ],
+    [
+     15.98,
+     7.0
+    ],
+    [
+     18.19,
+     9.59
+    ],
+    [
+     16.21,
+     11.27
+    ]
+   ],
+   "ground": 5.0,
+   "roofs": [
+    {
+     "poly": [
+      [
+       14.0,
+       8.69
+      ],
+      [
+       15.98,
+       7.0
+      ],
+      [
+       18.19,
+       9.59
+      ],
+      [
+       16.21,
+       11.27
+      ]
+     ],
+     "model": "hip",
+     "eave": 10.5,
+     "ridge": 11.6,
+     "mat": "roof_gloss",
+     "col": "#9a4434",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#d9d3c3",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.3,
+       "z": 6.0,
+       "w": 1.2,
+       "h": 1.4,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ],
+     "balconies": [
+      {
+       "u0": 0.1,
+       "u1": 2.5,
+       "z": 8.2,
+       "d": 0.35,
+       "rail": "wrought",
+       "rail_col": "#1a1816"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "podole_6",
+   "note": "Podole 6 + skrzydlo z garazem: brazowa brama garazowa, ganek z bialym sidingiem, drzwi 6 na schodach z klinkieru, cokol klinkierowy, 2 lukarny",
+   "ring": [
+    [
+     22.55,
+     34.15
+    ],
+    [
+     15.48,
+     25.85
+    ],
+    [
+     14.72,
+     26.5
+    ],
+    [
+     13.3,
+     24.82
+    ],
+    [
+     14.06,
+     24.18
+    ],
+    [
+     12.0,
+     21.76
+    ],
+    [
+     19.63,
+     15.26
+    ],
+    [
+     26.82,
+     23.7
+    ],
+    [
+     30.18,
+     27.65
+    ]
+   ],
+   "ground": 5.35,
+   "roofs": [
+    {
+     "poly": [
+      [
+       22.55,
+       34.15
+      ],
+      [
+       12.0,
+       21.76
+      ],
+      [
+       19.63,
+       15.26
+      ],
+      [
+       30.18,
+       27.65
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 8.95,
+     "ridge": 12.9,
+     "mat": "roof_gloss",
+     "col": "#9a3a32",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    },
+    {
+     "poly": [
+      [
+       15.48,
+       25.85
+      ],
+      [
+       14.72,
+       26.5
+      ],
+      [
+       13.3,
+       24.82
+      ],
+      [
+       14.06,
+       24.18
+      ]
+     ],
+     "model": "shed",
+     "eave": 9.0,
+     "ridge": 9.35,
+     "mat": "roof_gloss",
+     "col": "#9a3a32",
+     "over": 0.25,
+     "over_gable": 0.15,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 3
+    }
+   ],
+   "wall": {
+    "col": "#e6d2ac",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 3.2,
+       "z": 5.0,
+       "w": 3.2,
+       "h": 2.75,
+       "col": "#4c352c",
+       "mat": "wood_planks"
+      },
+      {
+       "t": "window",
+       "u": 8.18,
+       "z": 7.26,
+       "w": 1.55,
+       "h": 1.35,
+       "frame": "#efede6",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a4a3a"
+      },
+      {
+       "t": "window",
+       "u": 8.34,
+       "z": 5.34,
+       "w": 0.68,
+       "h": 0.5,
+       "frame": "#ecebe4",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none"
+      }
+     ],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 0.08,
+       "z": 8.8,
+       "col": "#4a2c24"
+      },
+      {
+       "t": "downpipe",
+       "u": 4.95,
+       "z": 8.8,
+       "col": "#4a2c24"
+      },
+      {
+       "t": "meter",
+       "u": 5.3,
+       "z": 6.14,
+       "col": "#d8d6ce"
+      }
+     ]
+    },
+    "1": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "door",
+       "u": 0.5,
+       "z": 6.35,
+       "w": 0.86,
+       "h": 1.95,
+       "col": "#4a2e26",
+       "glass": 0.2,
+       "steps": 6,
+       "step_dir": "front",
+       "step_col": "#8a4a3c",
+       "rail_col": "#1a1816",
+       "canopy": {
+        "w": 1.3,
+        "d": 0.7,
+        "col": "#8a2e2a",
+        "style": "flat"
+       }
+      }
+     ],
+     "items": [
+      {
+       "t": "lamp",
+       "u": 0.5,
+       "z": 8.55
+      },
+      {
+       "t": "number",
+       "u": 0.95,
+       "z": 8.0,
+       "text": "6"
+      }
+     ],
+     "wall": {
+      "col": "#ebe8e0",
+      "mat": "siding"
+     }
+    },
+    "2": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.13,
+       "z": 7.32,
+       "w": 1.05,
+       "h": 1.0,
+       "frame": "#efede6",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a4a3a"
+      }
+     ],
+     "wall": {
+      "col": "#ebe8e0",
+      "mat": "siding"
+     }
+    },
+    "3": {
+     "src": "sv",
+     "ops": [],
+     "wall": {
+      "col": "#ebe8e0",
+      "mat": "siding"
+     }
+    },
+    "4": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.43,
+       "z": 7.24,
+       "w": 1.35,
+       "h": 1.17,
+       "frame": "#efede6",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#8a4a3a"
+      },
+      {
+       "t": "window",
+       "u": 1.33,
+       "z": 5.48,
+       "w": 0.55,
+       "h": 0.45,
+       "frame": "#ecebe4",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none"
+      }
+     ]
+    },
+    "6": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 6.8,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    },
+    "7": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.6,
+       "z": 6.8,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "podole:428443697",
+    "podole:428443400"
+   ],
+   "plinth": {
+    "h": 1.0,
+    "col": "#8e4434",
+    "mat": "brick_red"
+   },
+   "dormers": [
+    {
+     "x": 19.57,
+     "n": 28.02,
+     "w": 1.75,
+     "h": 1.35,
+     "model": "gable",
+     "col": "#e8e6df",
+     "face": 4
+    },
+    {
+     "x": 16.26,
+     "n": 24.14,
+     "w": 1.75,
+     "h": 1.35,
+     "model": "gable",
+     "col": "#e8e6df",
+     "face": 4
+    }
+   ],
+   "chimneys": [
+    {
+     "x": 18.6,
+     "n": 23.0,
+     "top": 13.6,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "podole_16",
+   "note": "Podole 16: kremowa slepa sciana przy ulicy, czerwony dach trapezowy z PV",
+   "ring": [
+    [
+     -8.25,
+     27.83
+    ],
+    [
+     -10.34,
+     25.55
+    ],
+    [
+     -13.86,
+     21.67
+    ],
+    [
+     -5.74,
+     14.27
+    ],
+    [
+     -0.12,
+     20.44
+    ]
+   ],
+   "ground": 4.45,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -5.74,
+       14.27
+      ],
+      [
+       -0.12,
+       20.44
+      ],
+      [
+       -8.25,
+       27.83
+      ],
+      [
+       -13.86,
+       21.67
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 6.6,
+     "ridge": 9.7,
+     "mat": "roof_metal",
+     "col": "#96262c",
+     "over": 0.35,
+     "over_gable": 0.15,
+     "fascia": "#96262c",
+     "soffit": "#e9e6dc",
+     "gutter": "#e6e6e2"
+    }
+   ],
+   "wall": {
+    "col": "#f0e5b6",
+    "mat": "plaster"
+   },
+   "faces": {
+    "3": {
+     "src": "sv",
+     "ops": [],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 5.15,
+       "z": 6.5,
+       "col": "#d8dad8"
+      }
+     ],
+     "awnings": [
+      {
+       "u0": 5.3,
+       "u1": 8.3,
+       "z": 6.75,
+       "d": 0.45,
+       "col": "#dfe2df"
+      }
+     ]
+    },
+    "0": {
+     "src": "guess",
+     "ops": []
+    },
+    "1": {
+     "src": "guess",
+     "ops": []
+    },
+    "2": {
+     "src": "sv",
+     "ops": []
+    },
+    "4": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 7.4,
+       "z": 7.5,
+       "w": 0.75,
+       "h": 0.75,
+       "frame": "#6a3a30",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none"
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "podole:428444119",
+    "podole:1204490890",
+    "podole:941779948"
+   ],
+   "plinth": {
+    "h": 0.25,
+    "col": "#c9bfa0",
+    "mat": "plaster"
+   },
+   "pv": [
+    {
+     "poly": [
+      [
+       -5.85,
+       16.53
+      ],
+      [
+       -1.81,
+       20.97
+      ],
+      [
+       -3.73,
+       22.72
+      ],
+      [
+       -7.77,
+       18.28
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "podole_16_wiata",
+   "note": "wiata-magazyn przy Podole 16",
+   "ring": [
+    [
+     -0.12,
+     20.44
+    ],
+    [
+     4.13,
+     23.9
+    ],
+    [
+     -3.27,
+     30.79
+    ],
+    [
+     -6.89,
+     26.89
+    ]
+   ],
+   "ground": 4.45,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -0.12,
+       20.44
+      ],
+      [
+       4.13,
+       23.9
+      ],
+      [
+       -3.27,
+       30.79
+      ],
+      [
+       -6.89,
+       26.89
+      ]
+     ],
+     "model": "shed",
+     "eave": 6.75,
+     "ridge": 7.25,
+     "mat": "roof_corrugated",
+     "col": "#e2e4e2",
+     "over": 0.45,
+     "over_gable": 0.25,
+     "fascia": "#d8dad8",
+     "soffit": "#d8dad8",
+     "gutter": "#d8dad8",
+     "high": 2
+    }
+   ],
+   "wall": {
+    "col": "#f0e5b6",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": []
+    },
+    "1": {
+     "src": "guess",
+     "ops": []
+    },
+    "2": {
+     "src": "guess",
+     "ops": []
+    },
+    "3": {
+     "src": "guess",
+     "ops": []
+    }
+   }
+  },
+  {
+   "id": "podole_16_szopa",
+   "note": "niska szopa za brama",
+   "ring": [
+    [
+     -19.37,
+     20.54
+    ],
+    [
+     -12.3,
+     13.53
+    ],
+    [
+     -8.68,
+     16.48
+    ],
+    [
+     -16.56,
+     23.67
+    ]
+   ],
+   "ground": 4.4,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -19.37,
+       20.54
+      ],
+      [
+       -12.3,
+       13.53
+      ],
+      [
+       -8.68,
+       16.48
+      ],
+      [
+       -16.56,
+       23.67
+      ]
+     ],
+     "model": "shed",
+     "eave": 6.3,
+     "ridge": 6.8,
+     "mat": "roof_metal",
+     "col": "#8c2e30",
+     "over": 0.25,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 2
+    }
+   ],
+   "wall": {
+    "col": "#c9bfa8",
+    "mat": "brick_white"
+   },
+   "faces": {
+    "0": {
+     "src": "guess",
+     "ops": []
+    },
+    "1": {
+     "src": "guess",
+     "ops": []
+    },
+    "2": {
+     "src": "guess",
+     "ops": []
+    },
+    "3": {
+     "src": "guess",
+     "ops": []
+    }
+   }
+  },
+  {
+   "id": "podole_1",
+   "note": "Podole 1: rozowy szczyt do ulicy, zolte drzwi, niesymetryczny dach, bialy cokol",
+   "ring": [
+    [
+     40.24,
+     62.52
+    ],
+    [
+     45.19,
+     68.51
+    ],
+    [
+     38.29,
+     74.2
+    ],
+    [
+     33.36,
+     68.2
+    ]
+   ],
+   "ground": 4.95,
+   "roofs": [
+    {
+     "poly": [
+      [
+       40.24,
+       62.52
+      ],
+      [
+       43.81,
+       66.84
+      ],
+      [
+       36.95,
+       72.51
+      ],
+      [
+       33.38,
+       68.19
+      ]
+     ],
+     "model": "shed",
+     "eave": 7.3,
+     "ridge": 10.1,
+     "mat": "roof_corrugated",
+     "col": "#a3a29c",
+     "over": 0.25,
+     "over_gable": 0.1,
+     "fascia": "#c9c9c4",
+     "soffit": "#6a4a38",
+     "gutter": false,
+     "high": 1
+    },
+    {
+     "poly": [
+      [
+       43.81,
+       66.84
+      ],
+      [
+       45.19,
+       68.51
+      ],
+      [
+       38.33,
+       74.18
+      ],
+      [
+       36.95,
+       72.51
+      ]
+     ],
+     "model": "shed",
+     "eave": 9.2,
+     "ridge": 10.1,
+     "mat": "roof_corrugated",
+     "col": "#a3a29c",
+     "over": 0.2,
+     "over_gable": 0.1,
+     "fascia": "#c9c9c4",
+     "soffit": "#6a4a38",
+     "gutter": false,
+     "high": 3
+    }
+   ],
+   "wall": {
+    "col": "#d49a86",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "door",
+       "u": 1.47,
+       "z": 4.95,
+       "w": 0.85,
+       "h": 1.95,
+       "col": "#b98a3a",
+       "steps": 1,
+       "step_dir": "front"
+      },
+      {
+       "t": "window",
+       "u": 4.75,
+       "z": 5.95,
+       "w": 1.1,
+       "h": 1.3,
+       "frame": "#e8e6de",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none",
+       "surround": "#efeee8",
+       "sill": "#7a6a5a"
+      }
+     ],
+     "items": [
+      {
+       "t": "meter",
+       "u": 6.25,
+       "z": 6.3,
+       "col": "#d0d0cc"
+      },
+      {
+       "t": "downpipe",
+       "u": 0.08,
+       "z": 7.2,
+       "col": "#b4b8b8"
+      }
+     ],
+     "bands": [
+      {
+       "z0": 7.85,
+       "z1": 8.8,
+       "u0": 5.07,
+       "u1": 5.92,
+       "col": "#6e5846",
+       "mat": "wood_planks",
+       "d": 0.05
+      },
+      {
+       "z0": 4.6,
+       "z1": 5.65,
+       "u0": 0,
+       "u1": 1.05,
+       "col": "#e9e7e0",
+       "mat": "plaster",
+       "d": 0.02
+      },
+      {
+       "z0": 4.6,
+       "z1": 5.65,
+       "u0": 1.9,
+       "u1": 7.77,
+       "col": "#e9e7e0",
+       "mat": "plaster",
+       "d": 0.02
+      }
+     ]
+    },
+    "1": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 5.95,
+       "w": 1.1,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    },
+    "2": {
+     "src": "guess",
+     "ops": []
+    },
+    "3": {
+     "src": "guess",
+     "ops": []
+    }
+   },
+   "replaces": [
+    "podole:428443351"
+   ]
+  },
+  {
+   "id": "podole_2",
+   "note": "Podole 2: drewniana chata z desek, koniec SW z kamienia, czarny dach",
+   "ring": [
+    [
+     48.99,
+     60.45
+    ],
+    [
+     41.64,
+     52.85
+    ],
+    [
+     45.47,
+     49.14
+    ],
+    [
+     52.82,
+     56.75
+    ]
+   ],
+   "ground": 4.6,
+   "roofs": [
+    {
+     "poly": [
+      [
+       48.99,
+       60.45
+      ],
+      [
+       41.64,
+       52.85
+      ],
+      [
+       45.47,
+       49.14
+      ],
+      [
+       52.82,
+       56.75
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.75,
+     "ridge": 10.45,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.45,
+     "over_gable": 0.25,
+     "fascia": "#4a3a30",
+     "soffit": "#6a5444",
+     "gutter": "#7a7c80"
+    }
+   ],
+   "wall": {
+    "col": "#8a6b4c",
+    "mat": "wood_planks"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.75,
+       "z": 5.92,
+       "w": 1.2,
+       "h": 1.62,
+       "frame": "#e6e2d6",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#d8d4c8"
+      },
+      {
+       "t": "window",
+       "u": 5.48,
+       "z": 5.91,
+       "w": 1.15,
+       "h": 1.64,
+       "frame": "#e6e2d6",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#d8d4c8"
+      },
+      {
+       "t": "door",
+       "u": 8.2,
+       "z": 5.07,
+       "w": 0.95,
+       "h": 2.15,
+       "col": "#9a6c36",
+       "steps": 4,
+       "step_dir": "front",
+       "step_col": "#4a4440"
+      },
+      {
+       "t": "window",
+       "u": 9.28,
+       "z": 6.0,
+       "w": 0.85,
+       "h": 1.35,
+       "frame": "#d8d4c8",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "blind"
+      }
+     ],
+     "bands": [
+      {
+       "z0": 4.3,
+       "z1": 5.55,
+       "u0": 0,
+       "u1": 7.7,
+       "col": "#6d4a34",
+       "mat": "wood_planks",
+       "d": 0.03
+      },
+      {
+       "z0": 4.3,
+       "z1": 7.7,
+       "u0": 8.7,
+       "u1": 10.57,
+       "col": "#8f8b88",
+       "mat": "plaster_worn",
+       "d": 0.02
+      }
+     ]
+    },
+    "3": {
+     "src": "sv",
+     "ops": [],
+     "wall": {
+      "col": "#8f8b88",
+      "mat": "plaster_worn"
+     },
+     "bands": [
+      {
+       "z0": 7.7,
+       "z1": 10.4,
+       "u0": 0,
+       "u1": 5.33,
+       "col": "#8a7a62",
+       "mat": "wood_planks",
+       "d": 0.04
+      }
+     ]
+    },
+    "1": {
+     "src": "guess",
+     "ops": [],
+     "wall": {
+      "col": "#b4aa98",
+      "mat": "stone_grey"
+     }
+    },
+    "2": {
+     "src": "guess",
+     "ops": []
+    }
+   },
+   "replaces": [
+    "podole:428443468"
+   ],
+   "chimneys": [
+    {
+     "x": 46.6,
+     "n": 54.0,
+     "top": 11.0,
+     "w": 0.45,
+     "d": 0.45,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "podole_4_stodola",
+   "note": "stodola z kamienia z drewnianym szczytem",
+   "ring": [
+    [
+     44.29,
+     46.62
+    ],
+    [
+     41.45,
+     43.65
+    ],
+    [
+     46.0,
+     39.55
+    ],
+    [
+     48.86,
+     42.31
+    ]
+   ],
+   "ground": 4.5,
+   "roofs": [
+    {
+     "poly": [
+      [
+       44.29,
+       46.62
+      ],
+      [
+       41.45,
+       43.65
+      ],
+      [
+       46.0,
+       39.55
+      ],
+      [
+       48.86,
+       42.31
+      ]
+     ],
+     "model": "gable_v",
+     "eave": 7.0,
+     "ridge": 8.7,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.25,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#b8ae9c",
+    "mat": "stone_grey"
+   },
+   "faces": {
+    "0": {
+     "src": "guess",
+     "ops": []
+    },
+    "1": {
+     "src": "guess",
+     "ops": []
+    },
+    "2": {
+     "src": "guess",
+     "ops": []
+    },
+    "3": {
+     "src": "sv",
+     "ops": [],
+     "bands": [
+      {
+       "z0": 6.6,
+       "z1": 8.7,
+       "u0": 0.2,
+       "u1": 3.9,
+       "col": "#6a5a4a",
+       "mat": "wood_planks",
+       "d": 0.04
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "podole:1319137489"
+   ]
+  },
+  {
+   "id": "podole_3",
+   "note": "Podole 3",
+   "ring": [
+    [
+     20.2,
+     41.15
+    ],
+    [
+     30.22,
+     51.38
+    ],
+    [
+     24.92,
+     56.2
+    ],
+    [
+     15.26,
+     45.56
+    ]
+   ],
+   "ground": 4.95,
+   "roofs": [
+    {
+     "poly": [
+      [
+       20.2,
+       41.15
+      ],
+      [
+       30.22,
+       51.38
+      ],
+      [
+       24.92,
+       56.2
+      ],
+      [
+       15.26,
+       45.56
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 8.55,
+     "ridge": 11.4,
+     "mat": "roof_satin",
+     "col": "#5c3c36",
+     "over": 0.5,
+     "over_gable": 0.25,
+     "fascia": "#3e2a24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a302a"
+    }
+   ],
+   "wall": {
+    "col": "#eee5d8",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.06,
+       "z": 6.28,
+       "w": 1.22,
+       "h": 1.4,
+       "frame": "#a8642e",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#5a3a2c"
+      },
+      {
+       "t": "window",
+       "u": 6.61,
+       "z": 6.28,
+       "w": 1.22,
+       "h": 1.4,
+       "frame": "#a8642e",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#5a3a2c"
+      }
+     ],
+     "items": [
+      {
+       "t": "meter",
+       "u": 12.6,
+       "z": 6.45,
+       "col": "#d6d4cc"
+      },
+      {
+       "t": "downpipe",
+       "u": 0.1,
+       "z": 8.4,
+       "col": "#4a302a"
+      },
+      {
+       "t": "downpipe",
+       "u": 13.45,
+       "z": 8.4,
+       "col": "#4a302a"
+      },
+      {
+       "t": "number",
+       "u": 13.95,
+       "z": 7.3,
+       "text": "3"
+      }
+     ]
+    },
+    "1": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "door",
+       "u": 1.75,
+       "z": 5.52,
+       "w": 0.97,
+       "h": 1.82,
+       "col": "#6a4226",
+       "glass": 0.3,
+       "steps": 3,
+       "step_dir": "front",
+       "canopy": {
+        "w": 1.7,
+        "d": 0.8,
+        "col": "#4a302a",
+        "style": "round"
+       }
+      },
+      {
+       "t": "window",
+       "u": 3.41,
+       "z": 6.49,
+       "w": 0.95,
+       "h": 0.95,
+       "frame": "#a8642e",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    },
+    "2": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 6.4,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 9.0,
+       "z": 6.4,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    },
+    "3": {
+     "src": "sv",
+     "ops": [],
+     "items": [
+      {
+       "t": "dish",
+       "u": 1.6,
+       "z": 8.0,
+       "col": "#e0e0dc"
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "podole:428443741"
+   ],
+   "plinth": {
+    "h": 0.42,
+    "col": "#bb8e82",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": 26.02,
+     "n": 52.24,
+     "top": 12.0,
+     "w": 0.45,
+     "d": 0.6,
+     "mat": "brick_red"
+    }
+   ],
+   "extras": [
+    {
+     "t": "stairs",
+     "poly": [
+      [
+       30.38,
+       50.81
+      ],
+      [
+       31.06,
+       51.79
+      ],
+      [
+       30.15,
+       52.25
+      ],
+      [
+       29.48,
+       51.3
+      ]
+     ],
+     "z0": 4.67,
+     "z1": 5.2,
+     "mat": "concrete",
+     "col": "#8a6a5a"
+    }
+   ]
+  },
+  {
+   "id": "podole_3_nadbudowka",
+   "note": "blaszane poddasze nad Podole 3",
+   "ring": [
+    [
+     18.52,
+     43.01
+    ],
+    [
+     25.97,
+     50.61
+    ],
+    [
+     24.04,
+     52.5
+    ],
+    [
+     16.59,
+     44.9
+    ]
+   ],
+   "ground": 4.95,
+   "roofs": [
+    {
+     "poly": [
+      [
+       18.52,
+       43.01
+      ],
+      [
+       25.97,
+       50.61
+      ],
+      [
+       24.04,
+       52.5
+      ],
+      [
+       16.59,
+       44.9
+      ]
+     ],
+     "model": "shed",
+     "eave": 11.55,
+     "ridge": 11.75,
+     "mat": "roof_metal",
+     "col": "#5c3c36",
+     "over": 0.3,
+     "over_gable": 0.1,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 2
+    }
+   ],
+   "wall": {
+    "col": "#6e4a40",
+    "mat": "siding"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 4.1,
+       "z": 10.3,
+       "w": 0.8,
+       "h": 0.65,
+       "frame": "#d8cfc0",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none"
+      },
+      {
+       "t": "window",
+       "u": 7.75,
+       "z": 10.3,
+       "w": 0.8,
+       "h": 0.65,
+       "frame": "#d8cfc0",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "podole_3_szopa",
+   "note": "biala szopka",
+   "ring": [
+    [
+     33.18,
+     54.4
+    ],
+    [
+     35.8,
+     57.08
+    ],
+    [
+     33.38,
+     59.46
+    ],
+    [
+     30.75,
+     56.78
+    ]
+   ],
+   "ground": 4.95,
+   "roofs": [
+    {
+     "poly": [
+      [
+       33.18,
+       54.4
+      ],
+      [
+       35.8,
+       57.08
+      ],
+      [
+       33.38,
+       59.46
+      ],
+      [
+       30.75,
+       56.78
+      ]
+     ],
+     "model": "shed",
+     "eave": 7.0,
+     "ridge": 7.55,
+     "mat": "roof_corrugated",
+     "col": "#b9bec0",
+     "over": 0.35,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 2
+    }
+   ],
+   "wall": {
+    "col": "#efede8",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 0.1,
+       "z": 6.9,
+       "col": "#8a3a30"
+      }
+     ],
+     "bands": [
+      {
+       "z0": 5.5,
+       "z1": 6.2,
+       "u0": 1.68,
+       "u1": 2.32,
+       "col": "#cbb894",
+       "mat": "wood_planks",
+       "d": 0.05
+      }
+     ]
+    },
+    "3": {
+     "src": "sv",
+     "ops": []
+    }
+   },
+   "replaces": [
+    "podole:1319137505"
+   ]
+  },
+  {
+   "id": "podole_4",
+   "note": "Podole 4",
+   "ring": [
+    [
+     38.54,
+     49.86
+    ],
+    [
+     29.09,
+     39.959999999999994
+    ],
+    [
+     33.62,
+     35.629999999999995
+    ],
+    [
+     43.07,
+     45.53
+    ]
+   ],
+   "ground": 4.65,
+   "roofs": [
+    {
+     "poly": [
+      [
+       38.54,
+       49.86
+      ],
+      [
+       29.09,
+       39.959999999999994
+      ],
+      [
+       33.62,
+       35.629999999999995
+      ],
+      [
+       43.07,
+       45.53
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 8.75,
+     "ridge": 11.45,
+     "mat": "roof_satin",
+     "col": "#2a2a2c",
+     "over": 0.5,
+     "over_gable": 0.25,
+     "fascia": "#3e2a24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a302a"
+    }
+   ],
+   "wall": {
+    "col": "#e8d8bc",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.29,
+       "z": 7.31,
+       "w": 0.94,
+       "h": 0.6,
+       "frame": "#8a5a32",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none"
+      },
+      {
+       "t": "window",
+       "u": 7.0,
+       "z": 6.3,
+       "w": 1.7,
+       "h": 1.6,
+       "frame": "#8a5a32",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#6a4a3a"
+      },
+      {
+       "t": "window",
+       "u": 11.28,
+       "z": 6.3,
+       "w": 1.75,
+       "h": 1.55,
+       "frame": "#8a5a32",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#6a4a3a"
+      }
+     ],
+     "items": [
+      {
+       "t": "meter",
+       "u": 0.85,
+       "z": 6.25,
+       "col": "#cfcdc4"
+      },
+      {
+       "t": "downpipe",
+       "u": 0.08,
+       "z": 8.6,
+       "col": "#3e2a24"
+      },
+      {
+       "t": "downpipe",
+       "u": 13.6,
+       "z": 8.6,
+       "col": "#3e2a24"
+      },
+      {
+       "t": "number",
+       "u": 0.25,
+       "z": 6.9,
+       "text": "4"
+      }
+     ]
+    },
+    "1": {
+     "src": "sv",
+     "ops": []
+    },
+    "2": {
+     "src": "guess",
+     "ops": []
+    },
+    "3": {
+     "src": "guess",
+     "ops": []
+    }
+   },
+   "replaces": [
+    "podole:428443422"
+   ],
+   "plinth": {
+    "h": 0.55,
+    "col": "#6e605a",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": 38.5,
+     "n": 45.33,
+     "top": 12.6,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "plaster_worn",
+     "col": "#3a3432"
+    }
+   ]
+  },
+  {
+   "id": "podole_5",
+   "note": "Podole 5: szary tynk, dwukondygnacyjny, drewniany balkon wzdluz elewacji SE",
+   "ring": [
+    [
+     -17.74,
+     37.21
+    ],
+    [
+     -9.01,
+     47.01
+    ],
+    [
+     -16.17,
+     53.41
+    ],
+    [
+     -24.92,
+     43.6
+    ]
+   ],
+   "ground": 4.85,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -17.74,
+       37.21
+      ],
+      [
+       -9.01,
+       47.01
+      ],
+      [
+       -16.17,
+       53.41
+      ],
+      [
+       -24.92,
+       43.6
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 10.7,
+     "ridge": 14.0,
+     "mat": "roof_satin",
+     "col": "#3f3531",
+     "over": 0.8,
+     "over_gable": 0.7,
+     "fascia": "#3a2820",
+     "soffit": "#8a5a3a",
+     "gutter": "#3a2a24"
+    }
+   ],
+   "wall": {
+    "col": "#c4c0b6",
+    "mat": "plaster"
+   },
+   "faces": {
+    "1": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.55,
+       "z": 5.55,
+       "w": 1.57,
+       "h": 1.35,
+       "frame": "#5a3420",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#4a3428"
+      },
+      {
+       "t": "window",
+       "u": 5.65,
+       "z": 6.6,
+       "w": 0.8,
+       "h": 0.55,
+       "frame": "#5a3420",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none"
+      },
+      {
+       "t": "window",
+       "u": 5.65,
+       "z": 9.4,
+       "w": 0.8,
+       "h": 0.55,
+       "frame": "#5a3420",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none"
+      },
+      {
+       "t": "window",
+       "u": 3.47,
+       "z": 11.25,
+       "w": 0.8,
+       "h": 1.35,
+       "frame": "#5a3420",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "side"
+      },
+      {
+       "t": "window",
+       "u": 5.65,
+       "z": 11.25,
+       "w": 0.8,
+       "h": 1.35,
+       "frame": "#5a3420",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "side"
+      }
+     ],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 0.06,
+       "z": 10.5,
+       "col": "#8a8a88"
+      }
+     ],
+     "bands": [
+      {
+       "z0": 6.2,
+       "z1": 7.5,
+       "u0": 7.0,
+       "u1": 9.4,
+       "col": "#cfc9b4",
+       "mat": "plaster",
+       "d": 0.01
+      }
+     ]
+    },
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.2,
+       "z": 5.75,
+       "w": 1.4,
+       "h": 1.3,
+       "frame": "#5a3420",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#4a3428"
+      },
+      {
+       "t": "door",
+       "u": 5.2,
+       "z": 5.0,
+       "w": 1.0,
+       "h": 2.1,
+       "col": "#6a3e24",
+       "glass": 0.35
+      },
+      {
+       "t": "window",
+       "u": 8.3,
+       "z": 5.75,
+       "w": 1.4,
+       "h": 1.3,
+       "frame": "#5a3420",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#4a3428"
+      },
+      {
+       "t": "door",
+       "u": 11.3,
+       "z": 5.0,
+       "w": 1.0,
+       "h": 2.1,
+       "col": "#6a3e24",
+       "glass": 0.35
+      },
+      {
+       "t": "window",
+       "u": 2.2,
+       "z": 8.45,
+       "w": 1.4,
+       "h": 1.3,
+       "frame": "#5a3420",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#4a3428"
+      },
+      {
+       "t": "door",
+       "u": 5.2,
+       "z": 7.98,
+       "w": 0.9,
+       "h": 2.1,
+       "col": "#6a3e24",
+       "glass": 0.6,
+       "steps": 0
+      },
+      {
+       "t": "window",
+       "u": 8.3,
+       "z": 8.45,
+       "w": 1.4,
+       "h": 1.3,
+       "frame": "#5a3420",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#4a3428"
+      },
+      {
+       "t": "door",
+       "u": 11.3,
+       "z": 7.98,
+       "w": 0.9,
+       "h": 2.1,
+       "col": "#6a3e24",
+       "glass": 0.6,
+       "steps": 0
+      }
+     ],
+     "balconies": [
+      {
+       "u0": 0.0,
+       "u1": 13.1,
+       "z": 7.95,
+       "d": 1.3,
+       "rail": "wood",
+       "rail_col": "#cc7e36",
+       "rail_h": 1.0,
+       "slab": "#b0703a",
+       "posts": true,
+       "roof": true,
+       "roof_col": "#3f3531"
+      }
+     ]
+    },
+    "2": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 4.0,
+       "z": 5.75,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#5a3420",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 9.0,
+       "z": 8.45,
+       "w": 1.2,
+       "h": 1.3,
+       "frame": "#5a3420",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    },
+    "3": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3,
+       "z": 8.4,
+       "w": 1.1,
+       "h": 1.3,
+       "frame": "#5a3420",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "podole:428443398"
+   ],
+   "plinth": {
+    "h": 0.25,
+    "col": "#4a3e3c",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": -14.5,
+     "n": 43.0,
+     "top": 15.0,
+     "w": 0.6,
+     "d": 0.6,
+     "mat": "brick_red",
+     "col": "#5a5a58"
+    }
+   ],
+   "extras": [
+    {
+     "t": "stairs",
+     "poly": [
+      [
+       -3.56,
+       47.98
+      ],
+      [
+       -5.21,
+       48.85
+      ],
+      [
+       -7.2,
+       46.3
+      ],
+      [
+       -5.47,
+       44.7
+      ]
+     ],
+     "z0": 4.2,
+     "z1": 4.8,
+     "mat": "paving",
+     "col": "#a89f92"
+    }
+   ]
+  },
+  {
+   "id": "podole_garaz_dlugi",
+   "note": "dlugi garaz po NE stronie odnogi",
+   "ring": [
+    [
+     -24.6,
+     75.1
+    ],
+    [
+     -13.51,
+     66.29
+    ],
+    [
+     -9.51,
+     71.28
+    ],
+    [
+     -20.6,
+     80.1
+    ]
+   ],
+   "ground": 4.1,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -24.6,
+       75.1
+      ],
+      [
+       -13.51,
+       66.29
+      ],
+      [
+       -9.51,
+       71.28
+      ],
+      [
+       -20.6,
+       80.1
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.1,
+     "ridge": 10.0,
+     "mat": "roof_satin",
+     "col": "#4a3a36",
+     "over": 0.2,
+     "over_gable": 0.15,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#dcdcd8",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 7.8,
+       "z": 4.1,
+       "w": 3.0,
+       "h": 2.6,
+       "col": "#46281f",
+       "mat": "wood_planks"
+      }
+     ],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 5.7,
+       "z": 7.0,
+       "col": "#4a2c24"
+      }
+     ]
+    },
+    "1": {
+     "src": "guess",
+     "ops": []
+    },
+    "2": {
+     "src": "guess",
+     "ops": []
+    },
+    "3": {
+     "src": "sv",
+     "ops": []
+    }
+   },
+   "replaces": [
+    "podole:428443669"
+   ]
+  },
+  {
+   "id": "podole_garaz_bialy",
+   "note": "bialy warsztat z brazowymi wrotami",
+   "ring": [
+    [
+     -13.51,
+     66.29
+    ],
+    [
+     -6.43,
+     60.63
+    ],
+    [
+     -2.42,
+     65.6
+    ],
+    [
+     -9.51,
+     71.28
+    ]
+   ],
+   "ground": 4.4,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -13.51,
+       66.29
+      ],
+      [
+       -6.43,
+       60.63
+      ],
+      [
+       -2.42,
+       65.6
+      ],
+      [
+       -9.51,
+       71.28
+      ]
+     ],
+     "model": "shed",
+     "eave": 7.65,
+     "ridge": 7.95,
+     "mat": "roof_corrugated",
+     "col": "#c8cbcc",
+     "over": 0.25,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 2
+    }
+   ],
+   "wall": {
+    "col": "#e6e6e2",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 2.85,
+       "z": 4.1,
+       "w": 2.6,
+       "h": 2.7,
+       "col": "#46281f",
+       "mat": "wood_planks"
+      },
+      {
+       "t": "door",
+       "u": 5.33,
+       "z": 4.2,
+       "w": 0.95,
+       "h": 2.2,
+       "col": "#6a3e30",
+       "steps": 0
+      },
+      {
+       "t": "garage",
+       "u": 7.45,
+       "z": 4.1,
+       "w": 3.15,
+       "h": 3.2,
+       "col": "#46281f",
+       "mat": "wood_planks"
+      }
+     ]
+    },
+    "1": {
+     "src": "guess",
+     "ops": []
+    },
+    "2": {
+     "src": "guess",
+     "ops": []
+    }
+   },
+   "replaces": [
+    "podole:428443364"
+   ]
+  },
+  {
+   "id": "podole_13",
+   "note": "Podole 13: pomaranczowy, czerwona blachodachowka",
+   "ring": [
+    [
+     -38.8,
+     61.56
+    ],
+    [
+     -49.61,
+     72.38
+    ],
+    [
+     -57.0,
+     64.99
+    ],
+    [
+     -46.19,
+     54.16
+    ]
+   ],
+   "ground": 2.9,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -38.8,
+       61.56
+      ],
+      [
+       -49.61,
+       72.38
+      ],
+      [
+       -57.0,
+       64.99
+      ],
+      [
+       -46.19,
+       54.16
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.5,
+     "ridge": 11.35,
+     "mat": "roof_gloss",
+     "col": "#b23a2e",
+     "over": 0.5,
+     "over_gable": 0.3,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#bf7a48",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 4.0,
+       "w": 1.5,
+       "h": 1.25,
+       "frame": "#4a3428",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 7.5,
+       "z": 4.0,
+       "w": 1.5,
+       "h": 1.25,
+       "frame": "#4a3428",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 12.6,
+       "z": 4.0,
+       "w": 1.2,
+       "h": 1.25,
+       "frame": "#4a3428",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    },
+    "1": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 4.0,
+       "w": 1.3,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 6.0,
+       "z": 6.6,
+       "w": 1.3,
+       "h": 1.2,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    },
+    "2": {
+     "src": "guess",
+     "ops": []
+    },
+    "3": {
+     "src": "sv",
+     "ops": [],
+     "wall": {
+      "col": "#eadfd2",
+      "mat": "plaster"
+     },
+     "bands": [
+      {
+       "z0": 4.6,
+       "z1": 7.0,
+       "u0": 0,
+       "u1": 5.3,
+       "col": "#d9a888",
+       "mat": "plaster",
+       "d": 0.02
+      },
+      {
+       "z0": 4.6,
+       "z1": 7.0,
+       "u0": 5.85,
+       "u1": 10.45,
+       "col": "#d9a888",
+       "mat": "plaster",
+       "d": 0.02
+      },
+      {
+       "z0": 4.6,
+       "z1": 12.3,
+       "u0": 5.36,
+       "u1": 5.9,
+       "col": "#a25a38",
+       "mat": "plaster",
+       "d": 0.05
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "podole:428443862"
+   ],
+   "plinth": {
+    "h": 0.4,
+    "col": "#7a5a4a",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": -48.5,
+     "n": 63.0,
+     "top": 12.2,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "podole_9",
+   "note": "Podole 9: parterowy, front z brazowych desek od strony sciezki, jasna cegla",
+   "ring": [
+    [
+     -43.19,
+     26.24
+    ],
+    [
+     -38.92,
+     21.79
+    ],
+    [
+     -27.33,
+     32.92
+    ],
+    [
+     -31.59,
+     37.36
+    ]
+   ],
+   "ground": 4.5,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -38.92,
+       21.79
+      ],
+      [
+       -27.33,
+       32.92
+      ],
+      [
+       -31.59,
+       37.36
+      ],
+      [
+       -43.19,
+       26.24
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.65,
+     "ridge": 10.1,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.45,
+     "over_gable": 0.3,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#b9b4aa",
+    "mat": "plaster"
+   },
+   "faces": {
+    "3": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 6.1,
+       "z": 5.45,
+       "w": 0.9,
+       "h": 1.45,
+       "frame": "#e8e4da",
+       "panes": [
+        1,
+        2
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 8.8,
+       "z": 5.45,
+       "w": 0.9,
+       "h": 1.45,
+       "frame": "#e8e4da",
+       "panes": [
+        1,
+        2
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 10.7,
+       "z": 5.45,
+       "w": 0.9,
+       "h": 1.45,
+       "frame": "#e8e4da",
+       "panes": [
+        1,
+        2
+       ],
+       "curtain": "lace"
+      }
+     ],
+     "bands": [
+      {
+       "z0": 4.4,
+       "z1": 7.65,
+       "u0": 0.0,
+       "u1": 3.3,
+       "col": "#cac6bb",
+       "mat": "plaster",
+       "d": 0.02
+      },
+      {
+       "z0": 4.4,
+       "z1": 7.65,
+       "u0": 3.3,
+       "u1": 12.0,
+       "col": "#a4632c",
+       "mat": "wood_planks",
+       "d": 0.03
+      }
+     ]
+    },
+    "2": {
+     "src": "sv",
+     "ops": [],
+     "wall": {
+      "col": "#dcdad4",
+      "mat": "plaster"
+     }
+    },
+    "1": {
+     "src": "guess",
+     "ops": []
+    },
+    "0": {
+     "src": "guess",
+     "ops": []
+    }
+   },
+   "replaces": [
+    "podole:428443316"
+   ]
+  },
+  {
+   "id": "podole_15",
+   "note": "Podole 15: bialy, czarny dach, pomaranczowa brama garazowa",
+   "ring": [
+    [
+     -43.87,
+     36.39
+    ],
+    [
+     -33.55,
+     48.15
+    ],
+    [
+     -38.2,
+     52.21
+    ],
+    [
+     -48.52,
+     40.45
+    ]
+   ],
+   "ground": 3.5,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -43.87,
+       36.39
+      ],
+      [
+       -33.55,
+       48.15
+      ],
+      [
+       -38.2,
+       52.21
+      ],
+      [
+       -48.52,
+       40.45
+      ]
+     ],
+     "model": "hip",
+     "eave": 8.3,
+     "ridge": 11.1,
+     "mat": "roof_gloss",
+     "col": "#2f3034",
+     "over": 0.5,
+     "over_gable": 0.35,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#e9e7e2",
+    "mat": "plaster"
+   },
+   "faces": {
+    "1": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 3.0,
+       "z": 3.65,
+       "w": 2.9,
+       "h": 2.8,
+       "col": "#a8662c",
+       "mat": "wood_planks"
+      }
+     ]
+    },
+    "0": {
+     "src": "guess",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.5,
+       "z": 4.5,
+       "w": 1.4,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 9,
+       "z": 4.5,
+       "w": 1.4,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 3.5,
+       "z": 6.8,
+       "w": 1.4,
+       "h": 1.2,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 12.6,
+       "z": 6.8,
+       "w": 1.4,
+       "h": 1.4,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ],
+     "balconies": [
+      {
+       "u0": 10.6,
+       "u1": 15.4,
+       "z": 7.8,
+       "d": 0.9,
+       "rail": "bars",
+       "rail_col": "#2e3a2c",
+       "slab": "#e0ddd4"
+      }
+     ]
+    },
+    "2": {
+     "src": "guess",
+     "ops": []
+    },
+    "3": {
+     "src": "guess",
+     "ops": []
+    }
+   },
+   "replaces": [
+    "podole:464693934"
+   ],
+   "skylights": [
+    {
+     "x": -37.35,
+     "n": 49.4,
+     "w": 0.7,
+     "h": 1.0
+    },
+    {
+     "x": -36.45,
+     "n": 48.6,
+     "w": 0.7,
+     "h": 1.0
+    }
+   ]
+  },
+  {
+   "id": "vp_2879.2",
+   "note": "szary garaz, czerwona brama",
+   "ring": [
+    [
+     41.58,
+     93.5
+    ],
+    [
+     39.4,
+     95.35
+    ],
+    [
+     36.15,
+     91.5
+    ],
+    [
+     32.54,
+     94.56
+    ],
+    [
+     29.1,
+     90.48
+    ],
+    [
+     34.9,
+     85.59
+    ]
+   ],
+   "ground": 4.69,
+   "roofs": [
+    {
+     "poly": [
+      [
+       29.1,
+       90.49
+      ],
+      [
+       34.89,
+       85.59
+      ],
+      [
+       38.33,
+       89.66
+      ],
+      [
+       32.54,
+       94.56
+      ]
+     ],
+     "model": "shed",
+     "eave": 8.85,
+     "ridge": 9.92,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 2
+    },
+    {
+     "poly": [
+      [
+       34.89,
+       85.59
+      ],
+      [
+       41.58,
+       93.5
+      ],
+      [
+       39.4,
+       95.34
+      ],
+      [
+       32.71,
+       87.43
+      ]
+     ],
+     "model": "shed",
+     "eave": 8.7,
+     "ridge": 9.0,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 3
+    }
+   ],
+   "wall": {
+    "col": "#8e908a",
+    "mat": "plaster"
+   },
+   "faces": {
+    "4": {
+     "src": "sv",
+     "ops": []
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2879.2_BUD"
+   ]
+  },
+  {
+   "id": "vp_2880.2",
+   "note": "kamienna stodolka, szczyt z desek",
+   "ring": [
+    [
+     37.57,
+     83.54
+    ],
+    [
+     43.18,
+     89.68
+    ],
+    [
+     40.58,
+     92.06
+    ],
+    [
+     34.97,
+     85.91
+    ]
+   ],
+   "ground": 4.67,
+   "roofs": [
+    {
+     "poly": [
+      [
+       37.57,
+       83.54
+      ],
+      [
+       43.18,
+       89.68
+      ],
+      [
+       40.58,
+       92.05
+      ],
+      [
+       34.97,
+       85.91
+      ]
+     ],
+     "model": "shed",
+     "eave": 7.71,
+     "ridge": 9.21,
+     "mat": "eternit",
+     "col": "#3e3a36",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 2
+    }
+   ],
+   "wall": {
+    "col": "#6f6c64",
+    "mat": "plaster_peeled"
+   },
+   "faces": {
+    "3": {
+     "src": "sv",
+     "ops": [],
+     "bands": [
+      {
+       "z0": 4.6,
+       "z1": 5.9,
+       "col": "#5c5a55",
+       "mat": "block_aerated",
+       "d": 0.02
+      },
+      {
+       "z0": 6.89,
+       "z1": 8.98,
+       "u0": 0.08,
+       "u1": 3.44,
+       "col": "#2a2724",
+       "mat": "wood_planks",
+       "d": 0.04
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2880.2_BUD"
+   ]
+  },
+  {
+   "id": "vp_osm1319137501",
+   "note": "wysoki garaz z bloczkow i cegly",
+   "ring": [
+    [
+     30.53,
+     106.74
+    ],
+    [
+     25.93,
+     110.45
+    ],
+    [
+     17.4,
+     99.88
+    ],
+    [
+     21.99,
+     96.17
+    ]
+   ],
+   "ground": 4.81,
+   "roofs": [
+    {
+     "poly": [
+      [
+       21.99,
+       96.17
+      ],
+      [
+       30.53,
+       106.74
+      ],
+      [
+       25.93,
+       110.45
+      ],
+      [
+       17.4,
+       99.88
+      ]
+     ],
+     "model": "flat",
+     "eave": 11.07,
+     "ridge": 11.12,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#8c6a5e",
+    "mat": "brick_white"
+   },
+   "faces": {
+    "2": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 3.0,
+       "z": 4.81,
+       "w": 3.0,
+       "h": 2.9,
+       "col": "#4d6276",
+       "mat": "paint"
+      }
+     ],
+     "bands": [
+      {
+       "z0": 7.81,
+       "mat": "aerated",
+       "col": "#8e8f8c"
+      },
+      {
+       "u0": 0.9,
+       "u1": 4.4,
+       "z0": 8.0,
+       "z1": 9.9,
+       "mat": "wood_painted",
+       "col": "#c4c2ba",
+       "d": 0.06
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "osm1319137501"
+   ]
+  },
+  {
+   "id": "buzn_stodola_19",
+   "note": "kamienna szopa z drewnianymi wrotami",
+   "ring": [
+    [
+     22.23,
+     95.98
+    ],
+    [
+     27.34,
+     91.85
+    ],
+    [
+     29.85,
+     94.96
+    ],
+    [
+     24.75,
+     99.09
+    ]
+   ],
+   "ground": 4.81,
+   "roofs": [
+    {
+     "poly": [
+      [
+       22.23,
+       95.98
+      ],
+      [
+       27.34,
+       91.85
+      ],
+      [
+       29.85,
+       94.96
+      ],
+      [
+       24.75,
+       99.09
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.29,
+     "ridge": 8.89,
+     "mat": "eternit",
+     "col": "#6e675c",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#b4a791",
+    "mat": "stone_white"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 1.4,
+       "z": 4.81,
+       "w": 2.5,
+       "h": 2.28,
+       "col": "#2e211a",
+       "mat": "wood_planks"
+      }
+     ],
+     "wall": {
+      "col": "#46352a",
+      "mat": "wood_planks"
+     }
+    },
+    "1": {
+     "src": "sv",
+     "ops": [],
+     "bands": [
+      {
+       "z0": 7.29,
+       "mat": "wood_planks",
+       "col": "#4a2e1e"
+      }
+     ]
+    },
+    "3": {
+     "src": "sv",
+     "ops": [],
+     "bands": [
+      {
+       "z0": 7.29,
+       "mat": "wood_planks",
+       "col": "#4a2e1e"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "vp_2896.1",
+   "note": "Buzniczna 22",
+   "ring": [
+    [
+     16.84,
+     92.04
+    ],
+    [
+     11.07,
+     96.62
+    ],
+    [
+     5.63,
+     89.79
+    ],
+    [
+     11.4,
+     85.2
+    ]
+   ],
+   "ground": 4.82,
+   "roofs": [
+    {
+     "poly": [
+      [
+       11.4,
+       85.21
+      ],
+      [
+       16.83,
+       92.04
+      ],
+      [
+       11.07,
+       96.62
+      ],
+      [
+       5.64,
+       89.79
+      ]
+     ],
+     "model": "gable_v",
+     "eave": 8.97,
+     "ridge": 11.74,
+     "mat": "roof_satin",
+     "col": "#3a302c",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#e8e3d8",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.83,
+       "z": 6.12,
+       "w": 0.87,
+       "h": 1.39,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 5.19,
+       "z": 6.18,
+       "w": 1.77,
+       "h": 1.33,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ],
+     "items": [
+      {
+       "t": "number",
+       "u": 0.48,
+       "z": 7.51,
+       "col": "#222222",
+       "text": "22"
+      },
+      {
+       "t": "downpipe",
+       "u": 0.12,
+       "z": 8.6,
+       "col": "#4a3026"
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2896.1_BUD"
+   ],
+   "plinth": {
+    "h": 0.25,
+    "col": "#b8b2a6",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": 12.39,
+     "n": 91.46,
+     "top": 11.96,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    },
+    {
+     "x": 12.89,
+     "n": 91.96,
+     "top": 11.95,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "vp_2873.2",
+   "note": "rozowa odrapana przybudowka",
+   "ring": [
+    [
+     4.38,
+     116.31
+    ],
+    [
+     1.96,
+     113.27
+    ],
+    [
+     6.3,
+     109.82
+    ],
+    [
+     8.72,
+     112.86
+    ]
+   ],
+   "ground": 5.0,
+   "roofs": [
+    {
+     "poly": [
+      [
+       8.72,
+       112.86
+      ],
+      [
+       4.38,
+       116.31
+      ],
+      [
+       1.96,
+       113.27
+      ],
+      [
+       6.3,
+       109.82
+      ]
+     ],
+     "model": "shed",
+     "eave": 8.12,
+     "ridge": 9.33,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 0
+    }
+   ],
+   "wall": {
+    "col": "#c89a88",
+    "mat": "plaster_worn"
+   },
+   "faces": {
+    "1": {
+     "src": "sv",
+     "ops": []
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2873.2_BUD"
+   ]
+  },
+  {
+   "id": "vp_2875.2",
+   "note": "pomaranczowy dom, czerwony cokol",
+   "ring": [
+    [
+     12.19,
+     111.26
+    ],
+    [
+     9.4,
+     107.54
+    ],
+    [
+     16.85,
+     101.95
+    ],
+    [
+     19.64,
+     105.67
+    ]
+   ],
+   "ground": 4.99,
+   "roofs": [
+    {
+     "poly": [
+      [
+       19.64,
+       105.67
+      ],
+      [
+       12.19,
+       111.26
+      ],
+      [
+       9.4,
+       107.54
+      ],
+      [
+       16.85,
+       101.95
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 8.62,
+     "ridge": 10.24,
+     "mat": "roof_tile_old",
+     "col": "#a8483a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#e8a878",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": []
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2875.2_BUD"
+   ],
+   "plinth": {
+    "h": 0.9,
+    "col": "#8e3a34",
+    "mat": "plaster"
+   }
+  },
+  {
+   "id": "vp_2872.2",
+   "note": "ochrowy stary dom z drewniana okiennica",
+   "ring": [
+    [
+     7.51,
+     120.0
+    ],
+    [
+     4.94,
+     122.13
+    ],
+    [
+     -0.82,
+     115.19
+    ],
+    [
+     1.75,
+     113.05
+    ]
+   ],
+   "ground": 4.93,
+   "roofs": [
+    {
+     "poly": [
+      [
+       1.75,
+       113.05
+      ],
+      [
+       7.51,
+       120.0
+      ],
+      [
+       4.94,
+       122.13
+      ],
+      [
+       -0.82,
+       115.19
+      ]
+     ],
+     "model": "shed",
+     "eave": 9.4,
+     "ridge": 9.98,
+     "mat": "roof_metal",
+     "col": "#8a7a6a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 0
+    }
+   ],
+   "wall": {
+    "col": "#c8a050",
+    "mat": "plaster_worn"
+   },
+   "faces": {},
+   "replaces": [
+    "260416_2.0018.2872.2_BUD"
+   ]
+  },
+  {
+   "id": "vp_2894.1",
+   "note": "bialy dom, szary cokol, brazowe okna",
+   "ring": [
+    [
+     -0.79,
+     106.16
+    ],
+    [
+     -6.98,
+     98.47
+    ],
+    [
+     4.89,
+     88.92
+    ],
+    [
+     11.08,
+     96.61
+    ]
+   ],
+   "ground": 4.9,
+   "roofs": [
+    {
+     "poly": [
+      [
+       11.08,
+       96.61
+      ],
+      [
+       -0.79,
+       106.16
+      ],
+      [
+       -6.98,
+       98.47
+      ],
+      [
+       4.89,
+       88.92
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 9.18,
+     "ridge": 11.5,
+     "mat": "roof_satin",
+     "col": "#3a3432",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#e6e4de",
+    "mat": "plaster"
+   },
+   "faces": {
+    "3": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 9.53,
+       "z": 6.26,
+       "w": 1.63,
+       "h": 1.47,
+       "frame": "#3a2a22",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 12.93,
+       "z": 6.23,
+       "w": 1.96,
+       "h": 1.51,
+       "frame": "#3a2a22",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "door",
+       "u": 6.74,
+       "z": 5.22,
+       "w": 0.8,
+       "h": 2.52,
+       "col": "#4a3024"
+      }
+     ],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 15.03,
+       "z": 8.83,
+       "col": "#3a2620"
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2894.1_BUD"
+   ],
+   "plinth": {
+    "h": 0.5,
+    "col": "#77767c",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": 0.77,
+     "n": 94.17,
+     "top": 10.29,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    },
+    {
+     "x": 3.77,
+     "n": 95.92,
+     "top": 12.42,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "vp_2892.2",
+   "note": "brazowa drewniana szopa",
+   "ring": [
+    [
+     -0.76,
+     106.09
+    ],
+    [
+     -3.2,
+     108.05
+    ],
+    [
+     -9.31,
+     100.46
+    ],
+    [
+     -6.87,
+     98.5
+    ]
+   ],
+   "ground": 4.95,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -6.87,
+       98.5
+      ],
+      [
+       -0.76,
+       106.09
+      ],
+      [
+       -3.2,
+       108.05
+      ],
+      [
+       -9.31,
+       100.46
+      ]
+     ],
+     "model": "shed",
+     "eave": 7.52,
+     "ridge": 8.64,
+     "mat": "roof_metal",
+     "col": "#4c4a48",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 0
+    }
+   ],
+   "wall": {
+    "col": "#7a4a34",
+    "mat": "wood_planks"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 1.58,
+       "z": 5.12,
+       "w": 2.93,
+       "h": 1.99,
+       "col": "#6e4230",
+       "mat": "wood_planks"
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2892.2_BUD"
+   ]
+  },
+  {
+   "id": "vp_2870.2",
+   "note": "rozowy garaz",
+   "ring": [
+    [
+     -11.12,
+     130.98
+    ],
+    [
+     -14.43,
+     127.08
+    ],
+    [
+     -7.75,
+     121.41
+    ],
+    [
+     -4.44,
+     125.31
+    ]
+   ],
+   "ground": 4.28,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -4.44,
+       125.31
+      ],
+      [
+       -11.11,
+       130.98
+      ],
+      [
+       -14.43,
+       127.08
+      ],
+      [
+       -7.75,
+       121.41
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 8.04,
+     "ridge": 9.81,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#a9787c",
+    "mat": "plaster_worn"
+   },
+   "faces": {
+    "1": {
+     "src": "sv",
+     "ops": [],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 8.66,
+       "z": 7.26,
+       "col": "#8c8e90"
+      }
+     ],
+     "bands": [
+      {
+       "z0": 6.95,
+       "z1": 7.27,
+       "u0": 2.28,
+       "u1": 4.88,
+       "col": "#a8aeb4",
+       "mat": "metal",
+       "d": 0.04
+      }
+     ]
+    },
+    "0": {
+     "src": "sv",
+     "ops": [],
+     "wall": {
+      "col": "#8a847a",
+      "mat": "plaster_worn"
+     }
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2870.2_BUD"
+   ]
+  },
+  {
+   "id": "vp_2882.3",
+   "note": "garaz z czerwona brama przy skrzyzowaniu",
+   "ring": [
+    [
+     48.14,
+     75.18
+    ],
+    [
+     52.35,
+     71.7
+    ],
+    [
+     55.09,
+     75.02
+    ],
+    [
+     50.88,
+     78.5
+    ]
+   ],
+   "ground": 4.47,
+   "roofs": [
+    {
+     "poly": [
+      [
+       48.14,
+       75.18
+      ],
+      [
+       52.35,
+       71.7
+      ],
+      [
+       55.09,
+       75.02
+      ],
+      [
+       50.88,
+       78.5
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 8.74,
+     "ridge": 10.19,
+     "mat": "roof_metal",
+     "col": "#a2443a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#8e786a",
+    "mat": "plaster_worn"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 4.3,
+       "z": 4.47,
+       "w": 2.16,
+       "h": 2.64,
+       "col": "#8a342c",
+       "mat": "metal"
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2882.3_BUD"
+   ],
+   "plinth": {
+    "h": 0.5,
+    "col": "#7a3c38",
+    "mat": "plaster"
+   }
+  },
+  {
+   "id": "vp_2881.4",
+   "note": "bialy budynek gospodarczy",
+   "ring": [
+    [
+     48.13,
+     75.1
+    ],
+    [
+     50.9,
+     78.47
+    ],
+    [
+     44.48,
+     83.75
+    ],
+    [
+     41.7,
+     80.38
+    ]
+   ],
+   "ground": 4.51,
+   "roofs": [
+    {
+     "poly": [
+      [
+       41.7,
+       80.38
+      ],
+      [
+       48.13,
+       75.1
+      ],
+      [
+       50.9,
+       78.47
+      ],
+      [
+       44.47,
+       83.75
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 8.76,
+     "ridge": 10.41,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#d6d4cc",
+    "mat": "plaster"
+   },
+   "faces": {},
+   "replaces": [
+    "260416_2.0018.2881.4_BUD"
+   ]
+  },
+  {
+   "id": "vp_2953.1",
+   "note": "naroznik: pomaranczowy domek, szary dach",
+   "ring": [
+    [
+     64.75,
+     61.2
+    ],
+    [
+     71.18,
+     67.39
+    ],
+    [
+     64.07,
+     74.77
+    ],
+    [
+     57.64,
+     68.58
+    ]
+   ],
+   "ground": 4.34,
+   "roofs": [
+    {
+     "poly": [
+      [
+       57.64,
+       68.58
+      ],
+      [
+       64.75,
+       61.2
+      ],
+      [
+       71.18,
+       67.39
+      ],
+      [
+       64.07,
+       74.77
+      ]
+     ],
+     "model": "hip",
+     "eave": 8.74,
+     "ridge": 11.16,
+     "mat": "roof_corrugated",
+     "col": "#6a5248",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#e6a46c",
+    "mat": "plaster"
+   },
+   "faces": {
+    "2": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "door",
+       "u": 1.65,
+       "z": 4.88,
+       "w": 0.66,
+       "h": 2.6,
+       "col": "#4a2a22"
+      },
+      {
+       "t": "window",
+       "u": 3.24,
+       "z": 5.98,
+       "w": 1.35,
+       "h": 1.5,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "sill": "#d8c8a8"
+      }
+     ],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 7.13,
+       "z": 8.6,
+       "col": "#4a2c24"
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2953.1_BUD"
+   ],
+   "plinth": {
+    "h": 0.55,
+    "col": "#5a342c",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": 64.39,
+     "n": 69.45,
+     "top": 10.97,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "vp_2952.1",
+   "note": "zolto-kremowy parterowy dom",
+   "ring": [
+    [
+     69.86,
+     80.77
+    ],
+    [
+     64.01,
+     75.13
+    ],
+    [
+     71.14,
+     67.72
+    ],
+    [
+     77.0,
+     73.36
+    ]
+   ],
+   "ground": 4.77,
+   "roofs": [
+    {
+     "poly": [
+      [
+       77.0,
+       73.36
+      ],
+      [
+       69.86,
+       80.77
+      ],
+      [
+       64.01,
+       75.13
+      ],
+      [
+       71.14,
+       67.72
+      ]
+     ],
+     "model": "gable_v",
+     "eave": 8.74,
+     "ridge": 11.48,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#e0c690",
+    "mat": "plaster"
+   },
+   "faces": {
+    "1": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 8.95,
+       "z": 6.15,
+       "w": 1.42,
+       "h": 1.75,
+       "frame": "#6a3a30",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "door",
+       "u": 6.7,
+       "z": 5.41,
+       "w": 0.62,
+       "h": 2.48,
+       "col": "#8a4a44"
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2952.1_BUD"
+   ],
+   "plinth": {
+    "h": 0.5,
+    "col": "#8a6a58",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": 70.59,
+     "n": 74.64,
+     "top": 12.19,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    },
+    {
+     "x": 69.76,
+     "n": 77.97,
+     "top": 10.2,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "vp_2953.4",
+   "note": "zolto-czerwona stodola, dach falisty",
+   "ring": [
+    [
+     87.23,
+     49.76
+    ],
+    [
+     84.29,
+     54.33
+    ],
+    [
+     76.33,
+     49.2
+    ],
+    [
+     79.27,
+     44.63
+    ]
+   ],
+   "ground": 4.45,
+   "roofs": [
+    {
+     "poly": [
+      [
+       79.27,
+       44.63
+      ],
+      [
+       87.23,
+       49.76
+      ],
+      [
+       84.29,
+       54.33
+      ],
+      [
+       76.33,
+       49.2
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 8.51,
+     "ridge": 10.39,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#d8b04a",
+    "mat": "plaster"
+   },
+   "faces": {
+    "3": {
+     "src": "sv",
+     "ops": [],
+     "bands": [
+      {
+       "z0": 4.45,
+       "z1": 5.6,
+       "u0": 0,
+       "u1": 9.4,
+       "col": "#8a3a30",
+       "mat": "plaster",
+       "d": 0.02
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2953.4_BUD"
+   ]
+  },
+  {
+   "id": "vp_2988.1",
+   "note": "przybudowka przy stodole",
+   "ring": [
+    [
+     79.03,
+     45.07
+    ],
+    [
+     73.11,
+     52.6
+    ],
+    [
+     70.98,
+     50.93
+    ],
+    [
+     76.91,
+     43.4
+    ]
+   ],
+   "ground": 4.17,
+   "roofs": [
+    {
+     "poly": [
+      [
+       79.03,
+       45.07
+      ],
+      [
+       73.11,
+       52.6
+      ],
+      [
+       70.98,
+       50.93
+      ],
+      [
+       76.91,
+       43.4
+      ]
+     ],
+     "model": "shed",
+     "eave": 6.63,
+     "ridge": 8.12,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 0
+    }
+   ],
+   "wall": {
+    "col": "#d8b04a",
+    "mat": "plaster"
+   },
+   "faces": {},
+   "replaces": [
+    "260416_2.0018.2988.1_BUD"
+   ],
+   "plinth": {
+    "h": 1.0,
+    "col": "#8a3a30",
+    "mat": "plaster"
+   }
+  },
+  {
+   "id": "vp_2937.2",
+   "note": "bialy budynek z pustakow",
+   "ring": [
+    [
+     99.5,
+     52.99
+    ],
+    [
+     97.18,
+     50.13
+    ],
+    [
+     100.02,
+     47.83
+    ],
+    [
+     102.34,
+     50.69
+    ]
+   ],
+   "ground": 4.71,
+   "roofs": [
+    {
+     "poly": [
+      [
+       99.5,
+       52.99
+      ],
+      [
+       97.18,
+       50.13
+      ],
+      [
+       100.02,
+       47.83
+      ],
+      [
+       102.34,
+       50.69
+      ]
+     ],
+     "model": "gable_v",
+     "eave": 7.53,
+     "ridge": 8.31,
+     "mat": "roof_metal",
+     "col": "#77746e",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#d8d6d0",
+    "mat": "stone_white"
+   },
+   "faces": {},
+   "replaces": [
+    "260416_2.0018.2937.2_BUD"
+   ]
+  },
+  {
+   "id": "vp_2937.1",
+   "note": "zolty dom, czerwona blachodachowka",
+   "ring": [
+    [
+     94.69,
+     36.94
+    ],
+    [
+     87.86,
+     43.2
+    ],
+    [
+     84.3,
+     39.3
+    ],
+    [
+     91.12,
+     33.05
+    ]
+   ],
+   "ground": 4.04,
+   "roofs": [
+    {
+     "poly": [
+      [
+       94.69,
+       36.94
+      ],
+      [
+       87.86,
+       43.2
+      ],
+      [
+       84.3,
+       39.3
+      ],
+      [
+       91.12,
+       33.05
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.38,
+     "ridge": 10.15,
+     "mat": "roof_gloss",
+     "col": "#b0433a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#e6d27a",
+    "mat": "plaster"
+   },
+   "faces": {
+    "2": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.62,
+       "z": 5.31,
+       "w": 1.03,
+       "h": 1.33,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 8.84,
+       "z": 5.35,
+       "w": 0.67,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 9.15,
+       "z": 7.25,
+       "col": "#4a2c24"
+      },
+      {
+       "t": "dish",
+       "u": 13.0,
+       "z": 6.31,
+       "col": "#e8e8e6"
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2937.1_BUD"
+   ],
+   "plinth": {
+    "h": 0.35,
+    "col": "#8a7a5a",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": 91.05,
+     "n": 34.3,
+     "top": 8.69,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    },
+    {
+     "x": 89.8,
+     "n": 36.3,
+     "top": 9.53,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "vp_2967.1",
+   "note": "bialy dom, ciemny dach",
+   "ring": [
+    [
+     103.89,
+     21.91
+    ],
+    [
+     108.36,
+     19.25
+    ],
+    [
+     112.75,
+     26.6
+    ],
+    [
+     108.28,
+     29.26
+    ]
+   ],
+   "ground": 4.27,
+   "roofs": [
+    {
+     "poly": [
+      [
+       108.28,
+       29.26
+      ],
+      [
+       103.89,
+       21.91
+      ],
+      [
+       108.36,
+       19.25
+      ],
+      [
+       112.75,
+       26.6
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 8.06,
+     "ridge": 10.16,
+     "mat": "roof_satin",
+     "col": "#34363a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#e6e4e0",
+    "mat": "plaster"
+   },
+   "faces": {
+    "3": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.18,
+       "z": 6.56,
+       "w": 1.36,
+       "h": 1.32,
+       "frame": "#5a3a26",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 7.9,
+       "z": 6.25,
+       "w": 1.16,
+       "h": 1.86,
+       "frame": "#5a3a26",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2967.1_BUD"
+   ],
+   "plinth": {
+    "h": 0.8,
+    "col": "#5a3430",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": 108.64,
+     "n": 24.0,
+     "top": 10.69,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    },
+    {
+     "x": 109.14,
+     "n": 24.5,
+     "top": 10.69,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "vp_2970.1",
+   "note": "pomaranczowy blizniak (polnocna czesc), szara brama",
+   "ring": [
+    [
+     101.44,
+     -12.02
+    ],
+    [
+     109.81,
+     -16.84
+    ],
+    [
+     113.6,
+     -10.27
+    ],
+    [
+     116.38,
+     -11.87
+    ],
+    [
+     117.66,
+     -9.65
+    ],
+    [
+     114.88,
+     -8.04
+    ],
+    [
+     116.44,
+     -5.33
+    ],
+    [
+     108.08,
+     -0.51
+    ]
+   ],
+   "ground": 3.77,
+   "roofs": [
+    {
+     "poly": [
+      [
+       109.81,
+       -16.84
+      ],
+      [
+       116.44,
+       -5.33
+      ],
+      [
+       108.08,
+       -0.51
+      ],
+      [
+       101.44,
+       -12.02
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 9.17,
+     "ridge": 12.09,
+     "mat": "roof_satin",
+     "col": "#4a3430",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    },
+    {
+     "poly": [
+      [
+       105.23,
+       -5.45
+      ],
+      [
+       116.38,
+       -11.87
+      ],
+      [
+       117.66,
+       -9.65
+      ],
+      [
+       106.51,
+       -3.22
+      ]
+     ],
+     "model": "shed",
+     "eave": 7.18,
+     "ridge": 11.62,
+     "mat": "roof_satin",
+     "col": "#4a3430",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 3
+    }
+   ],
+   "wall": {
+    "col": "#d69c46",
+    "mat": "plaster"
+   },
+   "faces": {
+    "7": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.83,
+       "z": 7.83,
+       "w": 1.27,
+       "h": 0.93,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 5.35,
+       "z": 7.9,
+       "w": 1.63,
+       "h": 1.03,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "garage",
+       "u": 10.48,
+       "z": 5.93,
+       "w": 4.1,
+       "h": 2.97,
+       "col": "#8c8c88",
+       "mat": "wood_planks"
+      }
+     ],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 7.83,
+       "z": 9.27,
+       "col": "#3a2a22"
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2970.1_BUD"
+   ],
+   "plinth": {
+    "h": 1.0,
+    "col": "#6a5a56",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": 104.19,
+     "n": -9.6,
+     "top": 10.51,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    },
+    {
+     "x": 114.19,
+     "n": -9.6,
+     "top": 8.89,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "vp_2971.1",
+   "note": "Buzniczna 10, zolty, ciemnobrazowa dachowka",
+   "ring": [
+    [
+     95.25,
+     -22.78
+    ],
+    [
+     102.96,
+     -27.46
+    ],
+    [
+     109.34,
+     -16.95
+    ],
+    [
+     101.62,
+     -12.27
+    ]
+   ],
+   "ground": 3.13,
+   "roofs": [
+    {
+     "poly": [
+      [
+       101.62,
+       -12.26
+      ],
+      [
+       95.25,
+       -22.78
+      ],
+      [
+       102.96,
+       -27.46
+      ],
+      [
+       109.34,
+       -16.95
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 9.25,
+     "ridge": 11.98,
+     "mat": "roof_satin",
+     "col": "#4a302c",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#e0b04a",
+    "mat": "plaster"
+   },
+   "faces": {
+    "3": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.92,
+       "z": 7.42,
+       "w": 1.08,
+       "h": 1.25,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 5.85,
+       "z": 7.46,
+       "w": 1.54,
+       "h": 1.58,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 5.73,
+       "z": 5.46,
+       "w": 1.04,
+       "h": 0.67,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 10.69,
+       "z": 10.04,
+       "col": "#3a2a22"
+      },
+      {
+       "t": "number",
+       "u": 7.5,
+       "z": 7.88,
+       "col": "#222222",
+       "text": "10"
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2971.1_BUD"
+   ],
+   "plinth": {
+    "h": 1.0,
+    "col": "#6a4a46",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": 101.0,
+     "n": -23.71,
+     "top": 11.96,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    },
+    {
+     "x": 104.5,
+     "n": -21.71,
+     "top": 10.83,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "vp_2930.1",
+   "note": "Buzniczna 11: bialy, ciemny dach",
+   "ring": [
+    [
+     80.48,
+     -10.48
+    ],
+    [
+     68.96,
+     -8.4
+    ],
+    [
+     66.17,
+     -23.86
+    ],
+    [
+     77.68,
+     -25.94
+    ]
+   ],
+   "ground": 2.69,
+   "roofs": [
+    {
+     "poly": [
+      [
+       77.68,
+       -25.94
+      ],
+      [
+       80.48,
+       -10.48
+      ],
+      [
+       68.96,
+       -8.4
+      ],
+      [
+       66.17,
+       -23.86
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 8.21,
+     "ridge": 11.07,
+     "mat": "roof_gloss",
+     "col": "#34343a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#eceae4",
+    "mat": "plaster"
+   },
+   "faces": {
+    "3": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 5.8,
+       "z": 4.03,
+       "w": 1.37,
+       "h": 1.89,
+       "frame": "#e8e6e0",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 10.65,
+       "z": 4.06,
+       "w": 1.89,
+       "h": 1.85,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ],
+     "items": [
+      {
+       "t": "number",
+       "u": 0.37,
+       "z": 6.06,
+       "col": "#222222",
+       "text": "11"
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2930.1_BUD"
+   ],
+   "plinth": {
+    "h": 0.6,
+    "col": "#8a3a2e",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": 75.92,
+     "n": -23.69,
+     "top": 9.63,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    },
+    {
+     "x": 73.42,
+     "n": -22.69,
+     "top": 10.92,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "vp_osm428444186",
+   "note": "Mlynska 5: bialy, ciemnobrazowa blachodachowka",
+   "ring": [
+    [
+     -80.34,
+     120.03
+    ],
+    [
+     -76.64,
+     114.88
+    ],
+    [
+     -68.5,
+     120.74
+    ],
+    [
+     -72.2,
+     125.89
+    ]
+   ],
+   "ground": 2.51,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -72.2,
+       125.89
+      ],
+      [
+       -80.34,
+       120.02
+      ],
+      [
+       -76.64,
+       114.88
+      ],
+      [
+       -68.5,
+       120.74
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 6.37,
+     "ridge": 8.95,
+     "mat": "roof_gloss",
+     "col": "#4a3428",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#efece2",
+    "mat": "plaster"
+   },
+   "faces": {
+    "1": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 5.3,
+       "z": 4.44,
+       "w": 0.9,
+       "h": 1.53,
+       "frame": "#5a3424",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 3.0,
+       "z": 4.44,
+       "w": 0.9,
+       "h": 1.53,
+       "frame": "#5a3424",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ],
+     "items": [
+      {
+       "t": "number",
+       "u": 1.27,
+       "z": 5.84,
+       "col": "#8a6a30",
+       "text": "5"
+      },
+      {
+       "t": "downpipe",
+       "u": 9.88,
+       "z": 6.24,
+       "col": "#4a2c24"
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "osm428444186"
+   ],
+   "chimneys": [
+    {
+     "x": -77.09,
+     "n": 117.13,
+     "top": 8.52,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    },
+    {
+     "x": -73.84,
+     "n": 118.13,
+     "top": 7.72,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "vp_2905.1",
+   "note": "czerwono-kremowy dom na rogu, niebieskoszara blacha",
+   "ring": [
+    [
+     -71.17,
+     108.28
+    ],
+    [
+     -77.43,
+     102.93
+    ],
+    [
+     -70.88,
+     95.27
+    ],
+    [
+     -64.62,
+     100.62
+    ]
+   ],
+   "ground": 2.19,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -64.62,
+       100.62
+      ],
+      [
+       -71.17,
+       108.28
+      ],
+      [
+       -77.43,
+       102.93
+      ],
+      [
+       -70.88,
+       95.27
+      ]
+     ],
+     "model": "gable_v",
+     "eave": 6.59,
+     "ridge": 9.42,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#8c2e30",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.76,
+       "z": 3.97,
+       "w": 1.14,
+       "h": 1.18,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "door",
+       "u": 3.47,
+       "z": 2.76,
+       "w": 0.71,
+       "h": 2.02,
+       "col": "#5a2a1e"
+      },
+      {
+       "t": "window",
+       "u": 5.35,
+       "z": 3.89,
+       "w": 0.92,
+       "h": 1.21,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ],
+     "bands": [
+      {
+       "z0": 3.89,
+       "z1": 5.17,
+       "u0": 0.17,
+       "u1": 1.15,
+       "col": "#ecd6bc",
+       "mat": "plaster",
+       "d": 0.04
+      },
+      {
+       "z0": 3.89,
+       "z1": 5.17,
+       "u0": 2.36,
+       "u1": 3.06,
+       "col": "#ecd6bc",
+       "mat": "plaster",
+       "d": 0.04
+      },
+      {
+       "z0": 3.89,
+       "z1": 5.17,
+       "u0": 4.1,
+       "u1": 4.84,
+       "col": "#ecd6bc",
+       "mat": "plaster",
+       "d": 0.04
+      }
+     ]
+    },
+    "1": {
+     "src": "sv",
+     "ops": [],
+     "wall": {
+      "col": "#8e8a84",
+      "mat": "plaster_worn"
+     }
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2905.1_BUD"
+   ],
+   "plinth": {
+    "h": 0.35,
+    "col": "#5a4a46",
+    "mat": "plaster"
+   },
+   "chimneys": [
+    {
+     "x": -71.18,
+     "n": 98.02,
+     "top": 8.35,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    },
+    {
+     "x": -71.85,
+     "n": 101.18,
+     "top": 10.0,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "vp_2885.1",
+   "note": "Mlynska 4: bezowy, eternit",
+   "ring": [
+    [
+     -64.43,
+     123.42
+    ],
+    [
+     -57.32,
+     129.8
+    ],
+    [
+     -65.2,
+     138.59
+    ],
+    [
+     -68.56,
+     135.58
+    ],
+    [
+     -65.13,
+     131.75
+    ],
+    [
+     -68.88,
+     128.38
+    ]
+   ],
+   "ground": 2.76,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -64.43,
+       123.42
+      ],
+      [
+       -57.32,
+       129.8
+      ],
+      [
+       -61.77,
+       134.76
+      ],
+      [
+       -68.88,
+       128.38
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 6.51,
+     "ridge": 8.88,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    },
+    {
+     "poly": [
+      [
+       -57.32,
+       129.8
+      ],
+      [
+       -65.21,
+       138.59
+      ],
+      [
+       -68.56,
+       135.58
+      ],
+      [
+       -60.68,
+       126.79
+      ]
+     ],
+     "model": "shed",
+     "eave": 6.36,
+     "ridge": 6.66,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 0
+    }
+   ],
+   "wall": {
+    "col": "#c9c0ae",
+    "mat": "plaster_worn"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.49,
+       "z": 3.98,
+       "w": 0.75,
+       "h": 1.51,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 7.32,
+       "z": 4.11,
+       "w": 2.22,
+       "h": 1.43,
+       "frame": "#6a3a24",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 9.45,
+       "z": 6.09,
+       "col": "#8a8a86"
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2885.1_BUD"
+   ],
+   "chimneys": [
+    {
+     "x": -67.13,
+     "n": 128.67,
+     "top": 7.56,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "vp_2889.2",
+   "note": "bialy pietrowy dom z drewnianym gankiem na pietrze",
+   "ring": [
+    [
+     -51.56,
+     104.28
+    ],
+    [
+     -48.54,
+     106.82
+    ],
+    [
+     -56.62,
+     116.41
+    ],
+    [
+     -59.64,
+     113.87
+    ]
+   ],
+   "ground": 2.74,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -59.64,
+       113.87
+      ],
+      [
+       -51.56,
+       104.28
+      ],
+      [
+       -48.54,
+       106.82
+      ],
+      [
+       -56.62,
+       116.41
+      ]
+     ],
+     "model": "shed",
+     "eave": 7.6,
+     "ridge": 8.06,
+     "mat": "roof_metal",
+     "col": "#4a4a4c",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 0
+    }
+   ],
+   "wall": {
+    "col": "#e8e8e4",
+    "mat": "plaster"
+   },
+   "faces": {
+    "1": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.0,
+       "z": 5.3,
+       "w": 1.1,
+       "h": 1.1,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "door",
+       "u": 5.0,
+       "z": 4.85,
+       "w": 0.9,
+       "h": 2.0,
+       "col": "#6a2a22"
+      },
+      {
+       "t": "window",
+       "u": 9.0,
+       "z": 5.3,
+       "w": 1.3,
+       "h": 1.2,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "door",
+       "u": 3.0,
+       "z": 2.8,
+       "w": 0.9,
+       "h": 2.0,
+       "col": "#6a2a22"
+      }
+     ],
+     "balconies": [
+      {
+       "u0": 0.2,
+       "u1": 11.8,
+       "z": 4.8,
+       "d": 1.1,
+       "rail": "wood",
+       "rail_col": "#7a3428",
+       "rail_h": 1.0,
+       "slab": "#c8c4bc",
+       "posts": true
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2889.2_BUD"
+   ],
+   "chimneys": [
+    {
+     "x": -55.39,
+     "n": 110.03,
+     "top": 9.14,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    },
+    {
+     "x": -54.14,
+     "n": 111.53,
+     "top": 8.91,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "vp_2889.3",
+   "note": "szarobialy budynek gospodarczy",
+   "ring": [
+    [
+     -55.57,
+     109.02
+    ],
+    [
+     -60.07,
+     105.24
+    ],
+    [
+     -55.9,
+     100.28
+    ],
+    [
+     -51.4,
+     104.06
+    ]
+   ],
+   "ground": 2.54,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -51.4,
+       104.06
+      ],
+      [
+       -55.57,
+       109.02
+      ],
+      [
+       -60.07,
+       105.24
+      ],
+      [
+       -55.9,
+       100.28
+      ]
+     ],
+     "model": "shed",
+     "eave": 4.83,
+     "ridge": 6.13,
+     "mat": "roof_metal",
+     "col": "#4c4e52",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 0
+    }
+   ],
+   "wall": {
+    "col": "#c8ccce",
+    "mat": "plaster"
+   },
+   "faces": {},
+   "replaces": [
+    "260416_2.0018.2889.3_BUD"
+   ]
+  },
+  {
+   "id": "vp_2906.1",
+   "note": "czarna blaszana szopa",
+   "ring": [
+    [
+     -78.63,
+     92.3
+    ],
+    [
+     -80.75,
+     90.37
+    ],
+    [
+     -78.51,
+     87.9
+    ],
+    [
+     -76.39,
+     89.83
+    ]
+   ],
+   "ground": 1.83,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -76.39,
+       89.83
+      ],
+      [
+       -78.63,
+       92.3
+      ],
+      [
+       -80.75,
+       90.37
+      ],
+      [
+       -78.51,
+       87.9
+      ]
+     ],
+     "model": "shed",
+     "eave": 4.2,
+     "ridge": 4.87,
+     "mat": "roof_metal",
+     "col": "#2e2a2a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 2
+    }
+   ],
+   "wall": {
+    "col": "#2e2a2a",
+    "mat": "metal"
+   },
+   "faces": {},
+   "replaces": [
+    "260416_2.0018.2906.1_BUD"
+   ]
+  },
+  {
+   "id": "vp_2971.2",
+   "note": "zolty budynek z przybudowka (nr 13 po drugiej stronie)",
+   "ring": [
+    [
+     85.51,
+     -42.04
+    ],
+    [
+     93.49,
+     -44.54
+    ],
+    [
+     96.43,
+     -35.17
+    ],
+    [
+     88.45,
+     -32.67
+    ]
+   ],
+   "ground": 1.69,
+   "roofs": [
+    {
+     "poly": [
+      [
+       88.45,
+       -32.67
+      ],
+      [
+       85.51,
+       -42.04
+      ],
+      [
+       93.49,
+       -44.54
+      ],
+      [
+       96.43,
+       -35.17
+      ]
+     ],
+     "model": "shed",
+     "eave": 6.11,
+     "ridge": 9.43,
+     "mat": "roof_satin",
+     "col": "#4a302a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 3
+    }
+   ],
+   "wall": {
+    "col": "#e4a838",
+    "mat": "plaster"
+   },
+   "faces": {},
+   "replaces": [
+    "260416_2.0018.2971.2_BUD"
+   ]
+  },
+  {
+   "id": "vp_2925/2.1",
+   "note": "Buzniczna 13: kremowo-rozowy pietrowy dom",
+   "ring": [
+    [
+     62.64,
+     -46.67
+    ],
+    [
+     73.55,
+     -48.3
+    ],
+    [
+     74.93,
+     -39.02
+    ],
+    [
+     64.03,
+     -37.39
+    ]
+   ],
+   "ground": 1.86,
+   "roofs": [
+    {
+     "poly": [
+      [
+       62.64,
+       -46.67
+      ],
+      [
+       73.55,
+       -48.3
+      ],
+      [
+       74.93,
+       -39.02
+      ],
+      [
+       64.03,
+       -37.39
+      ]
+     ],
+     "model": "gable_v",
+     "eave": 8.16,
+     "ridge": 10.5,
+     "mat": "roof_satin",
+     "col": "#4a302c",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#ecc9a4",
+    "mat": "plaster"
+   },
+   "faces": {
+    "1": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.14,
+       "z": 6.76,
+       "w": 1.09,
+       "h": 1.18,
+       "frame": "#5a3424",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 4.39,
+       "z": 6.83,
+       "w": 0.78,
+       "h": 1.16,
+       "frame": "#5a3424",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 8.36,
+       "z": 6.83,
+       "w": 0.62,
+       "h": 1.07,
+       "frame": "#5a3424",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "garage",
+       "u": 1.2,
+       "z": 3.61,
+       "w": 1.69,
+       "h": 2.09,
+       "col": "#7a5a44",
+       "mat": "wood_planks"
+      }
+     ],
+     "bands": [
+      {
+       "z0": 3.61,
+       "z1": 5.72,
+       "u0": 0.08,
+       "u1": 6.67,
+       "col": "#e8b4a4",
+       "mat": "plaster",
+       "d": 0.04
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "260416_2.0018.2925/2.1_BUD"
+   ],
+   "chimneys": [
+    {
+     "x": 64.31,
+     "n": -43.13,
+     "top": 9.39,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    },
+    {
+     "x": 73.14,
+     "n": -40.05,
+     "top": 9.33,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "brick_red"
+    }
+   ]
+  },
+  {
+   "id": "buzn_se_szczyt",
+   "note": "bialy dom z dwiema lukarnami szczytowymi i garazem (od 17 Buzniczna), bezowy szczyt NE",
+   "ring": [
+    [
+     62.25,
+     49.33
+    ],
+    [
+     56.0,
+     41.3
+    ],
+    [
+     59.95,
+     38.2
+    ],
+    [
+     66.2,
+     46.26
+    ]
+   ],
+   "ground": 4.9,
+   "roofs": [
+    {
+     "poly": [
+      [
+       62.25,
+       49.33
+      ],
+      [
+       56.0,
+       41.3
+      ],
+      [
+       59.95,
+       38.2
+      ],
+      [
+       66.2,
+       46.26
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 9.15,
+     "ridge": 11.35,
+     "mat": "roof_satin",
+     "col": "#4e3f36",
+     "over": 0.5,
+     "over_gable": 0.45,
+     "fascia": "#3e2e28",
+     "soffit": "#5a4a3c",
+     "gutter": "#4a3a32"
+    },
+    {
+     "poly": [
+      [
+       61.18,
+       39.78
+      ],
+      [
+       58.65,
+       41.74
+      ],
+      [
+       57.42,
+       40.16
+      ],
+      [
+       59.95,
+       38.2
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 10.3,
+     "ridge": 11.5,
+     "mat": "roof_satin",
+     "col": "#4e3f36",
+     "over": 0.3,
+     "over_gable": 0.25,
+     "fascia": "#3e2e28",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    },
+    {
+     "poly": [
+      [
+       65.47,
+       45.31
+      ],
+      [
+       62.94,
+       47.27
+      ],
+      [
+       60.67,
+       44.35
+      ],
+      [
+       63.2,
+       42.39
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 10.65,
+     "ridge": 12.1,
+     "mat": "roof_satin",
+     "col": "#4e3f36",
+     "over": 0.3,
+     "over_gable": 0.25,
+     "fascia": "#3e2e28",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#b3a282",
+    "mat": "plaster"
+   },
+   "faces": {
+    "3": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.7,
+       "z": 10.15,
+       "w": 0.45,
+       "h": 0.8,
+       "frame": "#6a4a34",
+       "panes": [
+        1,
+        1
+       ],
+       "curtain": "none"
+      }
+     ]
+    },
+    "0": {
+     "src": "guess",
+     "ops": []
+    },
+    "1": {
+     "src": "guess",
+     "ops": []
+    },
+    "2": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 0.75,
+       "z": 8.45,
+       "w": 1.35,
+       "h": 1.5,
+       "frame": "#a8642e",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 0.75,
+       "z": 5.75,
+       "w": 1.35,
+       "h": 1.4,
+       "frame": "#a8642e",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 7.15,
+       "z": 8.5,
+       "w": 2.0,
+       "h": 1.6,
+       "frame": "#a8642e",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "garage",
+       "u": 7.1,
+       "z": 4.95,
+       "w": 2.9,
+       "h": 2.6,
+       "col": "#8e4030",
+       "mat": "wood_planks"
+      }
+     ],
+     "items": [
+      {
+       "t": "downpipe",
+       "u": 2.15,
+       "z": 9.0,
+       "col": "#4a2c24"
+      }
+     ],
+     "wall": {
+      "col": "#efebdf",
+      "mat": "plaster"
+     },
+     "bands": [
+      {
+       "z0": 4.6,
+       "z1": 5.45,
+       "u0": 0,
+       "u1": 5.6,
+       "col": "#7a6a5c",
+       "mat": "plaster",
+       "d": 0.02
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "podole:428444279"
+   ],
+   "chimneys": [
+    {
+     "x": 60.63,
+     "n": 42.99,
+     "top": 11.7,
+     "w": 0.5,
+     "d": 0.5,
+     "mat": "concrete"
+    }
+   ]
+  },
+  {
+   "id": "buzn_stodola_biala",
+   "note": "bielona stodola z bialymi wrotami, szary eternit, na prawo od remizy",
+   "ring": [
+    [
+     46.2,
+     27.7
+    ],
+    [
+     51.2,
+     23.9
+    ],
+    [
+     60.4,
+     35.7
+    ],
+    [
+     55.4,
+     39.5
+    ],
+    [
+     47.8,
+     29.7
+    ]
+   ],
+   "ground": 4.9,
+   "roofs": [
+    {
+     "poly": [
+      [
+       51.2,
+       23.9
+      ],
+      [
+       60.4,
+       35.7
+      ],
+      [
+       55.4,
+       39.5
+      ],
+      [
+       46.2,
+       27.7
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.3,
+     "ridge": 9.35,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.3,
+     "over_gable": 0.2,
+     "fascia": "#c8c6c0",
+     "soffit": "#6a4a38",
+     "gutter": false
+    }
+   ],
+   "wall": {
+    "col": "#eceae4",
+    "mat": "plaster"
+   },
+   "faces": {
+    "1": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 7.8,
+       "z": 4.85,
+       "w": 2.4,
+       "h": 2.25,
+       "col": "#54342a",
+       "mat": "wood_planks"
+      },
+      {
+       "t": "garage",
+       "u": 12.6,
+       "z": 4.95,
+       "w": 1.6,
+       "h": 2.15,
+       "col": "#e8e8e4",
+       "mat": "metal"
+      },
+      {
+       "t": "garage",
+       "u": 14.2,
+       "z": 4.95,
+       "w": 1.2,
+       "h": 2.15,
+       "col": "#e8e8e4",
+       "mat": "metal"
+      }
+     ],
+     "bands": [
+      {
+       "z0": 4.6,
+       "z1": 7.3,
+       "u0": 6.2,
+       "u1": 6.55,
+       "col": "#c9b98e",
+       "mat": "plaster",
+       "d": 0.05
+      },
+      {
+       "z0": 4.6,
+       "z1": 7.3,
+       "u0": 9.3,
+       "u1": 9.65,
+       "col": "#c9b98e",
+       "mat": "plaster",
+       "d": 0.05
+      },
+      {
+       "z0": 4.6,
+       "z1": 7.3,
+       "u0": 11.4,
+       "u1": 11.75,
+       "col": "#c9b98e",
+       "mat": "plaster",
+       "d": 0.05
+      },
+      {
+       "z0": 4.6,
+       "z1": 7.3,
+       "u0": 13.45,
+       "u1": 13.799999999999999,
+       "col": "#c9b98e",
+       "mat": "plaster",
+       "d": 0.05
+      }
+     ]
+    }
+   },
+   "replaces": [
+    "podole:428444006"
+   ]
+  },
+  {
+   "id": "buzn_se_szary",
+   "note": "szary pietrowy dom w glebi, daszek nad wejsciem",
+   "ring": [
+    [
+     59.4,
+     44.6
+    ],
+    [
+     51.2,
+     51.0
+    ],
+    [
+     47.2,
+     45.9
+    ],
+    [
+     55.4,
+     39.5
+    ]
+   ],
+   "ground": 4.5,
+   "roofs": [
+    {
+     "poly": [
+      [
+       59.4,
+       44.6
+      ],
+      [
+       51.2,
+       51.0
+      ],
+      [
+       47.2,
+       45.9
+      ],
+      [
+       55.4,
+       39.5
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 10.15,
+     "ridge": 10.9,
+     "mat": "roof_sheet",
+     "col": "#4a4846",
+     "over": 0.5,
+     "over_gable": 0.3,
+     "fascia": "#3a302c",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#b9b6ae",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 3.1,
+       "z": 8.1,
+       "w": 1.2,
+       "h": 1.25,
+       "frame": "#6a4a34",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none"
+      },
+      {
+       "t": "window",
+       "u": 5.9,
+       "z": 8.75,
+       "w": 1.1,
+       "h": 1.0,
+       "frame": "#6a4a34",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none"
+      },
+      {
+       "t": "door",
+       "u": 5.25,
+       "z": 4.65,
+       "w": 0.95,
+       "h": 2.2,
+       "col": "#5a3a2a"
+      },
+      {
+       "t": "window",
+       "u": 6.75,
+       "z": 5.65,
+       "w": 1.05,
+       "h": 1.2,
+       "frame": "#6a4a34",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "none"
+      }
+     ],
+     "canopies": [
+      {
+       "u0": 0.2,
+       "u1": 4.6,
+       "z": 7.45,
+       "d": 1.3,
+       "th": 0.14,
+       "col": "#4c4a34",
+       "mat": "roof_corrugated",
+       "brackets": true
+      }
+     ]
+    },
+    "1": {
+     "src": "guess",
+     "ops": []
+    },
+    "2": {
+     "src": "guess",
+     "ops": []
+    },
+    "3": {
+     "src": "guess",
+     "ops": []
+    }
+   },
+   "replaces": [
+    "podole:428443509"
+   ],
+   "chimneys": [
+    {
+     "x": 54.55,
+     "n": 45.21,
+     "top": 11.6,
+     "w": 0.4,
+     "d": 0.4,
+     "mat": "concrete"
+    },
+    {
+     "x": 52.9,
+     "n": 46.51,
+     "top": 11.55,
+     "w": 0.4,
+     "d": 0.4,
+     "mat": "concrete"
+    }
+   ]
+  },
+  {
+   "id": "podole_4_szklarnia",
+   "note": "szklarnia w ogrodzie",
+   "ring": [
+    [
+     25.2,
+     33.73
+    ],
+    [
+     28.85,
+     30.61
+    ],
+    [
+     30.6,
+     32.67
+    ],
+    [
+     26.95,
+     35.79
+    ]
+   ],
+   "ground": 5.05,
+   "roofs": [
+    {
+     "poly": [
+      [
+       25.2,
+       33.73
+      ],
+      [
+       28.85,
+       30.61
+      ],
+      [
+       30.6,
+       32.67
+      ],
+      [
+       26.95,
+       35.79
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 6.699999999999999,
+     "ridge": 7.4,
+     "mat": "roof_metal",
+     "col": "#bcd6c8",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#b4d0bc",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.4,
+       "z": 5.2,
+       "w": 4.5017600939655456,
+       "h": 1.3,
+       "frame": "#d8dcd6",
+       "panes": [
+        7,
+        1
+       ],
+       "curtain": "none"
+      }
+     ]
+    },
+    "1": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.35,
+       "z": 5.2,
+       "w": 2.402979837142706,
+       "h": 1.3,
+       "frame": "#d8dcd6",
+       "panes": [
+        4,
+        1
+       ],
+       "curtain": "none"
+      }
+     ]
+    },
+    "2": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.4,
+       "z": 5.2,
+       "w": 4.5017600939655456,
+       "h": 1.3,
+       "frame": "#d8dcd6",
+       "panes": [
+        7,
+        1
+       ],
+       "curtain": "none"
+      }
+     ]
+    },
+    "3": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.35,
+       "z": 5.2,
+       "w": 2.402979837142706,
+       "h": 1.3,
+       "frame": "#d8dcd6",
+       "panes": [
+        4,
+        1
+       ],
+       "curtain": "none"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "buzn_szczyt_szary",
+   "note": "szara przybudowka z zielona okiennica (n796)",
+   "ring": [
+    [
+     -5.5,
+     119.2
+    ],
+    [
+     -2.4,
+     116.5
+    ],
+    [
+     2.2,
+     122.2
+    ],
+    [
+     -0.7,
+     124.8
+    ]
+   ],
+   "ground": 4.93,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -5.5,
+       119.2
+      ],
+      [
+       -2.4,
+       116.5
+      ],
+      [
+       2.2,
+       122.2
+      ],
+      [
+       -0.7,
+       124.8
+      ]
+     ],
+     "model": "shed",
+     "eave": 7.43,
+     "ridge": 9.53,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24",
+     "high": 1
+    }
+   ],
+   "wall": {
+    "col": "#86898c",
+    "mat": "concrete"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "door",
+       "u": 2.49,
+       "z": 7.276049999999998,
+       "w": 0.95,
+       "h": 1.2,
+       "col": "#1f5a35"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "buzn_gospodarczy_szary",
+   "note": "szary budynek gospodarczy z bialym szczytem (n794)",
+   "ring": [
+    [
+     -26.1,
+     138.4
+    ],
+    [
+     -20.0,
+     132.0
+    ],
+    [
+     -16.4,
+     135.4
+    ],
+    [
+     -22.2,
+     141.6
+    ]
+   ],
+   "ground": 4.19,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -26.1,
+       138.4
+      ],
+      [
+       -20.0,
+       132.0
+      ],
+      [
+       -16.4,
+       135.4
+      ],
+      [
+       -22.2,
+       141.6
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 6.79,
+     "ridge": 8.59,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#8e8c86",
+    "mat": "plaster_worn"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": []
+    },
+    "1": {
+     "src": "sv",
+     "ops": [],
+     "wall": {
+      "col": "#d6d2c8",
+      "mat": "plaster_worn"
+     }
+    }
+   }
+  },
+  {
+   "id": "buzn_drewniana_szopa",
+   "note": "drewniana szopa pod eternitem (n798)",
+   "ring": [
+    [
+     27.0,
+     101.4
+    ],
+    [
+     29.3,
+     99.7
+    ],
+    [
+     31.5,
+     102.7
+    ],
+    [
+     29.2,
+     104.4
+    ]
+   ],
+   "ground": 5.09,
+   "roofs": [
+    {
+     "poly": [
+      [
+       27.0,
+       101.4
+      ],
+      [
+       29.3,
+       99.7
+      ],
+      [
+       31.5,
+       102.7
+      ],
+      [
+       29.2,
+       104.4
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.39,
+     "ridge": 8.59,
+     "mat": "eternit",
+     "col": "#6e675c",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#4a3226",
+    "mat": "wood_planks"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 1.45,
+       "z": 5.093124999999999,
+       "w": 2.2,
+       "h": 2.0,
+       "col": "#3e2a20",
+       "mat": "wood_planks"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "buzn_garaz_czerwony",
+   "note": "bialy garaz, czerwona blachodachowka (n806)",
+   "ring": [
+    [
+     139.1,
+     94.2
+    ],
+    [
+     143.4,
+     99.5
+    ],
+    [
+     136.6,
+     105.4
+    ],
+    [
+     132.2,
+     100.8
+    ]
+   ],
+   "ground": 4.7,
+   "roofs": [
+    {
+     "poly": [
+      [
+       139.1,
+       94.2
+      ],
+      [
+       143.4,
+       99.5
+      ],
+      [
+       136.6,
+       105.4
+      ],
+      [
+       132.2,
+       100.8
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.3,
+     "ridge": 8.6,
+     "mat": "roof_gloss",
+     "col": "#bc2f36",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#ecebe6",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 3.9,
+       "z": 4.702337499999999,
+       "w": 2.6,
+       "h": 2.4,
+       "col": "#5a342a",
+       "mat": "metal"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "buzn_garaz_brazowy",
+   "note": "bialy garaz, brazowy dach (n806)",
+   "ring": [
+    [
+     143.4,
+     99.5
+    ],
+    [
+     147.3,
+     104.9
+    ],
+    [
+     140.3,
+     110.3
+    ],
+    [
+     136.6,
+     105.4
+    ]
+   ],
+   "ground": 4.72,
+   "roofs": [
+    {
+     "poly": [
+      [
+       143.4,
+       99.5
+      ],
+      [
+       147.3,
+       104.9
+      ],
+      [
+       140.3,
+       110.3
+      ],
+      [
+       136.6,
+       105.4
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.32,
+     "ridge": 8.52,
+     "mat": "roof_metal",
+     "col": "#5c332c",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#e8e6de",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 1.9,
+       "z": 4.7180750000000025,
+       "w": 2.7,
+       "h": 2.4,
+       "col": "#62382c",
+       "mat": "metal"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "buzn_stodola_kremowa",
+   "note": "kremowa stodola pod eternitem (n806)",
+   "ring": [
+    [
+     130.4,
+     85.9
+    ],
+    [
+     139.1,
+     94.2
+    ],
+    [
+     135.1,
+     98.0
+    ],
+    [
+     126.6,
+     90.2
+    ]
+   ],
+   "ground": 4.83,
+   "roofs": [
+    {
+     "poly": [
+      [
+       130.4,
+       85.9
+      ],
+      [
+       139.1,
+       94.2
+      ],
+      [
+       135.1,
+       98.0
+      ],
+      [
+       126.6,
+       90.2
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 8.23,
+     "ridge": 10.23,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#d6ccb4",
+    "mat": "plaster_worn"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": []
+    }
+   }
+  },
+  {
+   "id": "buzn_3",
+   "note": "niski dom kremowy z drewniana brama (n807)",
+   "ring": [
+    [
+     153.4,
+     95.8
+    ],
+    [
+     144.6,
+     82.4
+    ],
+    [
+     148.8,
+     79.9
+    ],
+    [
+     157.4,
+     93.0
+    ]
+   ],
+   "ground": 4.62,
+   "roofs": [
+    {
+     "poly": [
+      [
+       153.4,
+       95.8
+      ],
+      [
+       144.6,
+       82.4
+      ],
+      [
+       148.8,
+       79.9
+      ],
+      [
+       157.4,
+       93.0
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.62,
+     "ridge": 9.62,
+     "mat": "eternit",
+     "col": "#605a52",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#dccb94",
+    "mat": "plaster_worn"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 5.12,
+       "z": 4.621949999999999,
+       "w": 2.3,
+       "h": 2.4,
+       "col": "#a8713a",
+       "mat": "wood_planks"
+      },
+      {
+       "t": "window",
+       "u": 6.51,
+       "z": 5.671949999999999,
+       "w": 1.0,
+       "h": 1.35,
+       "frame": "#5a3422",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 8.97,
+       "z": 5.671949999999999,
+       "w": 1.8,
+       "h": 1.35,
+       "frame": "#5a3422",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 0.9,
+    "col": "#8a5a4a"
+   }
+  },
+  {
+   "id": "buzn_1",
+   "note": "kremowy dom z dwojgiem drzwi (n807)",
+   "ring": [
+    [
+     161.4,
+     107.9
+    ],
+    [
+     153.4,
+     95.8
+    ],
+    [
+     158.9,
+     92.5
+    ],
+    [
+     167.5,
+     104.3
+    ]
+   ],
+   "ground": 4.67,
+   "roofs": [
+    {
+     "poly": [
+      [
+       161.4,
+       107.9
+      ],
+      [
+       153.4,
+       95.8
+      ],
+      [
+       158.9,
+       92.5
+      ],
+      [
+       167.5,
+       104.3
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.57,
+     "ridge": 9.27,
+     "mat": "roof_satin",
+     "col": "#6a3a32",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#d9bd82",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "door",
+       "u": 2.0,
+       "z": 4.67125,
+       "w": 1.0,
+       "h": 2.1,
+       "col": "#5a3422"
+      },
+      {
+       "t": "window",
+       "u": 4.0,
+       "z": 5.67125,
+       "w": 0.9,
+       "h": 1.3,
+       "frame": "#5a3422",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "door",
+       "u": 6.0,
+       "z": 4.67125,
+       "w": 1.0,
+       "h": 2.1,
+       "col": "#5a3422"
+      },
+      {
+       "t": "window",
+       "u": 8.6,
+       "z": 5.67125,
+       "w": 1.3,
+       "h": 1.3,
+       "frame": "#5a3422",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 0.8,
+    "col": "#8a5a4a"
+   }
+  },
+  {
+   "id": "buzn_garaz_pomaranczowy",
+   "note": "garaz z desek elewacyjnych, czerwony dach (n804)",
+   "ring": [
+    [
+     103.2,
+     46.4
+    ],
+    [
+     107.4,
+     43.5
+    ],
+    [
+     109.2,
+     46.0
+    ],
+    [
+     102.3,
+     50.9
+    ]
+   ],
+   "ground": 4.82,
+   "roofs": [
+    {
+     "poly": [
+      [
+       103.2,
+       46.4
+      ],
+      [
+       107.4,
+       43.5
+      ],
+      [
+       109.2,
+       46.0
+      ],
+      [
+       102.3,
+       50.9
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.62,
+     "ridge": 8.52,
+     "mat": "roof_metal",
+     "col": "#b63a36",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#c8672e",
+    "mat": "wood_planks"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": []
+    },
+    "1": {
+     "src": "sv",
+     "ops": []
+    }
+   }
+  },
+  {
+   "id": "mlynska_1",
+   "note": "bialy dom z bezowymi opaskami (w834)",
+   "ring": [
+    [
+     -56.5,
+     146.5
+    ],
+    [
+     -51.8,
+     143.7
+    ],
+    [
+     -58.0,
+     137.8
+    ],
+    [
+     -63.6,
+     143.8
+    ],
+    [
+     -67.1,
+     140.7
+    ],
+    [
+     -65.2,
+     138.6
+    ],
+    [
+     -57.3,
+     129.8
+    ],
+    [
+     -42.5,
+     143.5
+    ],
+    [
+     -43.4,
+     145.3
+    ],
+    [
+     -53.4,
+     151.0
+    ]
+   ],
+   "ground": 3.62,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -57.3,
+       129.8
+      ],
+      [
+       -41.91,
+       143.64
+      ],
+      [
+       -46.92,
+       149.22
+      ],
+      [
+       -62.31,
+       135.38
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 6.82,
+     "ridge": 9.22,
+     "mat": "roof_gloss",
+     "col": "#6e3028",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#eeece4",
+    "mat": "plaster"
+   },
+   "faces": {
+    "6": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.42,
+       "z": 4.62,
+       "w": 1.15,
+       "h": 1.4,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "surround": "#bdb49a"
+      },
+      {
+       "t": "window",
+       "u": 6.25,
+       "z": 4.62,
+       "w": 1.15,
+       "h": 1.4,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "surround": "#bdb49a"
+      },
+      {
+       "t": "window",
+       "u": 10.08,
+       "z": 4.62,
+       "w": 1.15,
+       "h": 1.4,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "surround": "#bdb49a"
+      },
+      {
+       "t": "window",
+       "u": 13.92,
+       "z": 4.62,
+       "w": 1.15,
+       "h": 1.4,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "surround": "#bdb49a"
+      },
+      {
+       "t": "window",
+       "u": 17.75,
+       "z": 4.62,
+       "w": 1.15,
+       "h": 1.4,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace",
+       "surround": "#bdb49a"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 0.7,
+    "col": "#c4837a"
+   },
+   "blank": true
+  },
+  {
+   "id": "mlynska_3",
+   "note": "bialy dom z zielona okladzina cokolu (w833)",
+   "ring": [
+    [
+     -46.3,
+     128.3
+    ],
+    [
+     -54.5,
+     121.2
+    ],
+    [
+     -48.3,
+     114.0
+    ],
+    [
+     -39.2,
+     121.8
+    ],
+    [
+     -41.6,
+     124.1
+    ]
+   ],
+   "ground": 3.5,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -45.44,
+       129.04
+      ],
+      [
+       -54.52,
+       121.22
+      ],
+      [
+       -49.95,
+       115.92
+      ],
+      [
+       -40.87,
+       123.74
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 6.7,
+     "ridge": 8.7,
+     "mat": "roof_satin",
+     "col": "#2e2a2a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#e9e7e0",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 2.39,
+       "z": 4.5,
+       "w": 0.95,
+       "h": 1.4,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 6.51,
+       "z": 4.5,
+       "w": 0.95,
+       "h": 1.4,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 9.22,
+       "z": 4.5,
+       "w": 0.95,
+       "h": 1.4,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 0.9,
+    "col": "#4a5a3a"
+   },
+   "blank": true
+  },
+  {
+   "id": "mlynska_3b",
+   "note": "zoltokremowy dom, ciemna blacha (w833/w834)",
+   "ring": [
+    [
+     -46.3,
+     128.3
+    ],
+    [
+     -41.6,
+     124.1
+    ],
+    [
+     -36.5,
+     129.6
+    ],
+    [
+     -33.8,
+     127.1
+    ],
+    [
+     -29.6,
+     131.4
+    ],
+    [
+     -36.9,
+     137.9
+    ]
+   ],
+   "ground": 3.83,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -36.58,
+       138.23
+      ],
+      [
+       -46.3,
+       128.3
+      ],
+      [
+       -41.3,
+       123.4
+      ],
+      [
+       -31.58,
+       133.33
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 6.83,
+     "ridge": 8.63,
+     "mat": "roof_metal",
+     "col": "#4a5058",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#d9c490",
+    "mat": "plaster_worn"
+   },
+   "faces": {
+    "5": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 7.39,
+       "z": 4.83,
+       "w": 1.6,
+       "h": 1.3,
+       "frame": "#3a2a22",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 0.8,
+    "col": "#b8705a"
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_bstodola_1",
+   "note": "biala stodola z bloczkow pod eternitem (w840)",
+   "ring": [
+    [
+     110.2,
+     80.4
+    ],
+    [
+     106.6,
+     77.1
+    ],
+    [
+     110.7,
+     72.6
+    ],
+    [
+     108.3,
+     70.5
+    ],
+    [
+     112.0,
+     66.3
+    ],
+    [
+     118.0,
+     71.9
+    ],
+    [
+     114.5,
+     75.6
+    ]
+   ],
+   "ground": 4.73,
+   "roofs": [
+    {
+     "poly": [
+      [
+       112.0,
+       66.3
+      ],
+      [
+       118.05,
+       71.85
+      ],
+      [
+       110.2,
+       80.4
+      ],
+      [
+       104.15,
+       74.85
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.43,
+     "ridge": 9.03,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#d8d6d0",
+    "mat": "aerated"
+   },
+   "faces": {
+    "4": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 4.1,
+       "z": 4.73,
+       "w": 2.6,
+       "h": 2.4,
+       "col": "#7a4a2c",
+       "mat": "wood_planks"
+      }
+     ]
+    }
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_bstodola_2",
+   "note": "biala stodola z bloczkow pod eternitem (w840)",
+   "ring": [
+    [
+     101.9,
+     71.9
+    ],
+    [
+     105.7,
+     67.9
+    ],
+    [
+     103.4,
+     65.8
+    ],
+    [
+     107.2,
+     61.8
+    ],
+    [
+     112.0,
+     66.3
+    ],
+    [
+     108.3,
+     70.5
+    ],
+    [
+     104.9,
+     74.4
+    ]
+   ],
+   "ground": 4.87,
+   "roofs": [
+    {
+     "poly": [
+      [
+       107.03,
+       61.65
+      ],
+      [
+       112.15,
+       66.13
+      ],
+      [
+       104.84,
+       74.47
+      ],
+      [
+       99.72,
+       69.99
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.57,
+     "ridge": 9.17,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#d8d6d0",
+    "mat": "aerated"
+   },
+   "faces": {
+    "3": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 3.29,
+       "z": 4.87,
+       "w": 2.6,
+       "h": 2.4,
+       "col": "#7a4a2c",
+       "mat": "wood_planks"
+      }
+     ]
+    }
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_bstodola_3",
+   "note": "biala stodola z bloczkow pod eternitem (w840)",
+   "ring": [
+    [
+     99.2,
+     70.6
+    ],
+    [
+     96.7,
+     68.4
+    ],
+    [
+     100.5,
+     63.5
+    ],
+    [
+     98.2,
+     61.7
+    ],
+    [
+     98.1,
+     61.8
+    ],
+    [
+     97.9,
+     61.6
+    ],
+    [
+     101.7,
+     57.4
+    ],
+    [
+     107.2,
+     61.8
+    ],
+    [
+     103.4,
+     65.8
+    ]
+   ],
+   "ground": 4.83,
+   "roofs": [
+    {
+     "poly": [
+      [
+       101.99,
+       57.08
+      ],
+      [
+       107.2,
+       61.8
+      ],
+      [
+       99.19,
+       70.65
+      ],
+      [
+       93.98,
+       65.94
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.53,
+     "ridge": 9.13,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#d8d6d0",
+    "mat": "aerated"
+   },
+   "faces": {
+    "6": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 3.52,
+       "z": 4.83,
+       "w": 2.6,
+       "h": 2.4,
+       "col": "#7a4a2c",
+       "mat": "wood_planks"
+      }
+     ]
+    }
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_willa_4",
+   "note": "kremowy dom z ciemnym dachem za tujami (w839)",
+   "ring": [
+    [
+     133.5,
+     53.1
+    ],
+    [
+     135.7,
+     51.8
+    ],
+    [
+     136.1,
+     50.4
+    ],
+    [
+     137.9,
+     49.4
+    ],
+    [
+     139.3,
+     49.7
+    ],
+    [
+     141.5,
+     48.4
+    ],
+    [
+     146.9,
+     57.9
+    ],
+    [
+     139.0,
+     62.6
+    ]
+   ],
+   "ground": 5.0,
+   "roofs": [
+    {
+     "poly": [
+      [
+       132.98,
+       52.21
+      ],
+      [
+       141.01,
+       47.56
+      ],
+      [
+       147.03,
+       57.95
+      ],
+      [
+       139.0,
+       62.6
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 9.2,
+     "ridge": 12.0,
+     "mat": "roof_gloss",
+     "col": "#3a3434",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#d8c49a",
+    "mat": "plaster"
+   },
+   "faces": {
+    "7": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 5.49,
+       "z": 8.2,
+       "w": 1.1,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "door",
+       "u": 8.23,
+       "z": 5.0,
+       "w": 1.0,
+       "h": 2.1,
+       "col": "#5a3422"
+      },
+      {
+       "t": "window",
+       "u": 2.74,
+       "z": 6.0,
+       "w": 0.95,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    }
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_12",
+   "note": "nowy bialy dom, ciemny dach (w842)",
+   "ring": [
+    [
+     92.3,
+     -63.7
+    ],
+    [
+     98.4,
+     -65.4
+    ],
+    [
+     101.6,
+     -53.7
+    ],
+    [
+     95.4,
+     -51.9
+    ]
+   ],
+   "ground": 2.07,
+   "roofs": [
+    {
+     "poly": [
+      [
+       95.4,
+       -51.9
+      ],
+      [
+       92.17,
+       -63.7
+      ],
+      [
+       98.4,
+       -65.4
+      ],
+      [
+       101.63,
+       -53.6
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 5.07,
+     "ridge": 7.67,
+     "mat": "roof_satin",
+     "col": "#2c2224",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#e2e2e0",
+    "mat": "plaster"
+   },
+   "faces": {
+    "3": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "door",
+       "u": 1.71,
+       "z": 2.07,
+       "w": 1.0,
+       "h": 2.1,
+       "col": "#5a3422"
+      },
+      {
+       "t": "window",
+       "u": 4.64,
+       "z": 3.07,
+       "w": 0.95,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 9.03,
+       "z": 3.07,
+       "w": 1.1,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 0.5,
+    "col": "#77746e"
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_55",
+   "note": "zolty dom nr 55 (w843)",
+   "ring": [
+    [
+     75.5,
+     86.6
+    ],
+    [
+     69.8,
+     80.9
+    ],
+    [
+     70.0,
+     80.8
+    ],
+    [
+     76.8,
+     73.1
+    ],
+    [
+     78.7,
+     75.0
+    ],
+    [
+     79.9,
+     73.8
+    ],
+    [
+     82.1,
+     76.0
+    ],
+    [
+     80.9,
+     77.1
+    ],
+    [
+     82.5,
+     78.8
+    ],
+    [
+     75.7,
+     86.5
+    ]
+   ],
+   "ground": 4.71,
+   "roofs": [
+    {
+     "poly": [
+      [
+       75.56,
+       86.65
+      ],
+      [
+       69.51,
+       81.22
+      ],
+      [
+       77.83,
+       71.95
+      ],
+      [
+       83.89,
+       77.38
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 8.05,
+     "ridge": 9.55,
+     "mat": "roof_tile_old",
+     "col": "#8a5a48",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#ffae00",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "door",
+       "u": 1.13,
+       "z": 4.71,
+       "w": 1.0,
+       "h": 2.1,
+       "col": "#5a3422"
+      },
+      {
+       "t": "window",
+       "u": 3.06,
+       "z": 5.71,
+       "w": 0.95,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 6.45,
+       "z": 5.71,
+       "w": 0.95,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 0.75,
+    "col": "#7c2a20"
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_1_rog",
+   "note": "naroznikowa stodola: deski od Buzniczej, tynkowany szczyt (w837/w838)",
+   "ring": [
+    [
+     152.2,
+     122.2
+    ],
+    [
+     150.3,
+     118.7
+    ],
+    [
+     155.0,
+     116.3
+    ],
+    [
+     160.7,
+     124.6
+    ],
+    [
+     155.3,
+     127.3
+    ]
+   ],
+   "ground": 4.69,
+   "roofs": [
+    {
+     "poly": [
+      [
+       155.28,
+       115.68
+      ],
+      [
+       160.7,
+       124.6
+      ],
+      [
+       155.56,
+       127.73
+      ],
+      [
+       150.13,
+       118.8
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.49,
+     "ridge": 9.59,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#9a958a",
+    "mat": "plaster_worn"
+   },
+   "faces": {
+    "2": {
+     "src": "sv",
+     "ops": [],
+     "wall": {
+      "col": "#43342a",
+      "mat": "wood_planks"
+     }
+    }
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_1_bialy",
+   "note": "waski bialy domek z oknem na pietrze (w837)",
+   "ring": [
+    [
+     144.0,
+     122.0
+    ],
+    [
+     142.6,
+     119.4
+    ],
+    [
+     150.8,
+     114.3
+    ],
+    [
+     151.0,
+     114.7
+    ],
+    [
+     153.2,
+     113.6
+    ],
+    [
+     155.0,
+     116.3
+    ],
+    [
+     150.3,
+     118.7
+    ]
+   ],
+   "ground": 4.63,
+   "roofs": [
+    {
+     "poly": [
+      [
+       155.0,
+       116.3
+      ],
+      [
+       143.96,
+       122.02
+      ],
+      [
+       142.25,
+       118.73
+      ],
+      [
+       153.29,
+       113.01
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 8.83,
+     "ridge": 9.83,
+     "mat": "roof_metal",
+     "col": "#9a3a30",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#eceae4",
+    "mat": "plaster"
+   },
+   "faces": {
+    "4": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.62,
+       "z": 7.23,
+       "w": 0.8,
+       "h": 1.2,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    }
+   },
+   "plinth": {
+    "h": 0.6,
+    "col": "#a8685c"
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_1_wiata",
+   "note": "szara szopa z brazowa brama (w837)",
+   "ring": [
+    [
+     139.7,
+     114.8
+    ],
+    [
+     137.8,
+     112.2
+    ],
+    [
+     140.3,
+     110.3
+    ],
+    [
+     145.3,
+     106.4
+    ],
+    [
+     149.8,
+     111.8
+    ],
+    [
+     141.6,
+     117.2
+    ]
+   ],
+   "ground": 4.71,
+   "roofs": [
+    {
+     "poly": [
+      [
+       145.5,
+       106.24
+      ],
+      [
+       149.8,
+       111.8
+      ],
+      [
+       142.03,
+       117.81
+      ],
+      [
+       137.73,
+       112.25
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.31,
+     "ridge": 8.61,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#a8a49c",
+    "mat": "aerated"
+   },
+   "faces": {
+    "3": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 3.51,
+       "z": 4.71,
+       "w": 3.0,
+       "h": 2.2,
+       "col": "#4a2c24",
+       "mat": "metal"
+      }
+     ]
+    }
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_stodola_32",
+   "note": "kamienna stodola z otwartym drewnianym szczytem (w835)",
+   "ring": [
+    [
+     -33.9,
+     110.1
+    ],
+    [
+     -29.3,
+     106.3
+    ],
+    [
+     -23.8,
+     113.4
+    ],
+    [
+     -28.1,
+     116.7
+    ]
+   ],
+   "ground": 4.43,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -28.51,
+       117.05
+      ],
+      [
+       -34.01,
+       109.95
+      ],
+      [
+       -29.3,
+       106.3
+      ],
+      [
+       -23.8,
+       113.4
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.13,
+     "ridge": 9.03,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.45,
+     "over_gable": 0.6,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#cfc6b4",
+    "mat": "stone_white"
+   },
+   "faces": {
+    "2": {
+     "src": "sv",
+     "ops": [],
+     "bands": [
+      {
+       "z0": 7.13,
+       "mat": "wood_planks",
+       "col": "#15100c"
+      },
+      {
+       "u0": 0,
+       "u1": 5.42,
+       "z0": 7.05,
+       "z1": 7.23,
+       "col": "#8a6e52",
+       "mat": "wood_planks",
+       "d": 0.08
+      },
+      {
+       "u0": 2.63,
+       "u1": 2.79,
+       "z0": 7.23,
+       "z1": 8.73,
+       "col": "#8a6e52",
+       "mat": "wood_planks",
+       "d": 0.09
+      },
+      {
+       "u0": 1.46,
+       "u1": 1.6,
+       "z0": 7.23,
+       "z1": 8.03,
+       "col": "#8a6e52",
+       "mat": "wood_planks",
+       "d": 0.09
+      },
+      {
+       "u0": 3.9,
+       "u1": 4.04,
+       "z0": 7.23,
+       "z1": 8.03,
+       "col": "#8a6e52",
+       "mat": "wood_planks",
+       "d": 0.09
+      }
+     ]
+    }
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_garaz_3",
+   "note": "garaz z czerwonobrazowym dachem (w841)",
+   "ring": [
+    [
+     121.6,
+     84.6
+    ],
+    [
+     124.0,
+     87.1
+    ],
+    [
+     120.7,
+     90.3
+    ],
+    [
+     118.3,
+     87.8
+    ]
+   ],
+   "ground": 4.46,
+   "roofs": [
+    {
+     "poly": [
+      [
+       121.6,
+       84.6
+      ],
+      [
+       124.0,
+       87.1
+      ],
+      [
+       120.7,
+       90.3
+      ],
+      [
+       118.3,
+       87.8
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.36,
+     "ridge": 8.16,
+     "mat": "roof_metal",
+     "col": "#5c2a2c",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#e6e4dc",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 1.73,
+       "z": 4.46,
+       "w": 2.9,
+       "h": 2.6,
+       "col": "#5e342c",
+       "mat": "metal"
+      }
+     ]
+    }
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_garaz_3b",
+   "note": "bialy garaz pod eternitem (w841)",
+   "ring": [
+    [
+     124.0,
+     87.1
+    ],
+    [
+     127.4,
+     90.6
+    ],
+    [
+     123.8,
+     94.1
+    ],
+    [
+     120.4,
+     90.6
+    ]
+   ],
+   "ground": 4.46,
+   "roofs": [
+    {
+     "poly": [
+      [
+       124.0,
+       87.1
+      ],
+      [
+       127.4,
+       90.6
+      ],
+      [
+       123.8,
+       94.1
+      ],
+      [
+       120.4,
+       90.6
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.86,
+     "ridge": 9.46,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#e8e6de",
+    "mat": "plaster"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 2.44,
+       "z": 4.46,
+       "w": 3.8,
+       "h": 2.8,
+       "col": "#5e342c",
+       "mat": "metal"
+      }
+     ]
+    }
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_u135",
+   "replaces": [
+    "260416_2.0018.2974/3.1_BUD"
+   ],
+   "note": "kremowy dom, ciemna blacha, tuje (p805)",
+   "ring": [
+    [
+     139.9,
+     32.0
+    ],
+    [
+     142.2,
+     35.4
+    ],
+    [
+     129.5,
+     43.6
+    ],
+    [
+     127.3,
+     40.1
+    ]
+   ],
+   "ground": 4.6,
+   "roofs": [
+    {
+     "poly": [
+      [
+       127.26,
+       40.13
+      ],
+      [
+       139.96,
+       31.93
+      ],
+      [
+       142.2,
+       35.4
+      ],
+      [
+       129.5,
+       43.6
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 8.0,
+     "ridge": 10.2,
+     "mat": "roof_metal",
+     "col": "#33343a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#d9c9a0",
+    "mat": "plaster"
+   },
+   "faces": {
+    "2": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.24,
+       "z": 5.6,
+       "w": 0.95,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 2.89,
+       "z": 5.6,
+       "w": 0.95,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 2.07,
+       "z": 7.6,
+       "w": 0.8,
+       "h": 1.0,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    }
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_u89",
+   "note": "garaz z pomaranczowych desek, czerwony dach (p804)",
+   "ring": [
+    [
+     87.0,
+     56.0
+    ],
+    [
+     84.4,
+     53.7
+    ],
+    [
+     87.9,
+     49.8
+    ],
+    [
+     91.0,
+     52.4
+    ],
+    [
+     94.0,
+     54.9
+    ],
+    [
+     90.1,
+     58.8
+    ]
+   ],
+   "ground": 4.96,
+   "roofs": [
+    {
+     "poly": [
+      [
+       94.0,
+       54.9
+      ],
+      [
+       90.33,
+       59.0
+      ],
+      [
+       84.4,
+       53.7
+      ],
+      [
+       88.07,
+       49.6
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.76,
+     "ridge": 8.86,
+     "mat": "roof_metal",
+     "col": "#9a3a30",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#b8703c",
+    "mat": "wood_painted"
+   },
+   "faces": {
+    "2": {
+     "src": "sv",
+     "ops": []
+    }
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_u43",
+   "note": "stary szary szczyt z cegly pod eternitem (p845)",
+   "ring": [
+    [
+     42.3,
+     83.3
+    ],
+    [
+     40.4,
+     81.1
+    ],
+    [
+     41.6,
+     80.2
+    ],
+    [
+     41.7,
+     80.4
+    ],
+    [
+     46.4,
+     86.2
+    ],
+    [
+     44.9,
+     87.4
+    ],
+    [
+     41.8,
+     83.7
+    ]
+   ],
+   "ground": 5.0,
+   "roofs": [
+    {
+     "poly": [
+      [
+       41.57,
+       80.16
+      ],
+      [
+       46.4,
+       86.2
+      ],
+      [
+       44.81,
+       87.47
+      ],
+      [
+       39.99,
+       81.43
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 8.2,
+     "ridge": 10.0,
+     "mat": "eternit",
+     "col": "#6a645c",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#a8a498",
+    "mat": "brick_white"
+   },
+   "faces": {
+    "1": {
+     "src": "sv",
+     "ops": []
+    }
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_u39w",
+   "note": "niska stara chata w glebi (p793)",
+   "ring": [
+    [
+     -42.3,
+     112.8
+    ],
+    [
+     -38.4,
+     109.2
+    ],
+    [
+     -36.4,
+     111.3
+    ],
+    [
+     -40.2,
+     114.8
+    ]
+   ],
+   "ground": 3.69,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -36.4,
+       111.3
+      ],
+      [
+       -40.33,
+       114.93
+      ],
+      [
+       -42.3,
+       112.8
+      ],
+      [
+       -38.37,
+       109.17
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 5.99,
+     "ridge": 7.29,
+     "mat": "eternit",
+     "col": "#4a4640",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#d6d2c8",
+    "mat": "plaster_peeled"
+   },
+   "faces": {
+    "2": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "door",
+       "u": 1.55,
+       "z": 3.69,
+       "w": 1.0,
+       "h": 1.9,
+       "col": "#4a3a30"
+      },
+      {
+       "t": "window",
+       "u": 3.1,
+       "z": 4.6899999999999995,
+       "w": 0.9,
+       "h": 1.0,
+       "frame": "#4a3a30",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 4.39,
+       "z": 4.6899999999999995,
+       "w": 0.9,
+       "h": 1.0,
+       "frame": "#4a3a30",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    }
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_u12w",
+   "note": "bialy budynek pod eternitem w glebi (p601)",
+   "ring": [
+    [
+     -12.0,
+     102.4
+    ],
+    [
+     -17.2,
+     96.0
+    ],
+    [
+     -12.2,
+     92.2
+    ],
+    [
+     -7.0,
+     98.5
+    ],
+    [
+     -6.9,
+     98.6
+    ],
+    [
+     -9.4,
+     100.4
+    ]
+   ],
+   "ground": 5.36,
+   "roofs": [
+    {
+     "poly": [
+      [
+       -11.83,
+       102.61
+      ],
+      [
+       -17.2,
+       96.0
+      ],
+      [
+       -12.27,
+       91.99
+      ],
+      [
+       -6.9,
+       98.6
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.96,
+     "ridge": 9.56,
+     "mat": "eternit",
+     "col": "#7c756a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#e2e0da",
+    "mat": "plaster_worn"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": []
+    }
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_u76",
+   "note": "drewniana szopa za brama nr 18 (w844)",
+   "ring": [
+    [
+     72.5,
+     60.2
+    ],
+    [
+     76.5,
+     56.3
+    ],
+    [
+     79.6,
+     59.2
+    ],
+    [
+     75.5,
+     63.2
+    ]
+   ],
+   "ground": 5.02,
+   "roofs": [
+    {
+     "poly": [
+      [
+       72.5,
+       60.2
+      ],
+      [
+       76.64,
+       56.16
+      ],
+      [
+       79.6,
+       59.2
+      ],
+      [
+       75.46,
+       63.24
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 7.62,
+     "ridge": 8.02,
+     "mat": "roof_metal",
+     "col": "#9a968e",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#8a4a30",
+    "mat": "wood_planks"
+   },
+   "faces": {
+    "0": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "garage",
+       "u": 2.79,
+       "z": 5.02,
+       "w": 2.0,
+       "h": 2.1,
+       "col": "#3a2a24",
+       "mat": "wood_planks"
+      }
+     ]
+    }
+   },
+   "blank": true
+  },
+  {
+   "id": "buzn_u154",
+   "note": "szary pietrowy dom z ciemnym dachem (3 Buzniczna pano)",
+   "ring": [
+    [
+     156.4,
+     75.6
+    ],
+    [
+     156.6,
+     75.5
+    ],
+    [
+     159.1,
+     79.7
+    ],
+    [
+     151.5,
+     84.0
+    ],
+    [
+     148.8,
+     79.9
+    ]
+   ],
+   "ground": 4.07,
+   "roofs": [
+    {
+     "poly": [
+      [
+       151.21,
+       84.16
+      ],
+      [
+       148.8,
+       79.9
+      ],
+      [
+       156.69,
+       75.44
+      ],
+      [
+       159.1,
+       79.7
+      ]
+     ],
+     "model": "gable_u",
+     "eave": 9.07,
+     "ridge": 11.27,
+     "mat": "roof_tile",
+     "col": "#33333a",
+     "over": 0.4,
+     "over_gable": 0.2,
+     "fascia": "#4a2c24",
+     "soffit": "#6a4a38",
+     "gutter": "#4a2c24"
+    }
+   ],
+   "wall": {
+    "col": "#b9bcc0",
+    "mat": "plaster"
+   },
+   "faces": {
+    "3": {
+     "src": "sv",
+     "ops": [
+      {
+       "t": "window",
+       "u": 1.47,
+       "z": 5.07,
+       "w": 1.3,
+       "h": 1.3,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "door",
+       "u": 3.68,
+       "z": 4.07,
+       "w": 1.0,
+       "h": 2.1,
+       "col": "#5a3422"
+      },
+      {
+       "t": "window",
+       "u": 1.47,
+       "z": 7.57,
+       "w": 1.2,
+       "h": 1.5,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      },
+      {
+       "t": "window",
+       "u": 3.68,
+       "z": 7.57,
+       "w": 1.2,
+       "h": 1.5,
+       "frame": "#ecebe4",
+       "panes": [
+        2,
+        1
+       ],
+       "curtain": "lace"
+      }
+     ]
+    }
+   },
+   "blank": true
+  }
+ ],
+ "fences": [
+  {
+   "p": [
+    [
+     14.31,
+     26.71
+    ],
+    [
+     10.94,
+     22.76
+    ]
+   ],
+   "h": 0.45,
+   "type": "picket",
+   "col": "#6a4a34"
+  },
+  {
+   "p": [
+    [
+     4.13,
+     23.9
+    ],
+    [
+     6.47,
+     25.81
+    ]
+   ],
+   "h": 1.5,
+   "type": "bars",
+   "col": "#6e2a28",
+   "base": {
+    "h": 0.55,
+    "col": "#e6ddc2",
+    "mat": "plaster"
+   }
+  },
+  {
+   "p": [
+    [
+     -6.0,
+     14.45
+    ],
+    [
+     -11.1,
+     12.95
+    ]
+   ],
+   "h": 2.0,
+   "type": "concrete_panel",
+   "col": "#e9e1c0"
+  },
+  {
+   "p": [
+    [
+     -1.95,
+     18.19
+    ],
+    [
+     -0.03,
+     20.3
+    ],
+    [
+     4.23,
+     23.78
+    ]
+   ],
+   "h": 2.25,
+   "type": "sheet",
+   "col": "#8c1f2c",
+   "base": {
+    "h": 0.45,
+    "col": "#7e2430",
+    "mat": "plaster"
+   },
+   "posts": {
+    "every": 3.3,
+    "w": 0.3,
+    "mat": "plaster",
+    "col": "#efe7c8",
+    "cap": "#efe7c8"
+   }
+  },
+  {
+   "p": [
+    [
+     35.6,
+     57.2
+    ],
+    [
+     40.24,
+     62.52
+    ]
+   ],
+   "h": 1.95,
+   "type": "sheet",
+   "col": "#d9dcdb"
+  },
+  {
+   "p": [
+    [
+     56.4,
+     59.9
+    ],
+    [
+     54.6,
+     62.1
+    ],
+    [
+     53.0,
+     62.7
+    ],
+    [
+     51.2,
+     62.45
+    ],
+    [
+     49.3,
+     60.7
+    ]
+   ],
+   "h": 1.4,
+   "type": "wood",
+   "col": "#4b3428"
+  },
+  {
+   "p": [
+    [
+     29.09,
+     39.959999999999994
+    ],
+    [
+     24.8,
+     35.47
+    ]
+   ],
+   "h": 1.75,
+   "type": "picket",
+   "col": "#cfb47a",
+   "base": {
+    "h": 0.65,
+    "col": "#9a5a44",
+    "mat": "brick_red"
+   },
+   "posts": {
+    "every": 2.0,
+    "w": 0.18,
+    "mat": "concrete",
+    "col": "#8a6a4a"
+   }
+  },
+  {
+   "p": [
+    [
+     5.9,
+     37.5
+    ],
+    [
+     -2.5,
+     41.1
+    ]
+   ],
+   "h": 1.5,
+   "type": "bars",
+   "col": "#6e2a28",
+   "base": {
+    "h": 0.4,
+    "col": "#e0d5bd",
+    "mat": "plaster"
+   },
+   "posts": {
+    "every": 2.3,
+    "w": 0.32,
+    "mat": "plaster",
+    "col": "#e8ddc4",
+    "cap": "#7c3530"
+   }
+  },
+  {
+   "p": [
+    [
+     -6.2,
+     60.1
+    ],
+    [
+     -3.6,
+     58.0
+    ]
+   ],
+   "h": 1.9,
+   "type": "concrete_panel",
+   "col": "#aaa79e"
+  },
+  {
+   "p": [
+    [
+     0.2,
+     55.0
+    ],
+    [
+     3.8,
+     52.2
+    ]
+   ],
+   "h": 1.8,
+   "type": "concrete_panel",
+   "col": "#aaa79e"
+  },
+  {
+   "p": [
+    [
+     -27.0,
+     61.8
+    ],
+    [
+     -35.7,
+     69.0
+    ]
+   ],
+   "h": 2.1,
+   "type": "concrete_panel",
+   "col": "#97948c"
+  },
+  {
+   "p": [
+    [
+     -31.59,
+     37.36
+    ],
+    [
+     -25.45,
+     43.24
+    ]
+   ],
+   "h": 1.9,
+   "type": "plaster",
+   "col": "#c9bd9e"
+  },
+  {
+   "p": [
+    [
+     -23.0,
+     56.6
+    ],
+    [
+     -33.0,
+     46.2
+    ]
+   ],
+   "h": 1.8,
+   "type": "concrete_panel",
+   "col": "#8f8d88"
+  },
+  {
+   "p": [
+    [
+     21.82,
+     88.15
+    ],
+    [
+     17.94,
+     91.23
+    ]
+   ],
+   "h": 2.0,
+   "type": "concrete_panel",
+   "col": "#a7a49c"
+  },
+  {
+   "p": [
+    [
+     -16.44,
+     128.76
+    ],
+    [
+     -14.49,
+     127.1
+    ]
+   ],
+   "h": 1.65,
+   "type": "plaster",
+   "col": "#c6c3ba"
+  },
+  {
+   "p": [
+    [
+     60.63,
+     62.3
+    ],
+    [
+     65.08,
+     57.69
+    ]
+   ],
+   "h": 2.3,
+   "type": "concrete_panel",
+   "col": "#bf9a40",
+   "base": {
+    "h": 0.6,
+    "col": "#6a3a32",
+    "mat": "plaster"
+   },
+   "posts": {
+    "every": 2.0,
+    "w": 0.2,
+    "col": "#bf9a40"
+   }
+  },
+  {
+   "p": [
+    [
+     80.8,
+     38.44
+    ],
+    [
+     88.54,
+     31.35
+    ]
+   ],
+   "h": 1.4,
+   "type": "bars",
+   "col": "#4a2620"
+  },
+  {
+   "p": [
+    [
+     100.46,
+     -2.21
+    ],
+    [
+     91.91,
+     -16.33
+    ]
+   ],
+   "h": 1.7,
+   "type": "picket",
+   "col": "#4c2e22",
+   "base": {
+    "h": 0.6,
+    "col": "#a04a30",
+    "mat": "brick_red"
+   },
+   "posts": {
+    "every": 2.6,
+    "w": 0.45,
+    "mat": "brick",
+    "col": "#a04a30",
+    "cap": "#a04a30"
+   }
+  },
+  {
+   "p": [
+    [
+     82.74,
+     -28.89
+    ],
+    [
+     85.14,
+     -15.6
+    ]
+   ],
+   "h": 1.75,
+   "type": "picket",
+   "col": "#5a3628",
+   "base": {
+    "h": 0.45,
+    "col": "#a04a30",
+    "mat": "brick_red"
+   },
+   "posts": {
+    "every": 2.6,
+    "w": 0.45,
+    "mat": "brick",
+    "col": "#a04a30",
+    "cap": "#a04a30"
+   }
+  },
+  {
+   "p": [
+    [
+     -67.4,
+     107.4
+    ],
+    [
+     -60.6,
+     113.0
+    ]
+   ],
+   "h": 2.0,
+   "type": "concrete_panel",
+   "col": "#cfccc4"
+  },
+  {
+   "p": [
+    [
+     77.36,
+     -49.88
+    ],
+    [
+     78.68,
+     -40.98
+    ]
+   ],
+   "h": 1.6,
+   "type": "bars",
+   "col": "#7a3a30",
+   "base": {
+    "h": 0.25,
+    "col": "#8a8a84",
+    "mat": "concrete"
+   }
+  },
+  {
+   "p": [
+    [
+     30.99,
+     81.51
+    ],
+    [
+     26.24,
+     85.5
+    ]
+   ],
+   "h": 2.0,
+   "type": "concrete_panel",
+   "col": "#a9a69d"
+  },
+  {
+   "p": [
+    [
+     38.49,
+     75.21
+    ],
+    [
+     34.51,
+     78.56
+    ]
+   ],
+   "h": 2.0,
+   "type": "concrete_panel",
+   "col": "#a9a69d"
+  },
+  {
+   "p": [
+    [
+     101.0,
+     3.0
+    ],
+    [
+     108.0,
+     6.0
+    ]
+   ],
+   "h": 2.0,
+   "type": "concrete_panel",
+   "col": "#a9a69d"
+  },
+  {
+   "p": [
+    [
+     67.24,
+     43.3
+    ],
+    [
+     62.2,
+     49.55
+    ],
+    [
+     57.8,
+     54.7
+    ]
+   ],
+   "h": 1.9,
+   "type": "wood",
+   "col": "#54382a"
+  },
+  {
+   "p": [
+    [
+     57.8,
+     54.7
+    ],
+    [
+     55.1,
+     58.86
+    ]
+   ],
+   "h": 1.95,
+   "type": "sheet",
+   "col": "#c4c8ca"
+  },
+  {
+   "p": [
+    [
+     24.7,
+     94.46
+    ],
+    [
+     28.9,
+     91.0
+    ]
+   ],
+   "h": 2.0,
+   "type": "sheet",
+   "col": "#5e6b78"
+  },
+  {
+   "p": [
+    [
+     -85.95,
+     96.0
+    ],
+    [
+     -92.0,
+     89.8
+    ]
+   ],
+   "h": 2.0,
+   "type": "sheet",
+   "col": "#3a2628"
+  },
+  {
+   "p": [
+    [
+     -64.6,
+     123.3
+    ],
+    [
+     -66.9,
+     122.45
+    ],
+    [
+     -71.0,
+     119.5
+    ]
+   ],
+   "h": 2.1,
+   "type": "sheet",
+   "col": "#6e3a32"
+  },
+  {
+   "p": [
+    [
+     -59.6,
+     116.5
+    ],
+    [
+     -54.0,
+     121.0
+    ]
+   ],
+   "h": 1.5,
+   "type": "wrought",
+   "col": "#1c1c1e"
+  },
+  {
+   "p": [
+    [
+     -2.4,
+     116.5
+    ],
+    [
+     0.2,
+     114.3
+    ]
+   ],
+   "h": 2.1,
+   "type": "sheet",
+   "col": "#a4a9ab"
+  },
+  {
+   "p": [
+    [
+     100.2,
+     12.7
+    ],
+    [
+     98.6,
+     2.6
+    ]
+   ],
+   "h": 1.9,
+   "type": "concrete_panel",
+   "col": "#a9a79f"
+  },
+  {
+   "p": [
+    [
+     114.7,
+     33.2
+    ],
+    [
+     123.2,
+     42.0
+    ]
+   ],
+   "h": 1.3,
+   "type": "mesh",
+   "col": "#6e604e"
+  },
+  {
+   "p": [
+    [
+     -19.3,
+     134.9
+    ],
+    [
+     -16.9,
+     132.0
+    ]
+   ],
+   "h": 1.9,
+   "type": "plaster",
+   "col": "#c6c3ba"
+  },
+  {
+   "p": [
+    [
+     -22.3,
+     100.0
+    ],
+    [
+     -8.9,
+     107.5
+    ]
+   ],
+   "h": 1.9,
+   "type": "concrete_panel",
+   "col": "#8d8b86"
+  },
+  {
+   "p": [
+    [
+     -16.9,
+     132.0
+    ],
+    [
+     -15.4,
+     130.0
+    ]
+   ],
+   "h": 1.8,
+   "type": "wood",
+   "col": "#6a5644"
+  },
+  {
+   "p": [
+    [
+     105.4,
+     42.0
+    ],
+    [
+     103.6,
+     40.7
+    ]
+   ],
+   "h": 1.8,
+   "type": "concrete_panel",
+   "col": "#c9c7c0"
+  },
+  {
+   "p": [
+    [
+     133.0,
+     67.6
+    ],
+    [
+     125.0,
+     55.6
+    ]
+   ],
+   "h": 1.6,
+   "type": "plaster",
+   "col": "#8a7a6a"
+  },
+  {
+   "p": [
+    [
+     86.9,
+     -59.6
+    ],
+    [
+     96.1,
+     -59.1
+    ]
+   ],
+   "h": 1.7,
+   "type": "concrete_panel",
+   "col": "#8d8b84"
+  },
+  {
+   "p": [
+    [
+     113.6,
+     76.4
+    ],
+    [
+     119.1,
+     81.9
+    ]
+   ],
+   "h": 1.6,
+   "type": "plaster",
+   "col": "#e8e8e6"
+  },
+  {
+   "p": [
+    [
+     119.1,
+     81.9
+    ],
+    [
+     121.5,
+     83.9
+    ]
+   ],
+   "h": 1.8,
+   "type": "sheet",
+   "col": "#5a3430"
+  },
+  {
+   "p": [
+    [
+     67.4,
+     60.6
+    ],
+    [
+     68.2,
+     57.2
+    ]
+   ],
+   "h": 1.95,
+   "type": "sheet",
+   "col": "#3a2420"
+  },
+  {
+   "p": [
+    [
+     68.2,
+     57.2
+    ],
+    [
+     70.4,
+     51.0
+    ],
+    [
+     76.2,
+     43.7
+    ]
+   ],
+   "h": 2.05,
+   "type": "concrete_panel",
+   "col": "#c29a2c",
+   "posts": {
+    "every": 2.6,
+    "w": 0.22,
+    "col": "#b08a2c"
+   }
+  },
+  {
+   "p": [
+    [
+     68.11,
+     57.13
+    ],
+    [
+     70.31,
+     50.93
+    ],
+    [
+     76.11,
+     43.63
+    ]
+   ],
+   "h": 0.98,
+   "type": "concrete_panel",
+   "col": "#7c2c22",
+   "posts": {
+    "every": 2.6,
+    "w": 0.22,
+    "col": "#7c2c22"
+   }
+  }
+ ],
+ "gates": [
+  {
+   "a": [
+    -13.8,
+    9.4
+   ],
+   "b": [
+    -11.1,
+    12.95
+   ],
+   "h": 1.9,
+   "type": "sheet",
+   "col": "#a32028",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    41.64,
+    52.85
+   ],
+   "b": [
+    38.75,
+    50.1
+   ],
+   "h": 2.1,
+   "type": "sheet",
+   "col": "#8c322e",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    30.31,
+    51.47
+   ],
+   "b": [
+    33.11,
+    54.33
+   ],
+   "h": 2.0,
+   "type": "sheet",
+   "col": "#8a4a32",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    -2.75,
+    41.4
+   ],
+   "b": [
+    -5.1,
+    43.5
+   ],
+   "h": 2.1,
+   "type": "sheet",
+   "col": "#6e2a2c",
+   "leaves": 2,
+   "posts": {
+    "w": 0.5,
+    "mat": "brick",
+    "h": 2.35
+   },
+   "top": "flat"
+  },
+  {
+   "a": [
+    -6.0,
+    44.3
+   ],
+   "b": [
+    -7.45,
+    45.65
+   ],
+   "h": 2.1,
+   "type": "sheet",
+   "col": "#6e2a2c",
+   "leaves": 1,
+   "posts": {
+    "w": 0.5,
+    "mat": "brick",
+    "h": 2.35
+   },
+   "top": "flat"
+  },
+  {
+   "a": [
+    -3.6,
+    58.0
+   ],
+   "b": [
+    0.2,
+    55.0
+   ],
+   "h": 1.8,
+   "type": "sheet",
+   "col": "#5e342e",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    -35.9,
+    69.2
+   ],
+   "b": [
+    -37.0,
+    70.1
+   ],
+   "h": 1.8,
+   "type": "wrought",
+   "col": "#2a2826",
+   "leaves": 1,
+   "posts": {
+    "w": 0.45,
+    "mat": "brick",
+    "h": 2.0
+   }
+  },
+  {
+   "a": [
+    -37.5,
+    70.5
+   ],
+   "b": [
+    -40.7,
+    73.1
+   ],
+   "h": 1.8,
+   "type": "wrought",
+   "col": "#2a2826",
+   "leaves": 2,
+   "top": "arch",
+   "posts": {
+    "w": 0.45,
+    "mat": "brick",
+    "h": 2.0
+   }
+  },
+  {
+   "a": [
+    -23.0,
+    56.6
+   ],
+   "b": [
+    -27.0,
+    61.8
+   ],
+   "h": 1.8,
+   "type": "sheet",
+   "col": "#24262a",
+   "leaves": 1,
+   "top": "flat"
+  },
+  {
+   "a": [
+    30.25,
+    89.43
+   ],
+   "b": [
+    32.33,
+    87.68
+   ],
+   "h": 3.03,
+   "type": "sheet",
+   "col": "#8e3a30",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    38.48,
+    82.64
+   ],
+   "b": [
+    41.34,
+    80.03
+   ],
+   "h": 2.6,
+   "type": "sheet",
+   "col": "#6e7276",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    17.97,
+    99.35
+   ],
+   "b": [
+    20.86,
+    97.0
+   ],
+   "h": 3.18,
+   "type": "sheet",
+   "col": "#7e8a90",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    17.86,
+    91.29
+   ],
+   "b": [
+    16.97,
+    92.0
+   ],
+   "h": 1.7,
+   "type": "wood",
+   "col": "#4a3024",
+   "leaves": 1,
+   "top": "flat"
+  },
+  {
+   "a": [
+    -3.4,
+    108.28
+   ],
+   "b": [
+    -6.09,
+    110.43
+   ],
+   "h": 2.0,
+   "type": "sheet",
+   "col": "#8a5a3a",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    -12.74,
+    125.56
+   ],
+   "b": [
+    -10.75,
+    123.88
+   ],
+   "h": 2.67,
+   "type": "sheet",
+   "col": "#b9c2cc",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    -7.23,
+    120.94
+   ],
+   "b": [
+    -5.37,
+    119.37
+   ],
+   "h": 2.1,
+   "type": "sheet",
+   "col": "#4a7a4a",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    52.6,
+    71.9
+   ],
+   "b": [
+    55.0,
+    74.8
+   ],
+   "h": 2.3,
+   "type": "sheet",
+   "col": "#8a342e",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    58.14,
+    64.89
+   ],
+   "b": [
+    60.63,
+    62.3
+   ],
+   "h": 2.3,
+   "type": "sheet",
+   "col": "#4a2a26",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    89.35,
+    30.6
+   ],
+   "b": [
+    92.15,
+    28.03
+   ],
+   "h": 1.7,
+   "type": "wood",
+   "col": "#4e3024",
+   "leaves": 2,
+   "top": "wave",
+   "posts": {
+    "w": 0.4,
+    "mat": "brick",
+    "h": 1.9,
+    "col": "#d8d4cc"
+   }
+  },
+  {
+   "a": [
+    91.76,
+    -16.58
+   ],
+   "b": [
+    89.79,
+    -19.83
+   ],
+   "h": 1.6,
+   "type": "wood",
+   "col": "#4c2e22",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    85.19,
+    -15.31
+   ],
+   "b": [
+    85.94,
+    -11.18
+   ],
+   "h": 1.9,
+   "type": "wood",
+   "col": "#5a3628",
+   "leaves": 2,
+   "top": "arch",
+   "posts": {
+    "w": 0.5,
+    "mat": "brick",
+    "h": 2.2,
+    "col": "#a04a30"
+   }
+  },
+  {
+   "a": [
+    -77.96,
+    113.87
+   ],
+   "b": [
+    -76.62,
+    114.83
+   ],
+   "h": 1.8,
+   "type": "wood",
+   "col": "#a8561e",
+   "leaves": 1,
+   "top": "flat"
+  },
+  {
+   "a": [
+    78.73,
+    -40.68
+   ],
+   "b": [
+    79.27,
+    -37.02
+   ],
+   "h": 1.7,
+   "type": "bars",
+   "col": "#8a3a30",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    34.36,
+    78.69
+   ],
+   "b": [
+    31.06,
+    81.45
+   ],
+   "h": 2.0,
+   "type": "sheet",
+   "col": "#44484e",
+   "leaves": 2,
+   "top": "flat"
+  },
+  {
+   "a": [
+    -90.25,
+    104.35
+   ],
+   "b": [
+    -91.2,
+    103.35
+   ],
+   "h": 1.85,
+   "type": "sheet",
+   "col": "#a8705e",
+   "leaves": 1,
+   "top": "flat"
+  },
+  {
+   "a": [
+    -91.45,
+    103.1
+   ],
+   "b": [
+    -93.7,
+    100.8
+   ],
+   "h": 1.85,
+   "type": "sheet",
+   "col": "#a8705e",
+   "leaves": 2,
+   "top": "flat"
+  }
+ ],
+ "plants": [
+  {
+   "species": "thuja",
+   "x": 4.13,
+   "n": 25.19,
+   "h": 6.2
+  },
+  {
+   "species": "thuja",
+   "x": 5.14,
+   "n": 26.01,
+   "h": 5.4
+  },
+  {
+   "species": "thuja",
+   "x": 6.23,
+   "n": 26.9,
+   "h": 5.0
+  },
+  {
+   "species": "thuja",
+   "x": 7.47,
+   "n": 27.91,
+   "h": 4.6
+  },
+  {
+   "species": "thuja",
+   "x": 8.55,
+   "n": 28.79,
+   "h": 4.8
+  },
+  {
+   "species": "juniper",
+   "x": -10.6,
+   "n": 50.3,
+   "h": 0.8
+  },
+  {
+   "species": "juniper",
+   "x": -11.6,
+   "n": 51.4,
+   "h": 0.9
+  },
+  {
+   "species": "juniper",
+   "x": -12.6,
+   "n": 52.2,
+   "h": 0.8
+  },
+  {
+   "species": "thuja",
+   "x": 16.83,
+   "n": 92.69,
+   "h": 2.6
+  },
+  {
+   "species": "thuja",
+   "x": 14.12,
+   "n": 94.84,
+   "h": 2.3
+  },
+  {
+   "species": "thuja",
+   "x": 11.56,
+   "n": 96.87,
+   "h": 2.3
+  },
+  {
+   "species": "thuja",
+   "x": 63.16,
+   "n": 61.4,
+   "h": 6.5
+  },
+  {
+   "species": "thuja",
+   "x": 89.04,
+   "n": 32.92,
+   "h": 6.0
+  },
+  {
+   "species": "spruce",
+   "x": 81.34,
+   "n": -16.95,
+   "h": 10.0
+  },
+  {
+   "species": "juniper",
+   "x": -14.3,
+   "n": 54.9,
+   "h": 0.8
+  },
+  {
+   "species": "juniper",
+   "x": -15.4,
+   "n": 54.3,
+   "h": 0.8
+  },
+  {
+   "species": "juniper",
+   "x": -16.3,
+   "n": 53.6,
+   "h": 0.8
+  },
+  {
+   "species": "juniper",
+   "x": -15.0,
+   "n": 55.2,
+   "h": 0.8
+  },
+  {
+   "species": "juniper",
+   "x": -14.0,
+   "n": 54.2,
+   "h": 0.9
+  },
+  {
+   "species": "juniper",
+   "x": -14.9,
+   "n": 53.6,
+   "h": 0.9
+  },
+  {
+   "species": "juniper",
+   "x": -15.8,
+   "n": 54.6,
+   "h": 0.9
+  },
+  {
+   "species": "juniper",
+   "x": -14.6,
+   "n": 55.7,
+   "h": 0.9
+  },
+  {
+   "species": "juniper",
+   "x": -13.4,
+   "n": 55.0,
+   "h": 0.9
+  },
+  {
+   "species": "juniper",
+   "x": -15.6,
+   "n": 52.9,
+   "h": 0.9
+  },
+  {
+   "species": "thuja",
+   "x": 134.1,
+   "n": 67.1,
+   "h": 2.0
+  },
+  {
+   "species": "thuja",
+   "x": 133.42,
+   "n": 66.08,
+   "h": 2.0
+  },
+  {
+   "species": "thuja",
+   "x": 132.74,
+   "n": 65.06,
+   "h": 2.0
+  },
+  {
+   "species": "thuja",
+   "x": 132.06,
+   "n": 64.04,
+   "h": 2.0
+  },
+  {
+   "species": "thuja",
+   "x": 131.38,
+   "n": 63.02,
+   "h": 2.0
+  },
+  {
+   "species": "thuja",
+   "x": 130.7,
+   "n": 62.0,
+   "h": 2.0
+  },
+  {
+   "species": "thuja",
+   "x": 130.02,
+   "n": 60.98,
+   "h": 2.0
+  },
+  {
+   "species": "thuja",
+   "x": 129.34,
+   "n": 59.96,
+   "h": 2.0
+  },
+  {
+   "species": "thuja",
+   "x": 128.66,
+   "n": 58.94,
+   "h": 2.0
+  },
+  {
+   "species": "thuja",
+   "x": 127.98,
+   "n": 57.92,
+   "h": 2.0
+  },
+  {
+   "species": "thuja",
+   "x": 127.3,
+   "n": 56.9,
+   "h": 2.0
+  },
+  {
+   "species": "thuja",
+   "x": 126.62,
+   "n": 55.88,
+   "h": 2.0
+  },
+  {
+   "species": "willow",
+   "x": -29.4,
+   "n": 127.0,
+   "h": 5.0
+  },
+  {
+   "species": "spruce",
+   "x": 69.15,
+   "n": 57.46,
+   "h": 4.6
+  },
+  {
+   "species": "spruce",
+   "x": 69.6,
+   "n": 57.03,
+   "h": 5.2
+  },
+  {
+   "species": "spruce",
+   "x": 70.04,
+   "n": 56.6,
+   "h": 5.2
+  },
+  {
+   "species": "spruce",
+   "x": 70.49,
+   "n": 56.17,
+   "h": 4.6
+  },
+  {
+   "species": "spruce",
+   "x": 70.93,
+   "n": 55.74,
+   "h": 5.2
+  },
+  {
+   "species": "spruce",
+   "x": 71.38,
+   "n": 55.31,
+   "h": 5.2
+  },
+  {
+   "species": "spruce",
+   "x": 71.83,
+   "n": 54.88,
+   "h": 4.6
+  },
+  {
+   "species": "spruce",
+   "x": 72.27,
+   "n": 54.45,
+   "h": 5.2
+  },
+  {
+   "species": "spruce",
+   "x": 72.72,
+   "n": 54.02,
+   "h": 5.2
+  },
+  {
+   "species": "spruce",
+   "x": 73.17,
+   "n": 53.59,
+   "h": 4.6
+  },
+  {
+   "species": "spruce",
+   "x": 73.61,
+   "n": 53.16,
+   "h": 5.2
+  },
+  {
+   "species": "spruce",
+   "x": 74.06,
+   "n": 52.73,
+   "h": 5.2
+  },
+  {
+   "species": "spruce",
+   "x": 74.5,
+   "n": 52.3,
+   "h": 4.6
+  },
+  {
+   "species": "spruce",
+   "x": 74.95,
+   "n": 51.87,
+   "h": 5.2
+  },
+  {
+   "species": "spruce",
+   "x": 75.4,
+   "n": 51.44,
+   "h": 5.2
+  },
+  {
+   "species": "spruce",
+   "x": 77.45,
+   "n": 50.22,
+   "h": 6.5
+  },
+  {
+   "species": "thuja",
+   "x": 5.6,
+   "n": -52.4,
+   "h": 4.4
+  },
+  {
+   "species": "lilac",
+   "x": 3.6,
+   "n": -50.3,
+   "h": 2.6
+  },
+  {
+   "species": "bush",
+   "x": 4.4,
+   "n": -53.4,
+   "h": 2.2
+  },
+  {
+   "species": "lilac",
+   "x": 1.8,
+   "n": -48.6,
+   "h": 2.4
+  },
+  {
+   "species": "pine",
+   "x": 20.6,
+   "n": -59.0,
+   "h": 7.5
+  },
+  {
+   "species": "birch",
+   "x": 31.0,
+   "n": -43.5,
+   "h": 13.0
+  },
+  {
+   "species": "birch",
+   "x": 33.8,
+   "n": -50.5,
+   "h": 14.0
+  },
+  {
+   "species": "birch",
+   "x": 26.5,
+   "n": -55.5,
+   "h": 11.0
+  },
+  {
+   "species": "lilac",
+   "x": 17.8,
+   "n": -53.0,
+   "h": 2.2
+  },
+  {
+   "species": "bush",
+   "x": 24.5,
+   "n": -46.0,
+   "h": 2.0
+  },
+  {
+   "species": "bush",
+   "x": 6.0,
+   "n": -51.0,
+   "h": 2.4
+  },
+  {
+   "species": "lilac",
+   "x": 13.3,
+   "n": -52.6,
+   "h": 2.3
+  }
+ ],
+ "ground": [
+  {
+   "poly": [
+    [
+     6.21,
+     15.17
+    ],
+    [
+     1.91,
+     9.25
+    ],
+    [
+     0.4,
+     10.6
+    ],
+    [
+     4.6,
+     16.4
+    ]
+   ],
+   "mat": "paving"
+  },
+  {
+   "poly": [
+    [
+     10.78,
+     22.8
+    ],
+    [
+     5.17,
+     16.21
+    ],
+    [
+     6.39,
+     15.17
+    ],
+    [
+     12.0,
+     21.76
+    ]
+   ],
+   "mat": "paving"
+  },
+  {
+   "poly": [
+    [
+     21.33,
+     35.19
+    ],
+    [
+     10.78,
+     22.8
+    ],
+    [
+     12.0,
+     21.76
+    ],
+    [
+     22.55,
+     34.15
+    ]
+   ],
+   "mat": "paving"
+  },
+  {
+   "poly": [
+    [
+     -6.0,
+     14.35
+    ],
+    [
+     -0.12,
+     20.44
+    ],
+    [
+     0.8,
+     19.6
+    ],
+    [
+     -5.0,
+     13.4
+    ]
+   ],
+   "mat": "grass"
+  },
+  {
+   "poly": [
+    [
+     37.45,
+     50.9
+    ],
+    [
+     28.0,
+     40.99
+    ],
+    [
+     29.09,
+     39.959999999999994
+    ],
+    [
+     38.54,
+     49.86
+    ]
+   ],
+   "mat": "paving_red"
+  },
+  {
+   "poly": [
+    [
+     20.91,
+     40.45
+    ],
+    [
+     33.51,
+     53.31
+    ],
+    [
+     32.8,
+     54.01
+    ],
+    [
+     20.2,
+     41.15
+    ]
+   ],
+   "mat": "paving_red"
+  },
+  {
+   "poly": [
+    [
+     -9.01,
+     47.01
+    ],
+    [
+     -16.17,
+     53.41
+    ],
+    [
+     -13.6,
+     55.6
+    ],
+    [
+     -6.4,
+     49.2
+    ]
+   ],
+   "mat": "grass"
+  },
+  {
+   "poly": [
+    [
+     87.85,
+     29.26
+    ],
+    [
+     90.95,
+     26.43
+    ],
+    [
+     94.12,
+     29.89
+    ],
+    [
+     91.03,
+     32.73
+    ]
+   ],
+   "mat": "paving_red"
+  },
+  {
+   "poly": [
+    [
+     67.9,
+     43.8
+    ],
+    [
+     58.4,
+     55.2
+    ],
+    [
+     57.8,
+     54.7
+    ],
+    [
+     67.24,
+     43.3
+    ]
+   ],
+   "mat": "grass"
+  },
+  {
+   "poly": [
+    [
+     -85.6,
+     96.6
+    ],
+    [
+     -77.5,
+     104.2
+    ],
+    [
+     -74.5,
+     100.5
+    ],
+    [
+     -82.0,
+     93.0
+    ]
+   ],
+   "mat": "grass"
+  },
+  {
+   "poly": [
+    [
+     -24.6,
+     75.1
+    ],
+    [
+     -19.98,
+     71.43
+    ],
+    [
+     -22.59,
+     68.14
+    ],
+    [
+     -27.21,
+     71.81
+    ]
+   ],
+   "mat": "grass"
+  },
+  {
+   "poly": [
+    [
+     -19.98,
+     71.43
+    ],
+    [
+     -17.0,
+     69.07
+    ],
+    [
+     -19.62,
+     65.78
+    ],
+    [
+     -22.59,
+     68.14
+    ]
+   ],
+   "mat": "concrete"
+  },
+  {
+   "poly": [
+    [
+     -17.0,
+     69.07
+    ],
+    [
+     -13.4,
+     66.21
+    ],
+    [
+     -16.02,
+     62.92
+    ],
+    [
+     -19.62,
+     65.78
+    ]
+   ],
+   "mat": "grass"
+  },
+  {
+   "poly": [
+    [
+     -13.4,
+     66.21
+    ],
+    [
+     -6.12,
+     60.42
+    ],
+    [
+     -8.73,
+     57.13
+    ],
+    [
+     -16.02,
+     62.92
+    ]
+   ],
+   "mat": "paving"
+  },
+  {
+   "poly": [
+    [
+     29.09,
+     39.96
+    ],
+    [
+     24.8,
+     35.47
+    ],
+    [
+     23.6,
+     36.6
+    ],
+    [
+     27.9,
+     41.1
+    ]
+   ],
+   "mat": "grass"
+  },
+  {
+   "poly": [
+    [
+     139.1,
+     94.2
+    ],
+    [
+     147.3,
+     104.9
+    ],
+    [
+     150.2,
+     102.7
+    ],
+    [
+     142.0,
+     92.0
+    ]
+   ],
+   "mat": "paving_red"
+  },
+  {
+   "poly": [
+    [
+     -26,
+     97
+    ],
+    [
+     -8.9,
+     107.5
+    ],
+    [
+     -17,
+     122.5
+    ],
+    [
+     -24.5,
+     117
+    ]
+   ],
+   "mat": "dirt"
+  },
+  {
+   "poly": [
+    [
+     85,
+     -70
+    ],
+    [
+     108,
+     -66
+    ],
+    [
+     106,
+     -46
+    ],
+    [
+     89,
+     -47
+    ]
+   ],
+   "mat": "dirt"
+  },
+  {
+   "poly": [
+    [
+     -30,
+     100
+    ],
+    [
+     -23,
+     96
+    ],
+    [
+     -7,
+     106
+    ],
+    [
+     -3.5,
+     112
+    ],
+    [
+     -20,
+     126
+    ],
+    [
+     -31,
+     122
+    ]
+   ],
+   "mat": "dirt"
+  },
+  {
+   "poly": [
+    [
+     -6.4,
+     40.7
+    ],
+    [
+     -10.9,
+     44.1
+    ],
+    [
+     -6.2,
+     47.8
+    ],
+    [
+     -4.0,
+     46.9
+    ],
+    [
+     -3.7,
+     44.1
+    ]
+   ],
+   "mat": "asphalt_worn"
+  },
+  {
+   "poly": [
+    [
+     76.0,
+     87.0
+    ],
+    [
+     69.6,
+     80.6
+    ],
+    [
+     65.6,
+     84.6
+    ],
+    [
+     72.0,
+     91.0
+    ]
+   ],
+   "mat": "paving_slabs",
+   "col": "#77746e"
+  },
+  {
+   "poly": [
+    [
+     3.0,
+     -20.0
+    ],
+    [
+     7.0,
+     -16.0
+    ],
+    [
+     10.3,
+     -12.29
+    ],
+    [
+     10.3,
+     -21.0
+    ],
+    [
+     10.3,
+     -28.0
+    ],
+    [
+     10.3,
+     -49.33
+    ],
+    [
+     10.2,
+     -49.3
+    ],
+    [
+     7.3,
+     -47.7
+    ],
+    [
+     1.3,
+     -44.8
+    ],
+    [
+     -5.0,
+     -41.5
+    ],
+    [
+     -2.0,
+     -22.0
+    ]
+   ],
+   "mat": "grass",
+   "splat_only": true
+  },
+  {
+   "poly": [
+    [
+     11.0,
+     -11.5
+    ],
+    [
+     11.0,
+     -21.0
+    ],
+    [
+     10.3,
+     -21.0
+    ],
+    [
+     10.3,
+     -12.29
+    ]
+   ],
+   "mat": "grass",
+   "splat_only": true
+  },
+  {
+   "poly": [
+    [
+     10.3,
+     -49.33
+    ],
+    [
+     10.3,
+     -28.0
+    ],
+    [
+     11.0,
+     -28.0
+    ],
+    [
+     11.0,
+     -33.6
+    ],
+    [
+     11.0,
+     -49.56
+    ]
+   ],
+   "mat": "grass",
+   "splat_only": true
+  },
+  {
+   "poly": [
+    [
+     12.45,
+     -11.06
+    ],
+    [
+     12.45,
+     -21.0
+    ],
+    [
+     11.0,
+     -21.0
+    ],
+    [
+     11.0,
+     -11.5
+    ]
+   ],
+   "mat": "grass",
+   "splat_only": true
+  },
+  {
+   "poly": [
+    [
+     11.0,
+     -49.56
+    ],
+    [
+     11.0,
+     -33.6
+    ],
+    [
+     12.45,
+     -32.99
+    ],
+    [
+     12.45,
+     -50.02
+    ]
+   ],
+   "mat": "grass",
+   "splat_only": true
+  },
+  {
+   "poly": [
+    [
+     14.35,
+     -10.5
+    ],
+    [
+     14.35,
+     -22.3
+    ],
+    [
+     14.35,
+     -22.4
+    ],
+    [
+     12.45,
+     -21.95
+    ],
+    [
+     12.45,
+     -21.0
+    ],
+    [
+     12.45,
+     -11.06
+    ]
+   ],
+   "mat": "grass",
+   "splat_only": true
+  },
+  {
+   "poly": [
+    [
+     14.1,
+     -50.55
+    ],
+    [
+     12.45,
+     -50.02
+    ],
+    [
+     12.45,
+     -32.99
+    ],
+    [
+     14.35,
+     -32.18
+    ],
+    [
+     14.35,
+     -50.21
+    ]
+   ],
+   "mat": "grass",
+   "splat_only": true
+  },
+  {
+   "poly": [
+    [
+     16.0,
+     -10.0
+    ],
+    [
+     16.2,
+     -10.1
+    ],
+    [
+     16.2,
+     -22.69
+    ],
+    [
+     14.35,
+     -22.3
+    ],
+    [
+     14.35,
+     -10.5
+    ]
+   ],
+   "mat": "grass",
+   "splat_only": true
+  },
+  {
+   "poly": [
+    [
+     14.35,
+     -50.21
+    ],
+    [
+     14.35,
+     -32.18
+    ],
+    [
+     16.2,
+     -31.4
+    ],
+    [
+     16.2,
+     -47.66
+    ]
+   ],
+   "mat": "grass",
+   "splat_only": true
+  },
+  {
+   "poly": [
+    [
+     15.51,
+     -25.34
+    ],
+    [
+     16.2,
+     -25.57
+    ],
+    [
+     16.2,
+     -31.4
+    ]
+   ],
+   "mat": "grass",
+   "splat_only": true
+  },
+  {
+   "poly": [
+    [
+     17.2,
+     -10.6
+    ],
+    [
+     17.2,
+     -22.9
+    ],
+    [
+     16.2,
+     -22.69
+    ],
+    [
+     16.2,
+     -10.1
+    ]
+   ],
+   "mat": "grass",
+   "splat_only": true
+  },
+  {
+   "poly": [
+    [
+     16.2,
+     -47.66
+    ],
+    [
+     16.2,
+     -31.4
+    ],
+    [
+     16.2,
+     -25.57
+    ],
+    [
+     16.6,
+     -25.7
+    ],
+    [
+     17.2,
+     -22.9
+    ],
+    [
+     17.2,
+     -46.29
+    ]
+   ],
+   "mat": "grass",
+   "splat_only": true
+  },
+  {
+   "poly": [
+    [
+     24.0,
+     -14.0
+    ],
+    [
+     31.0,
+     -26.0
+    ],
+    [
+     24.9,
+     -35.7
+    ],
+    [
+     17.2,
+     -46.29
+    ],
+    [
+     17.2,
+     -22.9
+    ],
+    [
+     17.2,
+     -10.6
+    ]
+   ],
+   "mat": "grass"
+  },
+  {
+   "poly": [
+    [
+     23.6,
+     -37.6
+    ],
+    [
+     22.3,
+     -36.6
+    ],
+    [
+     20.9,
+     -38.4
+    ],
+    [
+     22.3,
+     -39.5
+    ]
+   ],
+   "mat": "dirt"
+  },
+  {
+   "poly": [
+    [
+     9.9,
+     -50.0
+    ],
+    [
+     7.6,
+     -48.6
+    ],
+    [
+     1.9,
+     -66.8
+    ],
+    [
+     4.4,
+     -69.6
+    ],
+    [
+     6.6,
+     -66.5
+    ]
+   ],
+   "mat": "gravel"
+  },
+  {
+   "poly": [
+    [
+     17.3,
+     -36.9
+    ],
+    [
+     19.4,
+     -38.2
+    ],
+    [
+     17.6,
+     -37.9
+    ],
+    [
+     16.2,
+     -36.6
+    ],
+    [
+     15.2,
+     -37.4
+    ],
+    [
+     14.6,
+     -36.2
+    ],
+    [
+     16.4,
+     -35.6
+    ]
+   ],
+   "mat": "dirt"
+  }
+ ],
+ "poles": [
+  {
+   "x": 45.7,
+   "n": 67.6,
+   "h": 8.5,
+   "type": "concrete_round",
+   "lamp": true,
+   "wire_to": {
+    "x": 12.6,
+    "n": 34.8,
+    "h": 9.2
+   }
+  },
+  {
+   "x": -10.1,
+   "n": 14.2,
+   "type": "concrete_a",
+   "h": 9.3
+  },
+  {
+   "x": -32.62,
+   "n": 76.32,
+   "type": "concrete",
+   "h": 8.7,
+   "lamp": true,
+   "wire_to": {
+    "x": 12.6,
+    "n": 34.8,
+    "h": 9.2
+   }
+  },
+  {
+   "x": 11.8,
+   "n": 84.4,
+   "type": "concrete_lattice",
+   "h": 9.0,
+   "lamp": true,
+   "wire_to": {
+    "x": 45.7,
+    "n": 67.6,
+    "h": 9.0
+   }
+  },
+  {
+   "x": 99.0,
+   "n": 6.0,
+   "type": "concrete",
+   "h": 9.0,
+   "wire": "next"
+  },
+  {
+   "x": 109.4,
+   "n": 59.1,
+   "type": "concrete",
+   "h": 9.0,
+   "wire": "next"
+  },
+  {
+   "x": 114.7,
+   "n": 78.9,
+   "type": "concrete",
+   "h": 9.0
+  },
+  {
+   "x": 147.3,
+   "n": 88.4,
+   "type": "concrete_a",
+   "h": 9.0,
+   "lamp": true,
+   "wire_to": {
+    "x": 114.7,
+    "n": 78.9,
+    "h": 9.0
+   }
+  }
+ ],
+ "clear_fences": [
+  [
+   [
+    -13.5,
+    9.2
+   ],
+   [
+    -7.0,
+    13.8
+   ],
+   [
+    -7.6,
+    14.5
+   ],
+   [
+    -14.1,
+    9.9
+   ]
+  ],
+  [
+   [
+    -25.1,
+    75.4
+   ],
+   [
+    -6.0,
+    60.2
+   ],
+   [
+    -8.6,
+    57.0
+   ],
+   [
+    -27.7,
+    72.2
+   ]
+  ],
+  [
+   [
+    25.7,
+    103.0
+   ],
+   [
+    55.8,
+    77.9
+   ],
+   [
+    44.2,
+    64.1
+   ],
+   [
+    14.3,
+    89.0
+   ],
+   [
+    -29.6,
+    124.0
+   ],
+   [
+    -18.4,
+    138.0
+   ]
+  ],
+  [
+   [
+    84.7,
+    48.1
+   ],
+   [
+    101.4,
+    28.0
+   ],
+   [
+    105.2,
+    7.6
+   ],
+   [
+    98.7,
+    -16.4
+   ],
+   [
+    90.7,
+    -44.5
+   ],
+   [
+    73.3,
+    -39.5
+   ],
+   [
+    81.3,
+    -11.6
+   ],
+   [
+    86.8,
+    8.4
+   ],
+   [
+    84.6,
+    20.0
+   ],
+   [
+    71.3,
+    35.9
+   ],
+   [
+    51.6,
+    55.6
+   ],
+   [
+    64.4,
+    68.4
+   ]
+  ],
+  [
+   [
+    -77.8,
+    120.9
+   ],
+   [
+    -60.7,
+    134.9
+   ],
+   [
+    -49.3,
+    121.1
+   ],
+   [
+    -66.2,
+    107.1
+   ],
+   [
+    -86.2,
+    90.1
+   ],
+   [
+    -97.8,
+    103.9
+   ]
+  ],
+  [
+   [
+    -22.0,
+    55.0
+   ],
+   [
+    -25.0,
+    58.0
+   ],
+   [
+    -35.0,
+    47.2
+   ],
+   [
+    -32.0,
+    44.4
+   ]
+  ],
+  [
+   [
+    111,
+    30
+   ],
+   [
+    130,
+    30
+   ],
+   [
+    130,
+    50
+   ],
+   [
+    111,
+    50
+   ]
+  ],
+  [
+   [
+    84,
+    -72
+   ],
+   [
+    110,
+    -68
+   ],
+   [
+    108,
+    -44
+   ],
+   [
+    86,
+    -45
+   ]
+  ],
+  [
+   [
+    78,
+    -76
+   ],
+   [
+    114,
+    -72
+   ],
+   [
+    112,
+    -42
+   ],
+   [
+    78,
+    -42
+   ]
+  ],
+  [
+   [
+    108,
+    74
+   ],
+   [
+    115,
+    70
+   ],
+   [
+    129,
+    85
+   ],
+   [
+    122,
+    90
+   ]
+  ],
+  [
+   [
+    112,
+    72
+   ],
+   [
+    122,
+    69
+   ],
+   [
+    130,
+    82
+   ],
+   [
+    118,
+    90
+   ]
+  ]
+ ],
+ "clear_plants": [
+  [
+   [
+    2.0,
+    26.0
+   ],
+   [
+    6.0,
+    23.0
+   ],
+   [
+    14.0,
+    33.0
+   ],
+   [
+    9.5,
+    36.5
+   ]
+  ],
+  [
+   [
+    -17.0,
+    122.5
+   ],
+   [
+    -24.5,
+    117.0
+   ],
+   [
+    -26.0,
+    97.0
+   ],
+   [
+    -7.0,
+    109.0
+   ]
+  ],
+  [
+   [
+    95,
+    -2
+   ],
+   [
+    113,
+    -2
+   ],
+   [
+    113,
+    19
+   ],
+   [
+    95,
+    19
+   ]
+  ],
+  [
+   [
+    85,
+    -70
+   ],
+   [
+    108,
+    -66
+   ],
+   [
+    106,
+    -46
+   ],
+   [
+    89,
+    -47
+   ]
+  ],
+  [
+   [
+    65.5,
+    54.0
+   ],
+   [
+    82.3,
+    44.3
+   ],
+   [
+    82.3,
+    51.3
+   ],
+   [
+    65.5,
+    61.0
+   ]
+  ],
+  [
+   [
+    -30,
+    100
+   ],
+   [
+    -23,
+    96
+   ],
+   [
+    -7,
+    106
+   ],
+   [
+    -3.5,
+    112
+   ],
+   [
+    -20,
+    126
+   ],
+   [
+    -31,
+    122
+   ]
+  ],
+  [
+   [
+    67,
+    54
+   ],
+   [
+    79,
+    39
+   ],
+   [
+    83,
+    43
+   ],
+   [
+    71,
+    58
+   ]
+  ],
+  [
+   [
+    -5.5,
+    -41.5
+   ],
+   [
+    7.3,
+    -48.2
+   ],
+   [
+    14.3,
+    -51.2
+   ],
+   [
+    24.9,
+    -36.2
+   ],
+   [
+    34,
+    -22.2
+   ],
+   [
+    24,
+    -13
+   ],
+   [
+    16,
+    -8.5
+   ],
+   [
+    9,
+    -14
+   ],
+   [
+    -4,
+    -21
+   ]
+  ],
+  [
+   [
+    3.5,
+    -47.5
+   ],
+   [
+    12.5,
+    -51.5
+   ],
+   [
+    8.5,
+    -70
+   ],
+   [
+    0.0,
+    -70
+   ]
+  ]
+ ],
+ "walks": [
+  {
+   "poly": [
+    [
+     -72,
+     118
+    ],
+    [
+     -64,
+     98
+    ],
+    [
+     -22,
+     54
+    ],
+    [
+     10,
+     31
+    ],
+    [
+     -9,
+     6
+    ],
+    [
+     2,
+     -2
+    ],
+    [
+     24,
+     27
+    ],
+    [
+     57,
+     63
+    ],
+    [
+     50,
+     72
+    ],
+    [
+     20,
+     45
+    ],
+    [
+     -12,
+     67
+    ],
+    [
+     -62,
+     116
+    ]
+   ],
+   "to_mat": "grass",
+   "kerb": true
+  },
+  {
+   "poly": [
+    [
+     -32,
+     148
+    ],
+    [
+     57,
+     73
+    ],
+    [
+     80,
+     45
+    ],
+    [
+     70,
+     35
+    ],
+    [
+     48,
+     62
+    ],
+    [
+     -42,
+     138
+    ]
+   ],
+   "to_mat": "grass",
+   "kerb": true
+  },
+  {
+   "poly": [
+    [
+     10,
+     104
+    ],
+    [
+     31,
+     87
+    ],
+    [
+     27,
+     82
+    ],
+    [
+     6,
+     99
+    ]
+   ],
+   "to_mat": "blocks_grey"
+  },
+  {
+   "poly": [
+    [
+     104,
+     22
+    ],
+    [
+     92,
+     -60
+    ],
+    [
+     76,
+     -60
+    ],
+    [
+     86,
+     22
+    ]
+   ],
+   "to_mat": "blocks_grey"
+  }
+ ],
+ "clear_poles": [
+  [
+   [
+    -8,
+    121
+   ],
+   [
+    40,
+    79
+   ]
+  ],
+  [
+   [
+    97,
+    14
+   ],
+   [
+    158,
+    105
+   ]
+  ],
+  [
+   [
+    -12,
+    113.4
+   ],
+   [
+    -5,
+    113.4
+   ]
+  ]
+ ],
+ "structures": [
+  {
+   "type": "well",
+   "x": -29.4,
+   "n": 127.0,
+   "r": 0.42,
+   "h": 2.3,
+   "mat": "wood_planks",
+   "col": "#5a4a38"
+  }
+ ],
+ "clear_props": [
+  [
+   [
+    -25.1,
+    75.4
+   ],
+   [
+    -6.0,
+    60.2
+   ],
+   [
+    -8.6,
+    57.0
+   ],
+   [
+    -27.7,
+    72.2
+   ]
+  ],
+  [
+   [
+    37.45,
+    50.9
+   ],
+   [
+    28.0,
+    40.99
+   ],
+   [
+    26.6,
+    42.3
+   ],
+   [
+    36.1,
+    52.2
+   ]
+  ],
+  [
+   [
+    38.54,
+    49.86
+   ],
+   [
+    29.09,
+    39.96
+   ],
+   [
+    26.6,
+    42.3
+   ],
+   [
+    36.1,
+    52.2
+   ]
+  ],
+  [
+   [
+    99.2,
+    1.0
+   ],
+   [
+    111,
+    1.0
+   ],
+   [
+    111,
+    13
+   ],
+   [
+    101,
+    13
+   ]
+  ]
+ ]
+}

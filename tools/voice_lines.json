@@ -1,0 +1,478 @@
+{
+ "a1": [
+  "wojt",
+  "O, kogo ja widzę! Sąsiad! Dawaj piątkę!"
+ ],
+ "a2": [
+  "gracz",
+  "Dzień dobry, panie wójcie! Co słychać w gminie?"
+ ],
+ "a3": [
+  "wojt",
+  "Sprawa najwyższej wagi: po robocie grill z sąsiadami."
+ ],
+ "a4": [
+  "wojt",
+  "Kiełbasa skwierczy, ogórki małosolne czekają, a piwa ani kropli!"
+ ],
+ "a5": [
+  "gracz",
+  "Ani jednego? To już stan wyjątkowy."
+ ],
+ "a6": [
+  "wojt",
+  "Skocz no do Dino po czteropak. Tylko porządnie zimny!"
+ ],
+ "a7": [
+  "wojt",
+  "Tylko pamiętaj: najpierw kluczyki na stół, potem piwko."
+ ],
+ "a8": [
+  "gracz",
+  "Jasna sprawa. Czteropak z Dino, raz!"
+ ],
+ "a9": [
+  "wojt",
+  "Złoty człowiek! Czekam przy fontannie."
+ ],
+ "t1": [
+  "kasjerka",
+  "Dzień dobry! A dowodzik to jest?"
+ ],
+ "t2": [
+  "gracz",
+  "Jest, jest. To dla pana wójta, słowo daję!"
+ ],
+ "t3": [
+  "kasjerka",
+  "Dla wójta, mówisz? Wszyscy tak mówią. Żartuję!"
+ ],
+ "t4": [
+  "kasjerka",
+  "Jedenaście dziewięćdziesiąt dziewięć."
+ ],
+ "t5": [
+  "gracz",
+  "Kartą poproszę."
+ ],
+ "t6": [
+  "kasjerka",
+  "Dziękuję, zapraszam ponownie. I pozdrów wójta!"
+ ],
+ "leave": [
+  "kasjerka",
+  "Halo, halo! A piwko to się samo zapłaci?"
+ ],
+ "b1": [
+  "wojt",
+  "Jesteś! I to z czteropakiem! A zimne?"
+ ],
+ "b2": [
+  "gracz",
+  "Jak woda w Czarnej na wiosnę."
+ ],
+ "b3": [
+  "wojt",
+  "No to piątka!"
+ ],
+ "b4": [
+  "wojt",
+  "Uratowałeś grilla, a kto wie, czy nie całą gminę. Dziękuję!"
+ ],
+ "b5": [
+  "gracz",
+  "Nie ma sprawy. Tylko kiełbaskę proszę mi odłożyć."
+ ],
+ "b6": [
+  "wojt",
+  "Dwie ci odłożę. I ogórka!"
+ ],
+ "om1": [
+  "chlop",
+  "Olaboga!"
+ ],
+ "om2": [
+  "chlop",
+  "Matko Boska rakowska!"
+ ],
+ "om3": [
+  "chlop",
+  "Moje gacie!"
+ ],
+ "om4": [
+  "chlop",
+  "Lecę, Grażyna, lecę!"
+ ],
+ "om5": [
+  "chlop",
+  "O żesz ty w życiu!"
+ ],
+ "ok1": [
+  "baba",
+  "Jezus Maria!"
+ ],
+ "ok2": [
+  "baba",
+  "Ludzie, ja latam!"
+ ],
+ "ok3": [
+  "baba",
+  "Moje zakupy!"
+ ],
+ "ok4": [
+  "baba",
+  "Ratunku, buty mi spadną!"
+ ],
+ "um1": [
+  "chlop",
+  "No i po co mi było wychodzić z domu."
+ ],
+ "um2": [
+  "chlop",
+  "Dziesięć punktów za styl, a za lądowanie dwa."
+ ],
+ "um3": [
+  "chlop",
+  "Panie, prawo jazdy to z paczki czipsów?"
+ ],
+ "um4": [
+  "chlop",
+  "Spokojnie. Spodnie i tak były do prania."
+ ],
+ "um5": [
+  "chlop",
+  "Szwagier płaci za taki lot w Turcji, a ja mam za darmo."
+ ],
+ "uk1": [
+  "baba",
+  "Dzień dobry się mówi, a nie zderzakiem!"
+ ],
+ "uk2": [
+  "baba",
+  "Trzy godziny u fryzjerki. Trzy godziny!"
+ ],
+ "uk3": [
+  "baba",
+  "Ja wszystko powiem twojej mamie!"
+ ],
+ "uk4": [
+  "baba",
+  "Wnuki nie uwierzą. Babcia latała!"
+ ],
+ "r_start1": [
+  "wojt",
+  "No to wio! Byle delikatnie, mam sałatkę jarzynową na kolanach."
+ ],
+ "r_fast1": [
+  "wojt",
+  "Panie, to teren zabudowany!"
+ ],
+ "r_fast2": [
+  "wojt",
+  "Wolniej! Ja ten próg zwalniający sam podpisywałem!"
+ ],
+ "r_fast3": [
+  "wojt",
+  "Sałatka! Sałatka się buntuje!"
+ ],
+ "r_mad1": [
+  "wojt",
+  "Matko jedyna! Ja mam jeszcze pół kadencji!"
+ ],
+ "r_mad2": [
+  "wojt",
+  "Jak przeżyję, zapisuję się na oazę!"
+ ],
+ "r_crash1": [
+  "wojt",
+  "Spokojnie. To pójdzie z funduszu drogowego."
+ ],
+ "r_crash2": [
+  "wojt",
+  "To kosztowało gminę cztery tysiące! Netto!"
+ ],
+ "r_crash3": [
+  "wojt",
+  "Zderzak do lakierowania, sumienie też."
+ ],
+ "r_hit1": [
+  "wojt",
+  "Panie! To był mój wyborca!"
+ ],
+ "r_hit2": [
+  "wojt",
+  "Minus jeden głos! A nie, wstaje. Uff."
+ ],
+ "r_hit3": [
+  "wojt",
+  "Proszę się nie zatrzymywać. Wyślę mu kalendarz."
+ ],
+ "r_slow1": [
+  "wojt",
+  "Panie, procesja szybciej idzie."
+ ],
+ "r_slow2": [
+  "wojt",
+  "Wyprzedziła nas pani z wózkiem. Znowu."
+ ],
+ "r_off1": [
+  "wojt",
+  "Droga jest obok. Specjalnie robiliśmy przetarg!"
+ ],
+ "r_off2": [
+  "wojt",
+  "To jest czyjaś kapusta!"
+ ],
+ "r_back1": [
+  "wojt",
+  "Do tyłu to my już jechaliśmy. Za poprzednika."
+ ],
+ "r_wet1": [
+  "wojt",
+  "Panie, to jest rzeka! Mam zamszowe buty!"
+ ],
+ "r_calm1": [
+  "wojt",
+  "Ładnie, co? Tę dziurę łataliśmy trzy lata."
+ ],
+ "r_calm2": [
+  "wojt",
+  "Radny by mnie tak nie zawiózł. Radny nie ma prawa jazdy."
+ ],
+ "r_calm3": [
+  "wojt",
+  "Pan prowadzi jak ksiądz proboszcz. Tylko on ma napęd na cztery."
+ ],
+ "r_near": [
+  "wojt",
+  "Czuje pan? Karkówka! Zdzisiek już czaruje."
+ ],
+ "g_1": [
+  "zdzisiek",
+  "Ręce precz od rusztu! Karkówka wyczuwa strach."
+ ],
+ "g_2": [
+  "halinka",
+  "A, to ten z Podola dziesięć. Wiem, o której pan gasi światło."
+ ],
+ "g_3": [
+  "seba",
+  "Naprawiłem dziś furę wójta. Zostały mi trzy śruby, ale to nadmiarowe."
+ ],
+ "g_4": [
+  "mietek",
+  "Ciszej. Siedzę tu od rana. Szczupak już prawie mi zaufał."
+ ],
+ "g_5": [
+  "wojt",
+  "A to Rudy. Zawodowy głodomór."
+ ],
+ "g_6": [
+  "zdzisiek",
+  "Młody. Jedna kiełbasa. Moje szczypce. Nie zawiedź mnie."
+ ],
+ "k_flip": [
+  "zdzisiek",
+  "Obracaj! Ona płacze!"
+ ],
+ "k_smell": [
+  "halinka",
+  "Coś się pali. Zapiszę sobie godzinę."
+ ],
+ "k_raw1": [
+  "zdzisiek",
+  "Przecież ona jeszcze chrumka!"
+ ],
+ "k_raw2": [
+  "mietek",
+  "Ja na taką to łowię."
+ ],
+ "k_ok1": [
+  "zdzisiek",
+  "Piękna. Halinka, dzwoń po księdza, niech poświęci."
+ ],
+ "k_ok2": [
+  "seba",
+  "Stary, oprawiłbym to w ramkę."
+ ],
+ "k_burn1": [
+  "zdzisiek",
+  "To jest węgiel. Gmina dopłaca do wymiany takich."
+ ],
+ "k_burn2": [
+  "seba",
+  "Spoko, tym się dziurę w drodze zaklei."
+ ],
+ "e_1": [
+  "halinka",
+  "Po wsi kręci się czarny bus. Kierowca nietutejszy, a w Dino kupił osiem latarek."
+ ],
+ "e_2": [
+  "wojt",
+  "Pani Halinko, to na pewno turysta."
+ ],
+ "e_3": [
+  "halinka",
+  "Turysta? W Rakowie? We wtorek?"
+ ],
+ "e_4": [
+  "mietek",
+  "A przy wale ktoś kopie po nocach. Myślałem, że kret. Ale kret nie klnie po łacinie."
+ ],
+ "e_5": [
+  "seba",
+  "Może światłowód ciągną?"
+ ],
+ "e_6": [
+  "zdzisiek",
+  "Jedzcie, póki ciepłe. Bać się będziemy po deserze."
+ ],
+ "e_rudy": [
+  "gracz",
+  "Masz, Rudy. Tylko nie mów Zdziśkowi."
+ ],
+ "x_1": [
+  "wojt",
+  "Szanowni państwo! Za Raków! Żeby zawsze było tu spoko..."
+ ],
+ "x_2": [
+  "wojt",
+  "Rudy? Co jest, piesku?"
+ ],
+ "x_3": [
+  "wojt",
+  "Moja służbowa... Jeszcze sześć rat."
+ ],
+ "x_4": [
+  "seba",
+  "To nie ja. Ja tylko olej wymieniałem."
+ ],
+ "x_5": [
+  "halinka",
+  "Czarny bus! Mówiłam! Czarny bus!"
+ ],
+ "x_6": [
+  "zdzisiek",
+  "Kiełbasa mi upadła. To już jest sprawa osobista."
+ ],
+ "x_7": [
+  "wojt",
+  "Sąsiad! Do auta! Mandaty biorę na siebie!"
+ ],
+ "p_1": [
+  "wojt",
+  "Gazu! Za nim! Od dziś nie ma terenu zabudowanego!"
+ ],
+ "p_2": [
+  "wojt",
+  "Skrzynki gubi! To mogą być dowody. Albo jabłka!"
+ ],
+ "p_3": [
+  "wojt",
+  "Tnij zakręt! Ten trawnik i tak był do odbioru!"
+ ],
+ "p_4": [
+  "wojt",
+  "On jedzie na rondo! Nikt tu nie umie w rondo!"
+ ],
+ "p_5": [
+  "wojt",
+  "Uciekł, łajza. Ale coś mu wypadło!"
+ ],
+ "p_far": [
+  "wojt",
+  "Gubimy go! Mój traktorek kosi szybciej!"
+ ],
+ "m_1": [
+  "wojt",
+  "Metalowa tuba. Jak wybuchnie, to ja pana nie znam."
+ ],
+ "m_2": [
+  "gracz",
+  "To mapa. Stary Raków. I pieczęć z rakiem."
+ ],
+ "m_3": [
+  "wojt",
+  "Akademia Rakowska! Zamknięta w tysiąc sześćset trzydziestym ósmym."
+ ],
+ "m_4": [
+  "gracz",
+  "Trzy miejsca zaznaczone. Rynek, wał nad Czarną... i Podole dziesięć."
+ ],
+ "m_5": [
+  "wojt",
+  "Panie... Co pan ma pod podwórkiem?"
+ ],
+ "m_6": [
+  "telefon",
+  "Oddaj mapę. I uważaj na psa."
+ ],
+ "m_7": [
+  "gracz",
+  "Rudy, co tam masz?"
+ ],
+ "w_lot": [
+  "wojt",
+  "Składam protest!"
+ ],
+ "w_down": [
+  "wojt",
+  "Panie, potrącił pan samorząd terytorialny!"
+ ],
+ "b7": [
+  "wojt",
+  "Wskakuj, jedziemy! Zdzisiek już rozpalił nad Czarną."
+ ],
+ "z_1": [
+  "gracz",
+  "Dzień dobry! Państwo do kogoś na cmentarz?"
+ ],
+ "z_2": [
+  "jolka",
+  "My? My tylko podziwiamy mur. Piękny mur."
+ ],
+ "z_3": [
+  "bartek",
+  "Szefowo, on patrzy na bagażnik. Tam jest czterysta paczek prezerwatyw!"
+ ],
+ "z_4": [
+  "gracz",
+  "A co państwo tu robią? Po co wam tyle tego?"
+ ],
+ "z_5": [
+  "jolka",
+  "Kurde… To nie miało wyjść na jaw! Mieliśmy razem wszystkie zużyć!"
+ ],
+ "z_6": [
+  "bartek",
+  "Szefowo, ręczny! Ręczny!"
+ ],
+ "z_7": [
+  "jolka",
+  "Widzę! Trzymaj pudełka!"
+ ],
+ "z_8": [
+  "gracz",
+  "Ale ja tylko zapytałem!"
+ ],
+ "z_9": [
+  "bartek",
+  "Szefowo, to był wsteczny!"
+ ],
+ "z_10": [
+  "jolka",
+  "Wiem, że wsteczny! Kto tak poukładał te biegi?!"
+ ],
+ "z_11": [
+  "jolka",
+  "O! Dzień dobry! A my tu… nic. Zupełnie nic."
+ ],
+ "z_12": [
+  "bartek",
+  "To nie tak, jak pan myśli! My je tylko liczymy."
+ ],
+ "z_13": [
+  "jolka",
+  "O nie! Uciekamy!"
+ ]
+}

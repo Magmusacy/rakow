@@ -1,0 +1,510 @@
+{
+  "plaster": {
+    "size": 2.5,
+    "tint": true,
+    "src": "plastered_wall_04",
+    "mean": [
+      0.5769,
+      0.5769,
+      0.5769
+    ]
+  },
+  "plaster_worn": {
+    "size": 3,
+    "tint": true,
+    "src": "worn_plaster_wall",
+    "mean": [
+      0.5877,
+      0.5877,
+      0.5877
+    ]
+  },
+  "plaster_cracked": {
+    "size": 3,
+    "tint": true,
+    "src": "worn_cracked_plaster",
+    "mean": [
+      0.5753,
+      0.5753,
+      0.5753
+    ]
+  },
+  "brick_red": {
+    "size": 2,
+    "tint": false,
+    "src": "red_brick_03",
+    "mean": [
+      0.1494,
+      0.0905,
+      0.0732
+    ]
+  },
+  "brick_white": {
+    "size": 2,
+    "tint": true,
+    "src": "whitewashed_brick",
+    "mean": [
+      0.5785,
+      0.5785,
+      0.5785
+    ]
+  },
+  "block_wall": {
+    "size": 2.5,
+    "tint": false,
+    "src": "concrete_block_wall",
+    "mean": [
+      0.057,
+      0.0444,
+      0.0287
+    ]
+  },
+  "limestone": {
+    "size": 3,
+    "tint": false,
+    "src": "old_stone_wall",
+    "mean": [
+      0.2499,
+      0.1893,
+      0.1277
+    ]
+  },
+  "stone_blocks": {
+    "size": 4,
+    "tint": true,
+    "src": "large_sandstone_blocks_01",
+    "mean": [
+      0.5827,
+      0.5827,
+      0.5827
+    ]
+  },
+  "concrete": {
+    "size": 3,
+    "tint": true,
+    "src": "concrete_wall_008",
+    "mean": [
+      0.5766,
+      0.5766,
+      0.5766
+    ]
+  },
+  "concrete_panel": {
+    "size": 2.5,
+    "tint": true,
+    "src": "precast_concrete_wall",
+    "mean": [
+      0.5802,
+      0.5802,
+      0.5802
+    ]
+  },
+  "roof_tile": {
+    "size": 2.75,
+    "tint": true,
+    "src": "clay_roof_tiles_03",
+    "mean": [
+      0.5813,
+      0.5813,
+      0.5813
+    ]
+  },
+  "roof_tile_old": {
+    "size": 2,
+    "tint": true,
+    "src": "roof_09",
+    "mean": [
+      0.5855,
+      0.5855,
+      0.5855
+    ]
+  },
+  "roof_metal": {
+    "size": 2,
+    "tint": true,
+    "src": "box_profile_metal_sheet",
+    "mean": [
+      0.5762,
+      0.5762,
+      0.5762
+    ]
+  },
+  "roof_corrugated": {
+    "size": 2,
+    "tint": true,
+    "src": "corrugated_iron_02",
+    "mean": [
+      0.5773,
+      0.5773,
+      0.5773
+    ]
+  },
+  "rust": {
+    "size": 1.5,
+    "tint": false,
+    "src": "rusty_metal_02",
+    "mean": [
+      0.4202,
+      0.2903,
+      0.1273
+    ]
+  },
+  "wood_planks": {
+    "size": 2,
+    "tint": true,
+    "src": "weathered_planks",
+    "mean": [
+      0.5767,
+      0.5767,
+      0.5767
+    ]
+  },
+  "wood_painted": {
+    "size": 2,
+    "tint": true,
+    "src": "wood_peeling_paint_weathered",
+    "mean": [
+      0.5229,
+      0.5229,
+      0.5229
+    ]
+  },
+  "wood_clean": {
+    "size": 1,
+    "tint": true,
+    "src": "fine_grained_wood",
+    "mean": [
+      0.5768,
+      0.5768,
+      0.5768
+    ]
+  },
+  "asphalt": {
+    "size": 3,
+    "tint": false,
+    "src": "tarred_gravel",
+    "mean": [
+      0.0482,
+      0.0406,
+      0.0332
+    ],
+    "target": [
+      0.165,
+      0.162,
+      0.156
+    ]
+  },
+  "asphalt_worn": {
+    "size": 4,
+    "tint": false,
+    "src": "asphalt_04",
+    "mean": [
+      0.2432,
+      0.2252,
+      0.2137
+    ],
+    "target": [
+      0.232,
+      0.227,
+      0.216
+    ]
+  },
+  "concrete_ground": {
+    "size": 4,
+    "tint": true,
+    "src": "concrete_floor_worn_001",
+    "mean": [
+      0.5758,
+      0.5758,
+      0.5758
+    ]
+  },
+  "sett": {
+    "size": 2.2,
+    "tint": false,
+    "src": "cobblestone_square",
+    "mean": [
+      0.2322,
+      0.2015,
+      0.1422
+    ],
+    "target": [
+      0.225,
+      0.208,
+      0.182
+    ]
+  },
+  "paving": {
+    "size": 2,
+    "tint": true,
+    "src": "brick_pavement_02",
+    "mean": [
+      0.5454,
+      0.5454,
+      0.5454
+    ]
+  },
+  "paving_slabs": {
+    "size": 2.5,
+    "tint": true,
+    "src": "concrete_pavers_02",
+    "mean": [
+      0.5806,
+      0.5806,
+      0.5806
+    ]
+  },
+  "cobble": {
+    "size": 2.5,
+    "tint": false,
+    "src": "cobblestone_floor_08",
+    "mean": [
+      0.3013,
+      0.2737,
+      0.2286
+    ],
+    "target": [
+      0.24,
+      0.225,
+      0.2
+    ]
+  },
+  "g_grass": {
+    "size": 3,
+    "tint": false,
+    "src": "leafy_grass",
+    "mean": [
+      0.3174,
+      0.2335,
+      0.0999
+    ]
+  },
+  "g_grass_dry": {
+    "size": 3,
+    "tint": false,
+    "src": "withered_grass",
+    "mean": [
+      0.4245,
+      0.3011,
+      0.1968
+    ]
+  },
+  "g_sparse": {
+    "size": 3,
+    "tint": false,
+    "src": "sparse_grass",
+    "mean": [
+      0.0773,
+      0.044,
+      0.0044
+    ]
+  },
+  "g_dirt": {
+    "size": 3,
+    "tint": false,
+    "src": "dirt_floor",
+    "mean": [
+      0.4794,
+      0.2659,
+      0.1274
+    ]
+  },
+  "g_track": {
+    "size": 3,
+    "tint": false,
+    "src": "gravel_ground_01",
+    "mean": [
+      0.2955,
+      0.2317,
+      0.1414
+    ],
+    "target": [
+      0.36,
+      0.315,
+      0.24
+    ]
+  },
+  "g_gravel": {
+    "size": 2,
+    "tint": false,
+    "src": "gravel_floor_02",
+    "mean": [
+      0.413,
+      0.3914,
+      0.337
+    ]
+  },
+  "g_forest": {
+    "size": 3,
+    "tint": false,
+    "src": "forest_ground_04",
+    "mean": [
+      0.1468,
+      0.1016,
+      0.0549
+    ]
+  },
+  "g_mud": {
+    "size": 3,
+    "tint": false,
+    "src": "brown_mud_leaves_01",
+    "mean": [
+      0.1315,
+      0.0882,
+      0.0298
+    ]
+  },
+  "g_field": {
+    "size": 4,
+    "tint": false,
+    "src": "farm_soil",
+    "mean": [
+      0.0962,
+      0.0471,
+      0.017
+    ]
+  },
+  "g_sand": {
+    "size": 3,
+    "tint": false,
+    "src": "sand_01",
+    "mean": [
+      0.3871,
+      0.3102,
+      0.1626
+    ]
+  },
+  "bark_pine": {
+    "size": 1,
+    "tint": false,
+    "src": "pine_bark",
+    "mean": [
+      0.1364,
+      0.0854,
+      0.0491
+    ]
+  },
+  "bark": {
+    "size": 1,
+    "tint": false,
+    "src": "bark_brown_02",
+    "mean": [
+      0.1191,
+      0.0962,
+      0.0546
+    ]
+  },
+  "bark_willow": {
+    "size": 1,
+    "tint": false,
+    "src": "bark_willow",
+    "mean": [
+      0.0516,
+      0.0326,
+      0.0197
+    ]
+  },
+  "stone_white": {
+    "size": 2.0,
+    "tint": true,
+    "src": "procedural tools/make_stone.py",
+    "mean": [
+      0.5832,
+      0.5832,
+      0.5832
+    ]
+  },
+  "siding": {
+    "size": 2.0,
+    "tint": true,
+    "src": "procedural tools/make_stone.py",
+    "mean": [
+      0.5686,
+      0.5686,
+      0.5686
+    ]
+  },
+  "block_aerated": {
+    "size": 2.4,
+    "tint": true,
+    "src": "procedural tools/make_stone.py",
+    "mean": [
+      0.6111,
+      0.6111,
+      0.6111
+    ]
+  },
+  "plaster_peeled": {
+    "size": 2.0,
+    "tint": true,
+    "src": "procedural tools/make_stone.py",
+    "mean": [
+      0.6314,
+      0.6314,
+      0.6314
+    ]
+  },
+  "roof_eternit": {
+    "size": 2.0,
+    "tint": true,
+    "src": "procedural tools/make_stone.py",
+    "mean": [
+      0.5881,
+      0.5881,
+      0.5881
+    ]
+  },
+  "roof_gloss": {
+    "size": 2.1,
+    "tint": true,
+    "src": "procedural tools/make_surfaces.py",
+    "mean": [
+      0.4976,
+      0.4976,
+      0.4976
+    ],
+    "rough": 0.4,
+    "metal": 0.05,
+    "bump": 0.8
+  },
+  "paving_blocks": {
+    "size": 1.8,
+    "tint": true,
+    "src": "procedural tools/make_surfaces.py",
+    "mean": [
+      0.5875,
+      0.5875,
+      0.5875
+    ]
+  },
+  "cobble_pale": {
+    "size": 2.5,
+    "tex": "cobble",
+    "tint": false,
+    "src": "cobble albedo, brighter target (limestone setts)",
+    "mean": [
+      0.3013,
+      0.2737,
+      0.2286
+    ],
+    "target": [
+      0.46,
+      0.43,
+      0.38
+    ]
+  },
+  "roof_satin": {
+    "size": 2.1,
+    "tint": true,
+    "src": "procedural: older, duller metal tile reusing roof_gloss",
+    "mean": [
+      0.4976,
+      0.4976,
+      0.4976
+    ],
+    "rough": 0.66,
+    "metal": 0,
+    "bump": 0.8,
+    "tex": "roof_gloss"
+  }
+}

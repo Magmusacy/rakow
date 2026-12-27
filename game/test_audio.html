@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Raków – test dźwięku</title>
+<style>
+  body { font: 14px/1.5 system-ui, sans-serif; margin: 20px; background: #1d1f1c; color: #e8e4d8; max-width: 900px; }
+  button, select { font: inherit; margin: 2px; padding: 4px 9px; }
+  label { display: inline-block; min-width: 280px; }
+  input[type=range] { vertical-align: middle; width: 160px; }
+  fieldset { margin-bottom: 10px; border: 1px solid #555; }
+  #log { white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<button id="start">Włącz dźwięk</button> <button id="drive">Przejazd 40 s</button> <button id="mute">Wycisz</button>
+<span id="status">ładowanie…</span>
+<fieldset><legend>Auto</legend>
+  <label>tryb <select id="mode"><option>drive</option><option>walk</option></select></label>
+  <label><input type="checkbox" id="engineOn"> silnik</label>
+  <label><input type="checkbox" id="interior"> wnętrze</label>
+  <label><input type="checkbox" id="indicator"> kierunkowskaz</label><br>
+  <label>obroty <input type="range" id="rpm" min="750" max="4500" value="850"> <output></output></label>
+  <label>gaz <input type="range" id="throttle" min="0" max="1" step="0.01" value="0"> <output></output></label>
+  <label>prędkość m/s <input type="range" id="speed" min="0" max="35" step="0.1" value="0"> <output></output></label>
+  <label>poślizg <input type="range" id="slip" min="0" max="1" step="0.01" value="0"> <output></output></label>
+  <label>nawierzchnia <select id="surface"><option>asphalt</option><option>cobble</option><option>gravel</option><option>grass</option><option>dirt</option><option>wood</option><option>water</option></select></label>
+</fieldset>
+<fieldset><legend>Otoczenie</legend>
+  <label>wieś <input type="range" id="village" min="0" max="1" step="0.01" value="0.8"> <output></output></label>
+  <label>las <input type="range" id="forest" min="0" max="1" step="0.01" value="0"> <output></output></label>
+  <label>mokradła <input type="range" id="wetland" min="0" max="1" step="0.01" value="0.2"> <output></output></label>
+  <label>odległość od rzeki <input type="range" id="riverDist" min="0" max="200" value="80"> <output></output></label>
+</fieldset>
+<fieldset><legend>Jednorazowe</legend><div id="shots"></div></fieldset>
+<div id="log"></div>
+
+<script id="scenario">
+// 40 s scripted drive: start, idle, three gears, coast, brake, interior view, gravel, stop.
+// Shared with tools/audio_sim.py, which extracts this block.
+function driveScenario(t) {
+  const lerp = (a, b, u) => a + (b - a) * Math.min(1, Math.max(0, u));
+  const gear = [130, 250, 150, 108]; // engine rpm per m/s in gears 1, 3 (as "2nd") and 4
+  let speed = 0, rpm = 850, throttle = 0, slip = 0, surface = 'asphalt';
+  const engineOn = t >= 0.5 && t < 38;
+  if (t < 5) { /* start-up and idle */ }
+  else if (t < 8) { speed = lerp(0, 8, (t - 5) / 3); throttle = 0.85; rpm = lerp(1100, 3200, (t - 5.3) / 2.7); }
+  else if (t < 8.5) { speed = 8; throttle = 0; rpm = lerp(3200, 1950, (t - 8) / 0.5); }
+  else if (t < 13) { speed = lerp(8, 15, (t - 8.5) / 4.5); throttle = 0.9; rpm = speed * 210 + 100; }
+  else if (t < 13.5) { speed = 15; throttle = 0; rpm = lerp(3250, 2150, (t - 13) / 0.5); }
+  else if (t < 18) { speed = lerp(15, 22, (t - 13.5) / 4.5); throttle = 0.8; rpm = speed * 145; }
+  else if (t < 23) { speed = lerp(22, 16, (t - 18) / 5); throttle = 0; rpm = speed * 145; }
+  else if (t < 27) { speed = lerp(16, 6, (t - 23) / 4); throttle = 0; rpm = Math.max(1100, speed * 160); slip = t > 25.2 && t < 26.4 ? 0.55 : 0; }
+  else if (t < 34) { surface = 'gravel'; speed = lerp(6, 9, (t - 27) / 4); throttle = t < 31 ? 0.45 : 0.15; rpm = speed * 240; }
+  else if (t < 36) { surface = 'gravel'; speed = lerp(9, 0, (t - 34) / 2); throttle = 0; rpm = Math.max(850, speed * 240); }
+  const interior = t >= 16 && t < 31;
+  const indicator = t >= 24 && t < 29;
+  return { mode: 'drive', engineOn, rpm, throttle, speed, slip, surface, interior, indicator };
+}
+</script>
+
+<script type="module">
+import { GameAudio } from './js/audio.js';
+
+const $ = (id) => document.getElementById(id);
+const log = (s) => { $('log').textContent += s + '\n'; };
+const value = (id) => Number($(id).value);
+
+function stateFrom(car, env) {
+  return {
+    listener: { pos: [0, 2.2, 5], fwd: [0, -0.1, -1], up: [0, 1, 0] },
+    mode: car.mode,
+    car: { pos: [0, 0.6, 0], ...car },
+    player: { pos: [0, 0, 1], speed: 0, surface: car.surface, grounded: true, inWater: false },
+    env,
+  };
+}
+const defaultEnv = () => ({ riverDist: 70, riverPos: [-40, 0, -50], forest: 0, wetland: 0.3, village: 0.8 });
+
+// ?offline: render the scripted drive through the real GameAudio into window.result
+if (new URLSearchParams(location.search).has('offline')) {
+  const sr = 44100, seconds = 40, frame = 128 * 12;
+  const ctx = new OfflineAudioContext(2, sr * seconds, sr);
+  const audio = new GameAudio('assets/audio/', { context: ctx });
+  await audio.load();
+  await audio.resume();
+  const extras = [[24.0, 'horn'], [29.3, 'thud'], [35.2, 'thud'], [36.3, 'handbrake_on'], [38.6, 'door_open'], [39.3, 'step_gravel']];
+  const frames = Math.floor((sr * seconds) / frame);
+  let index = 0;
+  const step = () => {
+    const t = index * frame / sr;
+    audio.update(frame / sr, stateFrom(driveScenario(t), defaultEnv()));
+    while (extras.length && t >= extras[0][0]) audio.play(extras.shift()[1]);
+    index++;
+  };
+  step();
+  for (let i = 1; i < frames; i++) ctx.suspend((i * frame) / sr).then(() => { step(); ctx.resume(); });
+  const out = await ctx.startRendering();
+  const ch = [out.getChannelData(0), out.getChannelData(1)];
+  const pcm = new Int16Array(out.length * 2);
+  let peak = 0, sum = 0, clipped = 0;
+  for (let i = 0; i < out.length; i++) {
+    for (let c = 0; c < 2; c++) {
+      const v = ch[c][i];
+      peak = Math.max(peak, Math.abs(v));
+      sum += v * v;
+      if (Math.abs(v) >= 0.999) clipped++;
+      pcm[i * 2 + c] = Math.max(-1, Math.min(1, v)) * 32767;
+    }
+  }
+  let bin = '';
+  const bytes = new Uint8Array(pcm.buffer);
+  for (let i = 0; i < bytes.length; i += 32768) bin += String.fromCharCode(...bytes.subarray(i, i + 32768));
+  window.pcm = btoa(bin);
+  window.result = {
+    peak, rms: Math.sqrt(sum / (out.length * 2)), clipped, errors: audio.errors,
+    loaded: audio.buffers.size, expected: Object.keys(audio.manifest.sounds).length,
+  };
+  log(JSON.stringify(window.result));
+  $('status').textContent = 'render offline gotowy';
+} else {
+  const audio = new GameAudio('assets/audio/');
+  window.audio = audio;
+  let ready = false, driveStart = null, last = performance.now();
+  audio.load((p) => { $('status').textContent = `ładowanie ${Math.round(p * 100)}%`; }).then(() => {
+    ready = true;
+    $('status').textContent = audio.errors.length ? audio.errors.join('; ') : 'gotowe';
+    for (const name of Object.keys(audio.manifest.groups)) {
+      if (name === 'cloth') continue;
+      const b = document.createElement('button');
+      b.textContent = name;
+      b.onclick = () => { audio.resume(); audio.play(name, name.startsWith('step_') ? { position: [0, 0, 1] } : {}); };
+      $('shots').append(b);
+    }
+  }).catch((e) => { $('status').textContent = String(e); });
+  $('start').onclick = () => audio.resume();
+  $('mute').onclick = () => { audio.setMuted(!audio.muted); };
+  $('drive').onclick = () => { audio.resume(); driveStart = performance.now(); };
+  const tick = (now) => {
+    const dt = (now - last) / 1000;
+    last = now;
+    for (const o of document.querySelectorAll('output')) o.textContent = o.previousElementSibling.value;
+    let car = {
+      mode: $('mode').value, engineOn: $('engineOn').checked, interior: $('interior').checked,
+      indicator: $('indicator').checked, rpm: value('rpm'), throttle: value('throttle'),
+      speed: value('speed'), slip: value('slip'), surface: $('surface').value,
+    };
+    if (driveStart !== null) {
+      const t = (now - driveStart) / 1000;
+      car = driveScenario(t);
+      $('status').textContent = `przejazd ${t.toFixed(1)} s, ${car.rpm.toFixed(0)} obr/min`;
+      if (t > 40) driveStart = null;
+    }
+    if (ready) {
+      audio.update(dt, stateFrom(car, {
+        riverDist: value('riverDist'), riverPos: [-40, 0, -50],
+        forest: value('forest'), wetland: value('wetland'), village: value('village'),
+      }));
+    }
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>

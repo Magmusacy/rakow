@@ -1,0 +1,22 @@
+// Sterowanie dotykiem w trybie telefonu (WebGL2 jak przez http w Wi-Fi): node tools/play/dotyk.mjs [katalog]
+// Prawdziwe zdarzenia dotyku: start, drążek, kamera, E do auta, gaz ze skrętem, pauza.
+import puppeteer from 'puppeteer-core'; import {spawn} from 'child_process'; import {fileURLToPath} from 'url';
+const root = fileURLToPath(new URL('../..', import.meta.url)), dir = process.argv[2] || 'dist', port = 8791, sleep = ms => new Promise(r => setTimeout(r, ms));
+const srv = spawn('node', [root + 'tools/serve.mjs', port, dir]); await sleep(500);
+const br = await puppeteer.launch({executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true, args: ['--use-angle=metal', '--ignore-gpu-blocklist', '--mute-audio']});
+const end = async c => { await br.close(); srv.kill(); process.exit(c); }; for (const g of ['SIGTERM', 'SIGINT']) process.on(g, () => { br.process()?.kill('SIGKILL'); srv.kill(); process.exit(143); });
+const pg = await br.newPage(), errs = []; pg.on('pageerror', e => errs.push(e.message)); await pg.setViewport({width: 844, height: 390, deviceScaleFactor: 2, isMobile: true, hasTouch: true}); await pg.evaluateOnNewDocument(() => Object.defineProperty(navigator, 'gpu', {value: undefined}));
+const shot = n => process.env.OUT && pg.screenshot({path: `${process.env.OUT}/T_${n}.jpg`, type: 'jpeg', quality: 85}), box = s => pg.evaluate(s => { const r = document.querySelector(s).getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; }, s), st = () => pg.evaluate(() => { const g = WORLD.G.game, p = g.player.state.position, c = g.car.state; return {mode: g.mode, x: p.x, z: p.z, yaw: g.camera.yaw, v: c.speed * 3.6, h: c.heading, cx: c.position.x, cz: c.position.z, prompt: g.prompt}; });
+const must = (ok, t) => { console.log(ok ? 'ok   ' : 'BŁĄD ', t); if (!ok) fails++; }; let fails = 0;
+try {
+  const t0 = Date.now(); await pg.goto(`http://localhost:${port}/#dev=1`); await pg.waitForFunction('window.WORLD?.ready', {timeout: 60000}); console.log('gotowe', ((Date.now() - t0) / 1000).toFixed(1), 's'); await sleep(800); await shot('start');
+  const hit = await pg.evaluate(() => { const r = document.getElementById('play').getBoundingClientRect(); return document.elementFromPoint(r.x + 20, r.y + r.height / 2)?.id; }); must(hit === 'play', 'przycisk startu niczym niezasłonięty'); await pg.tap('#play'); await sleep(2500);
+  let a = await st(); const [sx, sy] = await box('.drazek'); let f = await pg.touchscreen.touchStart(sx, sy); await f.move(sx, sy - 45); await sleep(900); await shot('drazek'); await f.end(); let b = await st(); must(Math.hypot(b.x - a.x, b.z - a.z) > .5, 'drążek prowadzi postać, m: ' + Math.hypot(b.x - a.x, b.z - a.z).toFixed(1));
+  f = await pg.touchscreen.touchStart(430, 200); for (let i = 1; i < 12; i++) { await f.move(430 + i * 9, 200); await sleep(20); } await f.end(); await sleep(200); a = await st(); must(Math.abs(a.yaw - b.yaw) > .15, 'przeciąganie obraca kamerę');
+  await pg.evaluate(() => { const G = WORLD.G.game; G.placeCar({x: 47, z: -150, heading: 0}); const d = G.player.carPoint({x: 1.45, y: 0, z: -.7}); G.player.reset(d.x, d.z, 0); }); await sleep(700); a = await st(); console.log('     podpowiedź:', a.prompt);
+  const e = await box('.uzyj'); await pg.touchscreen.tap(...e); for (let i = 0; i < 60 && (await st()).mode !== 'car'; i++) await sleep(100); a = await st(); must(a.mode === 'car', 'E wsiada do auta'); await sleep(500); await shot('auto');
+  const gas = await box('.gaz'), left = await box('.lewo'); const g1 = await pg.touchscreen.touchStart(...gas); await sleep(1200); const g2 = await pg.touchscreen.touchStart(...left); await sleep(700); await shot('jazda'); await g2.end(); await g1.end(); b = await st(); must(b.v > 8, 'gaz rozpędza, km/h: ' + b.v.toFixed(0)); must(Math.abs(b.h - a.h) > .05, 'gaz i skręt dwoma palcami naraz');
+  const br2 = await pg.touchscreen.touchStart(...await box('.hamulec')); await sleep(900); await br2.end(); a = await st(); must(a.v < b.v * .6, 'hamulec zwalnia, km/h: ' + a.v.toFixed(0));
+  await pg.touchscreen.tap(...await box('.pauza')); await sleep(400); must(await pg.evaluate(() => !document.getElementById('keys').hidden), 'pauza'); await shot('pauza'); await pg.tap('#resume'); await sleep(300); must(await pg.evaluate(() => document.getElementById('keys').hidden), 'powrót z pauzy');
+} catch (e) { console.log('BŁĄD', e.message); fails++; }
+if (errs.length) { console.log([...new Set(errs)].slice(0, 5).join('\n')); fails++; } await end(fails ? 1 : 0);

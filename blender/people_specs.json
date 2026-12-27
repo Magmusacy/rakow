@@ -1,0 +1,1980 @@
+{
+ "player": {
+  "role": "player, man ~28",
+  "macro": {
+   "gender": 1.0,
+   "age": 0.52,
+   "muscle": 0.62,
+   "weight": 0.48,
+   "height": 0.6,
+   "proportions": 0.7
+  },
+  "height": 1.82,
+  "skin": "young_caucasian_male",
+  "eyes": "grey",
+  "brows": "eyebrow001",
+  "brow_color": [
+   0.23,
+   0.16,
+   0.1
+  ],
+  "stubble": 0.3,
+  "hair": {
+   "asset": "short02",
+   "color": [
+    0.43,
+    0.33,
+    0.21
+   ]
+  },
+  "clothes": [
+   {
+    "asset": "male_casualsuit06",
+    "tag": "outfit",
+    "size": 1024,
+    "recolor": [
+     {
+      "region": "upper",
+      "color": [
+       0.085,
+       0.12,
+       0.215
+      ],
+      "logo": true,
+      "detail": 0.9
+     }
+    ]
+   },
+   {
+    "asset": "shoes05",
+    "tag": "sneakers",
+    "size": 1024,
+    "rough": 0.7
+   }
+  ],
+  "style": {
+   "arm_amp": 1.0,
+   "walk_speed": 1.4,
+   "walk_period": 1.08,
+   "mocap_walk": [
+    "07_01",
+    55,
+    186
+   ]
+  },
+  "quality": 84,
+  "tan": 0.45
+ },
+ "ped_babcia": {
+  "role": "elderly woman with headscarf and shopping bag",
+  "macro": {
+   "gender": 0.0,
+   "age": 0.93,
+   "muscle": 0.38,
+   "weight": 0.68,
+   "height": 0.4,
+   "proportions": 0.4,
+   "cupsize": 0.6,
+   "firmness": 0.2
+  },
+  "height": 1.57,
+  "skin": "old_caucasian_female",
+  "eyes": "grey",
+  "brows": "eyebrow004",
+  "brow_color": [
+   0.45,
+   0.42,
+   0.4
+  ],
+  "clothes": [
+   {
+    "asset": "female_elegantsuit01",
+    "tag": "blouse",
+    "tris": 3200,
+    "recolor": [
+     {
+      "color": [
+       0.6,
+       0.5,
+       0.55
+      ],
+      "detail": 0.9,
+      "logo": false,
+      "region": "upper"
+     },
+     {
+      "color": [
+       0.2,
+       0.18,
+       0.22
+      ],
+      "detail": 0.6,
+      "region": "lower"
+     }
+    ]
+   },
+   {
+    "asset": "toigo_mj_cloth_shoes",
+    "tag": "shoes",
+    "size": 512,
+    "tris": 800,
+    "recolor": [
+     {
+      "color": [
+       0.1,
+       0.07,
+       0.06
+      ]
+     }
+    ]
+   }
+  ],
+  "headscarf": {
+   "pattern": "floral",
+   "color": [
+    0.2,
+    0.25,
+    0.38
+   ],
+   "color2": [
+    0.8,
+    0.72,
+    0.58
+   ]
+  },
+  "bag": {
+   "color": [
+    0.42,
+    0.33,
+    0.22
+   ]
+  },
+  "budget": {
+   "body": 6000
+  },
+  "style": {
+   "stoop": 0.24,
+   "walk_speed": 0.85,
+   "walk_period": 1.22,
+   "arm_amp": 0.55,
+   "duty": 0.65,
+   "bag": true,
+   "walk_width": 0.095,
+   "mocap_walk": [
+    "08_04",
+    193,
+    351
+   ]
+  },
+  "tan": 0.35
+ },
+ "ped_dziadek": {
+  "role": "elderly man with flat cap",
+  "macro": {
+   "gender": 1.0,
+   "age": 0.94,
+   "muscle": 0.4,
+   "weight": 0.62,
+   "height": 0.45,
+   "proportions": 0.4
+  },
+  "height": 1.7,
+  "skin": "old_caucasian_male",
+  "eyes": "lightblue",
+  "brows": "eyebrow010",
+  "stubble": 0.15,
+  "brow_color": [
+   0.55,
+   0.54,
+   0.52
+  ],
+  "hair": {
+   "asset": "short01",
+   "color": [
+    0.66,
+    0.65,
+    0.63
+   ],
+   "clip": 2
+  },
+  "clothes": [
+   {
+    "asset": "male_casualsuit03",
+    "tag": "shirt",
+    "tris": 3400,
+    "recolor": [
+     {
+      "color": [
+       0.66,
+       0.66,
+       0.58
+      ],
+      "detail": 0.85,
+      "region": "upper"
+     },
+     {
+      "color": [
+       0.3,
+       0.25,
+       0.19
+      ],
+      "detail": 0.6,
+      "region": "lower"
+     }
+    ]
+   },
+   {
+    "asset": "shoes01",
+    "tag": "shoes",
+    "size": 512,
+    "tris": 800,
+    "recolor": [
+     {
+      "color": [
+       0.17,
+       0.11,
+       0.07
+      ]
+     }
+    ]
+   },
+   {
+    "asset": "jujube_newsboy_cap",
+    "tag": "cap",
+    "size": 512,
+    "tris": 500,
+    "normal": false,
+    "recolor": [
+     {
+      "pattern": "tweed",
+      "color": [
+       0.24,
+       0.22,
+       0.2
+      ],
+      "color2": [
+       0.38,
+       0.35,
+       0.31
+      ]
+     }
+    ]
+   }
+  ],
+  "budget": {
+   "body": 6600,
+   "hair": 1800
+  },
+  "style": {
+   "stoop": 0.2,
+   "walk_speed": 0.9,
+   "walk_period": 1.2,
+   "arm_amp": 0.6,
+   "duty": 0.64,
+   "walk_width": 0.1,
+   "mocap_walk": [
+    "91_29",
+    799,
+    950
+   ]
+  }
+ },
+ "ped_kobieta": {
+  "role": "middle-aged woman in summer dress",
+  "macro": {
+   "gender": 0.0,
+   "age": 0.67,
+   "muscle": 0.48,
+   "weight": 0.56,
+   "height": 0.52,
+   "proportions": 0.6,
+   "cupsize": 0.55,
+   "firmness": 0.45
+  },
+  "height": 1.66,
+  "skin": "middleage_caucasian_female",
+  "eyes": "brownlight",
+  "brows": "eyebrow006",
+  "brow_color": [
+   0.24,
+   0.16,
+   0.1
+  ],
+  "hair": {
+   "asset": "ponytail01",
+   "color": [
+    0.3,
+    0.19,
+    0.11
+   ]
+  },
+  "clothes": [
+   {
+    "asset": "toigo_camisole_dress_with_full_skirt",
+    "tag": "dress",
+    "tris": 3200,
+    "recolor": [
+     {
+      "pattern": "floral",
+      "color": [
+       0.16,
+       0.3,
+       0.44
+      ],
+      "color2": [
+       0.91,
+       0.87,
+       0.76
+      ]
+     }
+    ]
+   },
+   {
+    "asset": "toigo_ballet_flats",
+    "tag": "shoes",
+    "size": 512,
+    "tris": 600,
+    "recolor": [
+     {
+      "color": [
+       0.55,
+       0.4,
+       0.27
+      ]
+     }
+    ]
+   }
+  ],
+  "budget": {
+   "body": 7000,
+   "hair": 2600
+  },
+  "style": {
+   "walk_speed": 1.2,
+   "walk_period": 1.04,
+   "arm_amp": 0.8,
+   "walk_width": 0.06,
+   "abd": 0.14,
+   "mocap_walk": [
+    "91_29",
+    647,
+    799
+   ]
+  },
+  "tan": 0.6
+ },
+ "ped_robotnik": {
+  "role": "middle-aged man in work clothes",
+  "macro": {
+   "gender": 1.0,
+   "age": 0.7,
+   "muscle": 0.72,
+   "weight": 0.68,
+   "height": 0.55,
+   "proportions": 0.5
+  },
+  "height": 1.77,
+  "skin": "middleage_caucasian_male",
+  "eyes": "brown",
+  "brows": "eyebrow008",
+  "stubble": 0.4,
+  "brow_color": [
+   0.17,
+   0.12,
+   0.09
+  ],
+  "hair": {
+   "asset": "short04",
+   "color": [
+    0.2,
+    0.16,
+    0.13
+   ]
+  },
+  "clothes": [
+   {
+    "asset": "male_worksuit01",
+    "tag": "workwear",
+    "tris": 3400,
+    "recolor": [
+     {
+      "region": "lower",
+      "color": [
+       0.14,
+       0.23,
+       0.3
+      ],
+      "detail": 0.85
+     },
+     {
+      "region": "upper",
+      "color": [
+       0.46,
+       0.47,
+       0.45
+      ],
+      "detail": 0.8,
+      "logo": true
+     }
+    ]
+   },
+   {
+    "asset": "shoes04",
+    "tag": "boots",
+    "size": 512,
+    "tris": 900,
+    "recolor": [
+     {
+      "color": [
+       0.16,
+       0.12,
+       0.08
+      ]
+     }
+    ]
+   }
+  ],
+  "budget": {
+   "body": 7200
+  },
+  "style": {
+   "walk_speed": 1.3,
+   "walk_period": 1.1,
+   "arm_amp": 1.0,
+   "walk_width": 0.11,
+   "abd": 0.21,
+   "stance": 0.135,
+   "mocap_walk": [
+    "07_01",
+    55,
+    186
+   ]
+  },
+  "tan": 0.8
+ },
+ "ped_nastolatek": {
+  "role": "teenager",
+  "macro": {
+   "gender": 1.0,
+   "age": 0.32,
+   "muscle": 0.42,
+   "weight": 0.4,
+   "height": 0.55,
+   "proportions": 0.55
+  },
+  "height": 1.68,
+  "skin": "young_caucasian_male2",
+  "eyes": "brown",
+  "brows": "eyebrow002",
+  "brow_color": [
+   0.23,
+   0.16,
+   0.09
+  ],
+  "hair": {
+   "asset": "short04",
+   "color": [
+    0.3,
+    0.21,
+    0.12
+   ]
+  },
+  "clothes": [
+   {
+    "asset": "male_casualsuit04",
+    "tag": "outfit",
+    "tris": 3000,
+    "recolor": [
+     {
+      "color": [
+       0.78,
+       0.6,
+       0.16
+      ],
+      "logo": true,
+      "detail": 0.9,
+      "region": "upper"
+     },
+     {
+      "color": [
+       0.2,
+       0.22,
+       0.27
+      ],
+      "detail": 0.8,
+      "region": "lower"
+     }
+    ]
+   },
+   {
+    "asset": "shoes06",
+    "tag": "sneakers",
+    "size": 512,
+    "tris": 900
+   }
+  ],
+  "budget": {
+   "body": 7200
+  },
+  "style": {
+   "walk_speed": 1.3,
+   "walk_period": 1.0,
+   "arm_amp": 1.05,
+   "no_left_gesture": true,
+   "mocap_walk": [
+    "91_22",
+    607,
+    724
+   ]
+  }
+ },
+ "ped_dziewczyna": {
+  "role": "young woman in t-shirt and shorts",
+  "macro": {
+   "gender": 0,
+   "age": 0.5,
+   "muscle": 0.5,
+   "weight": 0.45,
+   "height": 0.55,
+   "proportions": 0.7,
+   "cupsize": 0.5,
+   "firmness": 0.5
+  },
+  "height": 1.69,
+  "skin": "young_caucasian_female",
+  "eyes": "green",
+  "brows": "eyebrow006",
+  "brow_color": [
+   0.35,
+   0.24,
+   0.14
+  ],
+  "clothes": [
+   {
+    "asset": "female_casualsuit02",
+    "tag": "outfit",
+    "tris": 3000,
+    "recolor": [
+     {
+      "color": [
+       0.83,
+       0.4,
+       0.33
+      ],
+      "logo": true,
+      "detail": 0.9,
+      "region": "upper"
+     },
+     {
+      "color": [
+       0.33,
+       0.43,
+       0.55
+      ],
+      "detail": 0.9,
+      "region": "lower"
+     }
+    ]
+   },
+   {
+    "asset": "shoes06",
+    "tag": "sneakers",
+    "size": 512,
+    "tris": 900,
+    "recolor": [
+     {
+      "color": [
+       0.86,
+       0.85,
+       0.82
+      ]
+     }
+    ]
+   }
+  ],
+  "style": {
+   "walk_speed": 1.3,
+   "walk_period": 1.0,
+   "arm_amp": 0.9,
+   "walk_width": 0.06,
+   "abd": 0.13,
+   "mocap_walk": [
+    "91_22",
+    1379,
+    1497
+   ]
+  },
+  "hair": {
+   "asset": "long01",
+   "color": [
+    0.55,
+    0.41,
+    0.23
+   ]
+  },
+  "budget": {
+   "body": 6800,
+   "hair": 2200
+  },
+  "tan": 0.8
+ },
+ "ped_mama": {
+  "role": "woman in t-shirt and jeans",
+  "macro": {
+   "gender": 0,
+   "age": 0.6,
+   "muscle": 0.45,
+   "weight": 0.58,
+   "height": 0.5,
+   "proportions": 0.5,
+   "cupsize": 0.6,
+   "firmness": 0.45
+  },
+  "height": 1.64,
+  "skin": "young_caucasian_female2",
+  "eyes": "brown",
+  "brows": "eyebrow004",
+  "brow_color": [
+   0.2,
+   0.13,
+   0.09
+  ],
+  "clothes": [
+   {
+    "asset": "female_casualsuit01",
+    "tag": "outfit",
+    "tris": 3200,
+    "recolor": [
+     {
+      "color": [
+       0.86,
+       0.86,
+       0.83
+      ],
+      "logo": true,
+      "detail": 0.8,
+      "region": "upper"
+     },
+     {
+      "color": [
+       0.24,
+       0.32,
+       0.47
+      ],
+      "detail": 0.9,
+      "region": "lower"
+     }
+    ]
+   },
+   {
+    "asset": "toigo_ballet_flats",
+    "tag": "shoes",
+    "size": 512,
+    "tris": 600,
+    "recolor": [
+     {
+      "color": [
+       0.16,
+       0.14,
+       0.16
+      ]
+     }
+    ]
+   }
+  ],
+  "style": {
+   "walk_speed": 1.15,
+   "walk_period": 1.07,
+   "arm_amp": 0.75,
+   "walk_width": 0.065,
+   "abd": 0.14,
+   "mocap_walk": [
+    "91_22",
+    475,
+    607
+   ]
+  },
+  "hair": {
+   "asset": "long01",
+   "color": [
+    0.24,
+    0.15,
+    0.09
+   ]
+  },
+  "budget": {
+   "body": 6800,
+   "hair": 2200
+  },
+  "tan": 0.5
+ },
+ "ped_chlopak": {
+  "role": "young man in polo shirt and shorts",
+  "macro": {
+   "gender": 1,
+   "age": 0.5,
+   "muscle": 0.62,
+   "weight": 0.5,
+   "height": 0.65,
+   "proportions": 0.7
+  },
+  "height": 1.83,
+  "skin": "young_caucasian_male2",
+  "eyes": "blue",
+  "brows": "eyebrow001",
+  "brow_color": [
+   0.26,
+   0.19,
+   0.11
+  ],
+  "clothes": [
+   {
+    "asset": "namuhekam_male_polo_shirt",
+    "tag": "top",
+    "tris": 2200,
+    "recolor": [
+     {
+      "color": [
+       0.2,
+       0.4,
+       0.34
+      ],
+      "detail": 0.9
+     }
+    ]
+   },
+   {
+    "asset": "toigo_wool_pants",
+    "tag": "trousers",
+    "tris": 2000,
+    "recolor": [
+     {
+      "color": [
+       0.55,
+       0.49,
+       0.37
+      ],
+      "detail": 0.5
+     }
+    ]
+   },
+   {
+    "asset": "shoes05",
+    "tag": "sneakers",
+    "size": 512,
+    "tris": 900
+   }
+  ],
+  "style": {
+   "walk_speed": 1.35,
+   "walk_period": 1.08,
+   "arm_amp": 1.2,
+   "walk_width": 0.1,
+   "stance": 0.13,
+   "mocap_walk": [
+    "35_01",
+    144,
+    278
+   ]
+  },
+  "hair": {
+   "asset": "short04",
+   "color": [
+    0.42,
+    0.31,
+    0.17
+   ]
+  },
+  "budget": {
+   "body": 6800,
+   "hair": 2200
+  },
+  "stubble": 0.2,
+  "tan": 0.6
+ },
+ "ped_pan": {
+  "role": "heavier man around sixty in a polo shirt",
+  "macro": {
+   "gender": 1,
+   "age": 0.82,
+   "muscle": 0.5,
+   "weight": 0.92,
+   "height": 0.5,
+   "proportions": 0.4
+  },
+  "height": 1.74,
+  "skin": "middleage_caucasian_male",
+  "eyes": "grey",
+  "brows": "eyebrow010",
+  "brow_color": [
+   0.4,
+   0.37,
+   0.34
+  ],
+  "clothes": [
+   {
+    "asset": "namuhekam_male_polo_shirt",
+    "tag": "top",
+    "tris": 2600,
+    "recolor": [
+     {
+      "color": [
+       0.55,
+       0.63,
+       0.74
+      ],
+      "detail": 0.9
+     }
+    ]
+   },
+   {
+    "asset": "toigo_wool_pants",
+    "tag": "trousers",
+    "tris": 2000,
+    "recolor": [
+     {
+      "color": [
+       0.24,
+       0.23,
+       0.21
+      ],
+      "detail": 0.7
+     }
+    ]
+   },
+   {
+    "asset": "shoes01",
+    "tag": "shoes",
+    "size": 512,
+    "tris": 800,
+    "recolor": [
+     {
+      "color": [
+       0.1,
+       0.08,
+       0.06
+      ]
+     }
+    ]
+   }
+  ],
+  "style": {
+   "walk_speed": 1.0,
+   "walk_period": 1.16,
+   "arm_amp": 0.7,
+   "walk_width": 0.12,
+   "abd": 0.24,
+   "stance": 0.14,
+   "duty": 0.63,
+   "stoop": 0.06,
+   "mocap_walk": [
+    "91_29",
+    1574,
+    1724
+   ]
+  },
+  "hair": {
+   "asset": "short01",
+   "color": [
+    0.5,
+    0.47,
+    0.44
+   ]
+  },
+  "budget": {
+   "body": 6800,
+   "hair": 2200
+  },
+  "stubble": 0.3,
+  "tan": 0.6
+ },
+ "ped_elegant": {
+  "role": "man in a white shirt on the way to church",
+  "macro": {
+   "gender": 1,
+   "age": 0.68,
+   "muscle": 0.5,
+   "weight": 0.5,
+   "height": 0.6,
+   "proportions": 0.6
+  },
+  "height": 1.8,
+  "skin": "middleage_caucasian_male",
+  "eyes": "blue",
+  "brows": "eyebrow008",
+  "brow_color": [
+   0.22,
+   0.15,
+   0.09
+  ],
+  "clothes": [
+   {
+    "asset": "male_casualsuit01",
+    "tag": "shirt",
+    "tris": 3400,
+    "recolor": [
+     {
+      "cut": [
+       0.575,
+       "above"
+      ],
+      "color": [
+       0.86,
+       0.88,
+       0.92
+      ],
+      "detail": 0.55
+     },
+     {
+      "cut": [
+       0.575,
+       "below"
+      ],
+      "color": [
+       0.14,
+       0.16,
+       0.22
+      ],
+      "detail": 0.6
+     }
+    ]
+   },
+   {
+    "asset": "shoes01",
+    "tag": "shoes",
+    "size": 512,
+    "tris": 800,
+    "recolor": [
+     {
+      "color": [
+       0.06,
+       0.045,
+       0.035
+      ]
+     }
+    ]
+   }
+  ],
+  "style": {
+   "walk_speed": 1.25,
+   "walk_period": 1.08,
+   "arm_amp": 0.9,
+   "walk_width": 0.09,
+   "mocap_walk": [
+    "07_01",
+    55,
+    186
+   ]
+  },
+  "hair": {
+   "asset": "short02",
+   "color": [
+    0.28,
+    0.19,
+    0.11
+   ]
+  },
+  "budget": {
+   "body": 6800,
+   "hair": 2200
+  }
+ },
+ "ped_pani": {
+  "role": "older woman in a summer dress with a bag",
+  "macro": {
+   "gender": 0,
+   "age": 0.82,
+   "muscle": 0.42,
+   "weight": 0.66,
+   "height": 0.45,
+   "proportions": 0.45,
+   "cupsize": 0.6,
+   "firmness": 0.3
+  },
+  "height": 1.62,
+  "skin": "middleage_caucasian_female",
+  "eyes": "bluegreen",
+  "brows": "eyebrow004",
+  "brow_color": [
+   0.35,
+   0.27,
+   0.2
+  ],
+  "clothes": [
+   {
+    "asset": "toigo_shift_dress",
+    "tag": "dress",
+    "tris": 3000,
+    "recolor": [
+     {
+      "pattern": "floral",
+      "color": [
+       0.22,
+       0.42,
+       0.38
+      ],
+      "color2": [
+       0.82,
+       0.8,
+       0.66
+      ]
+     }
+    ]
+   },
+   {
+    "asset": "toigo_flats",
+    "tag": "shoes",
+    "size": 512,
+    "tris": 600,
+    "recolor": [
+     {
+      "color": [
+       0.5,
+       0.38,
+       0.27
+      ]
+     }
+    ]
+   }
+  ],
+  "style": {
+   "walk_speed": 1.0,
+   "walk_period": 1.12,
+   "arm_amp": 0.65,
+   "walk_width": 0.08,
+   "stoop": 0.08,
+   "bag": true,
+   "mocap_walk": [
+    "91_29",
+    1418,
+    1574
+   ]
+  },
+  "hair": {
+   "asset": "ponytail01",
+   "color": [
+    0.52,
+    0.42,
+    0.33
+   ]
+  },
+  "budget": {
+   "body": 6800,
+   "hair": 2200
+  },
+  "bag": {
+   "color": [
+    0.55,
+    0.47,
+    0.36
+   ]
+  },
+  "tan": 0.5
+ },
+ "ped_uczennica": {
+  "role": "teenage girl in a top and skirt",
+  "macro": {
+   "gender": 0,
+   "age": 0.36,
+   "muscle": 0.42,
+   "weight": 0.42,
+   "height": 0.55,
+   "proportions": 0.55,
+   "cupsize": 0.35,
+   "firmness": 0.5
+  },
+  "height": 1.65,
+  "skin": "young_caucasian_female",
+  "eyes": "brownlight",
+  "brows": "eyebrow002",
+  "brow_color": [
+   0.28,
+   0.17,
+   0.09
+  ],
+  "clothes": [
+   {
+    "asset": "toigo_basic_tucked_t-shirt",
+    "tag": "top",
+    "tris": 2000,
+    "recolor": [
+     {
+      "color": [
+       0.8,
+       0.76,
+       0.86
+      ],
+      "detail": 0.9
+     }
+    ]
+   },
+   {
+    "asset": "toigo_skirt_with_lace_ruffle",
+    "tag": "skirt",
+    "tris": 2000,
+    "recolor": [
+     {
+      "color": [
+       0.16,
+       0.19,
+       0.33
+      ],
+      "detail": 0.8
+     }
+    ]
+   },
+   {
+    "asset": "shoes06",
+    "tag": "sneakers",
+    "size": 512,
+    "tris": 900,
+    "recolor": [
+     {
+      "color": [
+       0.8,
+       0.8,
+       0.78
+      ]
+     }
+    ]
+   }
+  ],
+  "style": {
+   "walk_speed": 1.25,
+   "walk_period": 0.98,
+   "arm_amp": 0.85,
+   "walk_width": 0.055,
+   "abd": 0.12,
+   "no_left_gesture": true,
+   "mocap_walk": [
+    "91_22",
+    1497,
+    1615
+   ]
+  },
+  "hair": {
+   "asset": "braid01",
+   "color": [
+    0.33,
+    0.19,
+    0.09
+   ]
+  },
+  "budget": {
+   "body": 6800,
+   "hair": 2200
+  },
+  "tan": 0.45
+ },
+ "wojt": {
+  "role": "Wójt gminy Raków",
+  "special": true,
+  "macro": {
+   "gender": 1,
+   "age": 0.84,
+   "muscle": 0.52,
+   "weight": 1.0,
+   "height": 0.5,
+   "proportions": 0.55
+  },
+  "height": 1.77,
+  "skin": "middleage_caucasian_male",
+  "eyes": "lightblue",
+  "brows": "eyebrow010",
+  "brow_color": [
+   0.5,
+   0.48,
+   0.45
+  ],
+  "stubble": 0.18,
+  "tan": 0.95,
+  "clothes": [
+   {
+    "asset": "male_elegantsuit01",
+    "material": "clothes/male_elegantsuit01/toigo_male_elegant_suit_brown/toigo_male_elegant_suit_brown.mhmat",
+    "tag": "suit",
+    "size": 1024,
+    "tris": 4200
+   },
+   {
+    "asset": "shoes01",
+    "tag": "shoes",
+    "size": 512,
+    "tris": 800,
+    "recolor": [
+     {
+      "color": [
+       0.07,
+       0.05,
+       0.035
+      ]
+     }
+    ]
+   }
+  ],
+  "hair": {
+   "asset": "short02",
+   "color": [
+    0.56,
+    0.54,
+    0.5
+   ]
+  },
+  "budget": {
+   "body": 7600,
+   "hair": 2200
+  },
+  "style": {
+   "walk_speed": 1.15,
+   "walk_period": 1.12,
+   "arm_amp": 0.8,
+   "walk_width": 0.1,
+   "abd": 0.2,
+   "stance": 0.12,
+   "mocap_walk": [
+    "07_01",
+    55,
+    186
+   ]
+  },
+  "quality": 84,
+  "targets": {
+   "stomach/stomach-pregnant-incr": 0.38,
+   "head/head-fat-incr": 0.55,
+   "head/head-round": 0.4,
+   "neck/neck-double-incr": 0.8,
+   "cheek/l-cheek-volume-incr": 0.7,
+   "cheek/r-cheek-volume-incr": 0.7,
+   "nose/nose-scale-horiz-incr": 0.55,
+   "nose/nose-volume-incr": 0.6,
+   "nose/nose-point-width-incr": 0.5,
+   "ears/l-ear-scale-incr": 0.35,
+   "ears/r-ear-scale-incr": 0.35
+  },
+  "flush": 0.6
+ },
+ "kasjerka": {
+  "role": "kasjerka w Dino",
+  "special": true,
+  "macro": {
+   "gender": 0,
+   "age": 0.62,
+   "muscle": 0.45,
+   "weight": 0.56,
+   "height": 0.5,
+   "proportions": 0.55,
+   "cupsize": 0.55,
+   "firmness": 0.5
+  },
+  "height": 1.66,
+  "skin": "middleage_caucasian_female",
+  "eyes": "brownlight",
+  "brows": "eyebrow006",
+  "brow_color": [
+   0.3,
+   0.18,
+   0.1
+  ],
+  "tan": 0.45,
+  "clothes": [
+   {
+    "asset": "female_casualsuit01",
+    "tag": "outfit",
+    "size": 1024,
+    "tris": 3400,
+    "recolor": [
+     {
+      "color": [
+       0.07,
+       0.33,
+       0.17
+      ],
+      "logo": true,
+      "detail": 0.8,
+      "region": "upper"
+     },
+     {
+      "color": [
+       0.09,
+       0.09,
+       0.11
+      ],
+      "detail": 0.8,
+      "region": "lower"
+     }
+    ]
+   },
+   {
+    "asset": "toigo_ballet_flats",
+    "tag": "shoes",
+    "size": 512,
+    "tris": 600,
+    "recolor": [
+     {
+      "color": [
+       0.08,
+       0.07,
+       0.08
+      ]
+     }
+    ]
+   }
+  ],
+  "hair": {
+   "asset": "ponytail01",
+   "color": [
+    0.45,
+    0.24,
+    0.1
+   ]
+  },
+  "budget": {
+   "body": 7600,
+   "hair": 2600
+  },
+  "style": {
+   "walk_speed": 1.1,
+   "walk_period": 1.08,
+   "arm_amp": 0.8,
+   "walk_width": 0.065,
+   "abd": 0.14,
+   "mocap_walk": [
+    "91_22",
+    475,
+    607
+   ]
+  },
+  "quality": 84
+ },
+ "zdzisiek": {
+  "role": "Pan Zdzisiek, mistrz karkówki",
+  "special": true,
+  "macro": {
+   "gender": 1,
+   "age": 0.76,
+   "muscle": 0.62,
+   "weight": 1.0,
+   "height": 0.56,
+   "proportions": 0.35
+  },
+  "height": 1.79,
+  "skin": "middleage_caucasian_male",
+  "eyes": "brown",
+  "brows": "eyebrow010",
+  "brow_color": [
+   0.16,
+   0.12,
+   0.09
+  ],
+  "stubble": 0.75,
+  "tan": 1.5,
+  "flush": 0.5,
+  "targets": {
+   "stomach/stomach-pregnant-incr": 0.75,
+   "head/head-square": 0.5,
+   "neck/neck-double-incr": 0.6,
+   "nose/nose-hump-incr": 0.8,
+   "nose/nose-scale-vert-incr": 0.3,
+   "chin/chin-width-incr": 0.6
+  },
+  "clothes": [
+   {
+    "asset": "namuhekam_male_polo_shirt",
+    "tag": "top",
+    "tris": 2600,
+    "recolor": [
+     {
+      "color": [
+       0.62,
+       0.13,
+       0.1
+      ],
+      "detail": 0.9
+     }
+    ]
+   },
+   {
+    "asset": "toigo_wool_pants",
+    "tag": "trousers",
+    "tris": 2000,
+    "recolor": [
+     {
+      "color": [
+       0.2,
+       0.23,
+       0.3
+      ],
+      "detail": 0.7
+     }
+    ]
+   },
+   {
+    "asset": "shoes01",
+    "tag": "shoes",
+    "size": 512,
+    "tris": 800,
+    "recolor": [
+     {
+      "color": [
+       0.12,
+       0.09,
+       0.07
+      ]
+     }
+    ]
+   },
+   {
+    "asset": "fedora_cocked",
+    "tag": "cap",
+    "size": 512,
+    "tris": 700,
+    "recolor": [
+     {
+      "color": [
+       0.78,
+       0.67,
+       0.42
+      ],
+      "detail": 0.8
+     }
+    ]
+   }
+  ],
+  "hair": {
+   "asset": "short01",
+   "color": [
+    0.17,
+    0.13,
+    0.1
+   ],
+   "clip": 3
+  },
+  "budget": {
+   "body": 7200,
+   "hair": 1800
+  },
+  "style": {
+   "walk_speed": 1.0,
+   "walk_period": 1.16,
+   "arm_amp": 0.7,
+   "walk_width": 0.12,
+   "abd": 0.24,
+   "stance": 0.14,
+   "duty": 0.63,
+   "stoop": 0.06,
+   "mocap_walk": [
+    "91_29",
+    1574,
+    1724
+   ]
+  },
+  "quality": 84
+ },
+ "mietek": {
+  "role": "Pan Mietek, wędkarz",
+  "special": true,
+  "macro": {
+   "gender": 1,
+   "age": 0.93,
+   "muscle": 0.42,
+   "weight": 0.42,
+   "height": 0.58,
+   "proportions": 0.4
+  },
+  "height": 1.76,
+  "skin": "jartur69_old_slavic_male_with_genitals_and_beard",
+  "eyes": "lightblue",
+  "brows": "eyebrow010",
+  "brow_color": [
+   0.62,
+   0.6,
+   0.57
+  ],
+  "tan": 1.1,
+  "flush": 0.35,
+  "targets": {
+   "nose/nose-scale-vert-incr": 0.6,
+   "nose/nose-point-down": 0.5,
+   "ears/l-ear-scale-incr": 0.6,
+   "ears/r-ear-scale-incr": 0.6,
+   "cheek/l-cheek-volume-decr": 0.6,
+   "cheek/r-cheek-volume-decr": 0.6
+  },
+  "moustache": {
+   "color": [
+    0.68,
+    0.66,
+    0.62
+   ],
+   "width": 0.03,
+   "length": 0.017,
+   "droop": 1.0,
+   "strands": 170
+  },
+  "clothes": [
+   {
+    "asset": "toigo_fisherman_sweater",
+    "tag": "top",
+    "tris": 2800,
+    "recolor": [
+     {
+      "color": [
+       0.33,
+       0.37,
+       0.24
+      ],
+      "detail": 0.9
+     }
+    ]
+   },
+   {
+    "asset": "toigo_wool_pants",
+    "tag": "trousers",
+    "tris": 2000,
+    "recolor": [
+     {
+      "color": [
+       0.3,
+       0.26,
+       0.19
+      ],
+      "detail": 0.7
+     }
+    ]
+   },
+   {
+    "asset": "shoes01",
+    "tag": "shoes",
+    "size": 512,
+    "tris": 800,
+    "recolor": [
+     {
+      "color": [
+       0.09,
+       0.11,
+       0.07
+      ]
+     }
+    ]
+   },
+   {
+    "asset": "fedora01",
+    "tag": "cap",
+    "size": 512,
+    "tris": 700,
+    "recolor": [
+     {
+      "color": [
+       0.36,
+       0.36,
+       0.25
+      ],
+      "detail": 0.7
+     }
+    ]
+   }
+  ],
+  "hair": {
+   "asset": "short01",
+   "color": [
+    0.66,
+    0.65,
+    0.62
+   ],
+   "clip": 3
+  },
+  "budget": {
+   "body": 7200,
+   "hair": 1500
+  },
+  "style": {
+   "stoop": 0.2,
+   "walk_speed": 0.9,
+   "walk_period": 1.2,
+   "arm_amp": 0.6,
+   "duty": 0.64,
+   "walk_width": 0.1,
+   "mocap_walk": [
+    "91_29",
+    799,
+    950
+   ]
+  },
+  "quality": 84
+ },
+ "halinka": {
+  "role": "Pani Halinka, wie wszystko o wszystkich",
+  "macro": {
+   "gender": 0,
+   "age": 0.8,
+   "muscle": 0.42,
+   "weight": 0.86,
+   "height": 0.45,
+   "proportions": 0.45,
+   "cupsize": 0.6,
+   "firmness": 0.3
+  },
+  "height": 1.62,
+  "skin": "old_caucasian_female",
+  "eyes": "bluegreen",
+  "brows": "eyebrow004",
+  "brow_color": [
+   0.3,
+   0.12,
+   0.09
+  ],
+  "clothes": [
+   {
+    "asset": "toigo_shift_dress",
+    "tag": "dress",
+    "tris": 3000,
+    "recolor": [
+     {
+      "color": [
+       0.2,
+       0.42,
+       0.52
+      ],
+      "detail": 0.95
+     }
+    ]
+   },
+   {
+    "asset": "toigo_flats",
+    "tag": "shoes",
+    "size": 512,
+    "tris": 600,
+    "recolor": [
+     {
+      "color": [
+       0.5,
+       0.38,
+       0.27
+      ]
+     }
+    ]
+   }
+  ],
+  "style": {
+   "walk_speed": 1.0,
+   "walk_period": 1.12,
+   "arm_amp": 0.65,
+   "walk_width": 0.08,
+   "stoop": 0.08,
+   "bag": true,
+   "mocap_walk": [
+    "91_29",
+    1418,
+    1574
+   ]
+  },
+  "hair": {
+   "asset": "ponytail01",
+   "color": [
+    0.42,
+    0.13,
+    0.1
+   ]
+  },
+  "budget": {
+   "body": 6800,
+   "hair": 2200
+  },
+  "tan": 0.5,
+  "special": true,
+  "flush": 0.5,
+  "quality": 84,
+  "targets": {
+   "cheek/l-cheek-bones-incr": 0.6,
+   "cheek/r-cheek-bones-incr": 0.6,
+   "nose/nose-point-up": 0.7,
+   "chin/chin-prominent-incr": 0.3
+  }
+ },
+ "seba": {
+  "role": "Seba, złota rączka",
+  "special": true,
+  "macro": {
+   "gender": 1,
+   "age": 0.52,
+   "muscle": 0.55,
+   "weight": 0.42,
+   "height": 0.62,
+   "proportions": 0.6
+  },
+  "height": 1.81,
+  "skin": "young_caucasian_male2",
+  "eyes": "green",
+  "brows": "eyebrow010",
+  "brow_color": [
+   0.3,
+   0.2,
+   0.11
+  ],
+  "stubble": 0.5,
+  "tan": 0.8,
+  "targets": {
+   "ears/l-ear-wing-incr": 0.9,
+   "ears/r-ear-wing-incr": 0.9,
+   "chin/chin-prominent-incr": 0.5,
+   "nose/nose-point-up": 0.4
+  },
+  "clothes": [
+   {
+    "asset": "toigo_basic_tucked_t-shirt",
+    "tag": "top",
+    "tris": 2400,
+    "recolor": [
+     {
+      "color": [
+       0.86,
+       0.5,
+       0.1
+      ],
+      "detail": 0.9
+     }
+    ]
+   },
+   {
+    "asset": "cortu_cargo_pants",
+    "tag": "trousers",
+    "tris": 2600,
+    "recolor": [
+     {
+      "color": [
+       0.17,
+       0.2,
+       0.26
+      ],
+      "detail": 0.8
+     }
+    ]
+   },
+   {
+    "asset": "shoes01",
+    "tag": "shoes",
+    "size": 512,
+    "tris": 800,
+    "recolor": [
+     {
+      "color": [
+       0.75,
+       0.75,
+       0.73
+      ]
+     }
+    ]
+   }
+  ],
+  "hair": {
+   "asset": "short04",
+   "color": [
+    0.33,
+    0.21,
+    0.11
+   ]
+  },
+  "budget": {
+   "body": 7200,
+   "hair": 2000
+  },
+  "style": {
+   "walk_speed": 1.35,
+   "walk_period": 1.08,
+   "arm_amp": 1.2,
+   "walk_width": 0.1,
+   "stance": 0.13,
+   "mocap_walk": [
+    "35_01",
+    144,
+    278
+   ]
+  },
+  "quality": 84
+ },
+ "jolka": {
+  "role": "Daria P., hurt prezerwatyw bez paragonu (postać zmyślona)",
+  "special": true,
+  "macro": {
+   "gender": 0,
+   "age": 0.71,
+   "muscle": 0.45,
+   "weight": 0.68,
+   "height": 0.45,
+   "proportions": 0.5,
+   "cupsize": 0.5,
+   "firmness": 0.35
+  },
+  "height": 1.63,
+  "skin": "middleage_caucasian_female",
+  "eyes": "green",
+  "brows": "eyebrow004",
+  "brow_color": [
+   0.42,
+   0.3,
+   0.17
+  ],
+  "hair": {
+   "asset": "ponytail01",
+   "color": [
+    0.78,
+    0.6,
+    0.33
+   ]
+  },
+  "clothes": [
+   {
+    "asset": "toigo_shift_dress",
+    "tag": "skirt",
+    "tris": 2000,
+    "rough": 0.42,
+    "spec": 0.5,
+    "recolor": [
+     {
+      "color": [
+       0.8,
+       0.66,
+       0.46
+      ],
+      "detail": 0.5
+     }
+    ]
+   },
+   {
+    "asset": "mindfront_kimono",
+    "tag": "top",
+    "tris": 4200,
+    "size": 1024,
+    "rough": 0.38,
+    "spec": 0.55,
+    "recolor": [
+     {
+      "color": [
+       0.36,
+       0.045,
+       0.1
+      ],
+      "detail": 0.8
+     }
+    ]
+   },
+   {
+    "asset": "cortu_t-bar",
+    "tag": "shoes",
+    "size": 512,
+    "tris": 900,
+    "rough": 0.4,
+    "recolor": [
+     {
+      "color": [
+       0.16,
+       0.03,
+       0.05
+      ]
+     }
+    ]
+   }
+  ],
+  "targets": {
+   "cheek/l-cheek-bones-incr": 0.5,
+   "cheek/r-cheek-bones-incr": 0.5,
+   "nose/nose-point-up": 0.4,
+   "chin/chin-prominent-incr": 0.4
+  },
+  "budget": {
+   "body": 7000,
+   "hair": 3000
+  },
+  "style": {
+   "walk_speed": 1.2,
+   "walk_period": 1.04,
+   "arm_amp": 0.8,
+   "walk_width": 0.06,
+   "mocap_walk": [
+    "91_29",
+    647,
+    799
+   ]
+  },
+  "flush": 0.4,
+  "tan": 0.5,
+  "quality": 84
+ },
+ "bartek": {
+  "role": "Bartek, 32 lata, wspólnik od prezerwatyw (postać zmyślona)",
+  "special": true,
+  "macro": {
+   "gender": 1,
+   "age": 0.56,
+   "muscle": 0.48,
+   "weight": 0.6,
+   "height": 0.5,
+   "proportions": 0.5
+  },
+  "height": 1.76,
+  "skin": "young_caucasian_male2",
+  "eyes": "brown",
+  "brows": "eyebrow008",
+  "brow_color": [
+   0.1,
+   0.07,
+   0.05
+  ],
+  "stubble": 0.9,
+  "tan": 0.6,
+  "targets": {
+   "chin/chin-prominent-incr": 0.3,
+   "nose/nose-point-down": 0.4
+  },
+  "clothes": [
+   {
+    "asset": "male_elegantsuit01",
+    "material": "clothes/male_elegantsuit01/toigo_male_elegant_suit_burgundy/toigo_male_elegant_suit_burgundy.mhmat",
+    "tag": "suit",
+    "size": 1024,
+    "tris": 4200,
+    "rough": 0.5,
+    "spec": 0.4
+   },
+   {
+    "asset": "shoes01",
+    "tag": "shoes",
+    "size": 512,
+    "tris": 800,
+    "recolor": [
+     {
+      "color": [
+       0.1,
+       0.03,
+       0.035
+      ]
+     }
+    ]
+   }
+  ],
+  "hair": {
+   "asset": "short02",
+   "color": [
+    0.08,
+    0.055,
+    0.04
+   ]
+  },
+  "budget": {
+   "body": 7000,
+   "hair": 2200
+  },
+  "style": {
+   "walk_speed": 1.3,
+   "walk_period": 1.08,
+   "arm_amp": 1.0,
+   "walk_width": 0.1,
+   "mocap_walk": [
+    "35_01",
+    144,
+    278
+   ]
+  },
+  "quality": 84
+ }
+}

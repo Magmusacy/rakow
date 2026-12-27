@@ -1,0 +1,1220 @@
+{
+ "notes": {
+  "vertexColor": "COLOR_0: R = AO (mnozyc albedo liniowe: albedo*R), G = podatnosc na wiatr 0..1, B = faza losowa karty/galezi, A = 1. NIE uzywac RGB jako tint.",
+  "leafNormals": "normalne lisci sa wygiete sferycznie od srodka korony; nie odwracac ich dla tylnych scianek (bez faceDirection).",
+  "barkUV": "UV kory w metrach (uv/size); v wzdluz galezi.",
+  "leafUV": "UV atlasow lisci 0..1 (konwencja glTF).",
+  "impostor": "8 klatek 256x384 w jednym rzedzie, orto, bez oswietlenia (albedo z AO^1.6 dla lisci, dopasowane do przyciemnienia samocieniem lod0; bez koloru translucency). Klatka k = widok z kierunku (sin(k*45),0,cos(k*45)) od drzewa do kamery (three.js). Quad frameWidth x frameHeight [m], srodek w (0,centerY,0), pomnozyc przez skale instancji. Normalne w przestrzeni widoku klatki (R w prawo, G w gore, B do kamery)."
+ },
+ "materials": {
+  "bark": {
+   "albedo": "../tex/bark_d.jpg",
+   "normal": "../tex/bark_n.webp",
+   "size": 1.0,
+   "normalEncoding": "rg_xy_b_roughness"
+  },
+  "bark_birch": {
+   "albedo": "bark_birch_d.webp",
+   "normal": "bark_birch_n.webp",
+   "size": 1.0,
+   "normalEncoding": "rg_xy_b_roughness"
+  },
+  "bark_pine": {
+   "albedo": "../tex/bark_pine_d.jpg",
+   "normal": "../tex/bark_pine_n.webp",
+   "size": 1.0,
+   "normalEncoding": "rg_xy_b_roughness"
+  },
+  "bark_pinetop": {
+   "albedo": "bark_pinetop_d.webp",
+   "normal": "bark_pinetop_n.webp",
+   "size": 1.0,
+   "normalEncoding": "rg_xy_b_roughness"
+  },
+  "bark_willow": {
+   "albedo": "../tex/bark_willow_d.jpg",
+   "normal": "../tex/bark_willow_n.webp",
+   "size": 1.0,
+   "normalEncoding": "rg_xy_b_roughness"
+  },
+  "leaf_alder": {
+   "albedo": "alder_d.webp",
+   "normal": "alder_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_apple": {
+   "albedo": "apple_d.webp",
+   "normal": "apple_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_birch": {
+   "albedo": "birch_d.webp",
+   "normal": "birch_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_bluespruce": {
+   "albedo": "bluespruce_d.webp",
+   "normal": "bluespruce_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_box": {
+   "albedo": "box_d.webp",
+   "normal": "box_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_cherry": {
+   "albedo": "cherry_d.webp",
+   "normal": "cherry_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_elder": {
+   "albedo": "elder_d.webp",
+   "normal": "elder_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_forsythia": {
+   "albedo": "forsythia_d.webp",
+   "normal": "forsythia_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_grass": {
+   "albedo": "grass_d.webp",
+   "normal": "grass_n.webp",
+   "alphaTest": 0.35,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_herbs": {
+   "albedo": "herbs_d.webp",
+   "normal": "herbs_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_juniper": {
+   "albedo": "juniper_d.webp",
+   "normal": "juniper_n.webp",
+   "alphaTest": 0.35,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_juniperd": {
+   "albedo": "juniperd_d.webp",
+   "normal": "juniperd_n.webp",
+   "alphaTest": 0.35,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_juniperdin": {
+   "albedo": "juniperdin_d.webp",
+   "normal": "juniperd_n.webp",
+   "alphaTest": 0.35,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_lilac": {
+   "albedo": "lilac_d.webp",
+   "normal": "lilac_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_lime": {
+   "albedo": "lime_d.webp",
+   "normal": "lime_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_maple": {
+   "albedo": "maple_d.webp",
+   "normal": "maple_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_osier": {
+   "albedo": "osier_d.webp",
+   "normal": "osier_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_pine": {
+   "albedo": "pine_d.webp",
+   "normal": "pine_n.webp",
+   "alphaTest": 0.35,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_poplar": {
+   "albedo": "poplar_d.webp",
+   "normal": "poplar_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_robinia": {
+   "albedo": "robinia_d.webp",
+   "normal": "robinia_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_spruce": {
+   "albedo": "spruce_d.webp",
+   "normal": "spruce_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_thuja": {
+   "albedo": "thuja_d.webp",
+   "normal": "thuja_n.webp",
+   "alphaTest": 0.35,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_walnut": {
+   "albedo": "walnut_d.webp",
+   "normal": "walnut_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  },
+  "leaf_willow": {
+   "albedo": "willow_d.webp",
+   "normal": "willow_n.webp",
+   "alphaTest": 0.45,
+   "doubleSided": true,
+   "normalEncoding": "tangent_rgb"
+  }
+ },
+ "species": {
+  "pine": {
+   "file": "pine.glb",
+   "variants": {
+    "a": {
+     "lod0": "pine_a_lod0",
+     "lod1": "pine_a_lod1",
+     "height": 22.04,
+     "crownRadius": 5.72,
+     "maxRadius": 6.655,
+     "trunkRadius": 0.34,
+     "tris": [
+      6898,
+      1240
+     ],
+     "materials": [
+      "bark_pine",
+      "bark_pinetop",
+      "leaf_pine"
+     ],
+     "impostor": {
+      "albedo": "imp_pine_a_d.webp",
+      "normal": "imp_pine_a_n.webp",
+      "frames": 8,
+      "frameWidth": 15.428,
+      "frameHeight": 23.142,
+      "centerY": 11.224
+     }
+    },
+    "b": {
+     "lod0": "pine_b_lod0",
+     "lod1": "pine_b_lod1",
+     "height": 19.01,
+     "crownRadius": 5.25,
+     "maxRadius": 6.375,
+     "trunkRadius": 0.29,
+     "tris": [
+      6778,
+      1240
+     ],
+     "materials": [
+      "bark_pine",
+      "bark_pinetop",
+      "leaf_pine"
+     ],
+     "impostor": {
+      "albedo": "imp_pine_b_d.webp",
+      "normal": "imp_pine_b_n.webp",
+      "frames": 8,
+      "frameWidth": 13.307,
+      "frameHeight": 19.961,
+      "centerY": 9.681
+     }
+    },
+    "young": {
+     "lod0": "pine_young_lod0",
+     "lod1": "pine_young_lod1",
+     "height": 8.45,
+     "crownRadius": 1.93,
+     "maxRadius": 2.445,
+     "trunkRadius": 0.13,
+     "tris": [
+      8490,
+      1230
+     ],
+     "materials": [
+      "bark_pine",
+      "leaf_pine"
+     ],
+     "impostor": {
+      "albedo": "imp_pine_young_d.webp",
+      "normal": "imp_pine_young_n.webp",
+      "frames": 8,
+      "frameWidth": 5.915,
+      "frameHeight": 8.873,
+      "centerY": 4.303
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "birch": {
+   "file": "birch.glb",
+   "variants": {
+    "a": {
+     "lod0": "birch_a_lod0",
+     "lod1": "birch_a_lod1",
+     "height": 18.02,
+     "crownRadius": 4.17,
+     "maxRadius": 5.002,
+     "trunkRadius": 0.19,
+     "tris": [
+      9446,
+      1602
+     ],
+     "materials": [
+      "bark_birch",
+      "leaf_birch"
+     ],
+     "impostor": {
+      "albedo": "imp_birch_a_d.webp",
+      "normal": "imp_birch_a_n.webp",
+      "frames": 8,
+      "frameWidth": 12.614,
+      "frameHeight": 18.921,
+      "centerY": 9.177
+     }
+    },
+    "b": {
+     "lod0": "birch_b_lod0",
+     "lod1": "birch_b_lod1",
+     "height": 15.34,
+     "crownRadius": 4.02,
+     "maxRadius": 5.089,
+     "trunkRadius": 0.15,
+     "tris": [
+      8058,
+      1468
+     ],
+     "materials": [
+      "bark_birch",
+      "leaf_birch"
+     ],
+     "impostor": {
+      "albedo": "imp_birch_b_d.webp",
+      "normal": "imp_birch_b_n.webp",
+      "frames": 8,
+      "frameWidth": 10.738,
+      "frameHeight": 16.107,
+      "centerY": 7.812
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "alder": {
+   "file": "alder.glb",
+   "variants": {
+    "a": {
+     "lod0": "alder_a_lod0",
+     "lod1": "alder_a_lod1",
+     "height": 18.7,
+     "crownRadius": 3.89,
+     "maxRadius": 4.986,
+     "trunkRadius": 0.27,
+     "tris": [
+      9714,
+      1402
+     ],
+     "materials": [
+      "bark",
+      "leaf_alder"
+     ],
+     "impostor": {
+      "albedo": "imp_alder_a_d.webp",
+      "normal": "imp_alder_a_n.webp",
+      "frames": 8,
+      "frameWidth": 13.09,
+      "frameHeight": 19.635,
+      "centerY": 9.523
+     }
+    },
+    "b": {
+     "lod0": "alder_b_lod0",
+     "lod1": "alder_b_lod1",
+     "height": 13.86,
+     "crownRadius": 4.88,
+     "maxRadius": 6.283,
+     "trunkRadius": 0.21,
+     "tris": [
+      9154,
+      1444
+     ],
+     "materials": [
+      "bark",
+      "leaf_alder"
+     ],
+     "impostor": {
+      "albedo": "imp_alder_b_d.webp",
+      "normal": "imp_alder_b_n.webp",
+      "frames": 8,
+      "frameWidth": 12.817,
+      "frameHeight": 19.226,
+      "centerY": 9.325
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "willow": {
+   "file": "willow.glb",
+   "variants": {
+    "a": {
+     "lod0": "willow_a_lod0",
+     "lod1": "willow_a_lod1",
+     "height": 16.19,
+     "crownRadius": 7.28,
+     "maxRadius": 8.321,
+     "trunkRadius": 0.62,
+     "tris": [
+      11122,
+      1744
+     ],
+     "materials": [
+      "bark_willow",
+      "leaf_willow"
+     ],
+     "impostor": {
+      "albedo": "imp_willow_a_d.webp",
+      "normal": "imp_willow_a_n.webp",
+      "frames": 8,
+      "frameWidth": 16.975,
+      "frameHeight": 25.462,
+      "centerY": 12.349
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "osier": {
+   "file": "osier.glb",
+   "variants": {
+    "a": {
+     "lod0": "osier_a_lod0",
+     "lod1": "osier_a_lod1",
+     "height": 5.87,
+     "crownRadius": 2.72,
+     "maxRadius": 3.684,
+     "trunkRadius": 0.0,
+     "tris": [
+      5456,
+      1238
+     ],
+     "materials": [
+      "bark_willow",
+      "leaf_osier"
+     ],
+     "impostor": {
+      "albedo": "imp_osier_a_d.webp",
+      "normal": "imp_osier_a_n.webp",
+      "frames": 8,
+      "frameWidth": 7.515,
+      "frameHeight": 11.273,
+      "centerY": 5.467
+     }
+    },
+    "b": {
+     "lod0": "osier_b_lod0",
+     "lod1": "osier_b_lod1",
+     "height": 3.97,
+     "crownRadius": 2.22,
+     "maxRadius": 2.904,
+     "trunkRadius": 0.0,
+     "tris": [
+      4960,
+      1180
+     ],
+     "materials": [
+      "bark_willow",
+      "leaf_osier"
+     ],
+     "impostor": {
+      "albedo": "imp_osier_b_d.webp",
+      "normal": "imp_osier_b_n.webp",
+      "frames": 8,
+      "frameWidth": 5.924,
+      "frameHeight": 8.886,
+      "centerY": 4.31
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "robinia": {
+   "file": "robinia.glb",
+   "variants": {
+    "a": {
+     "lod0": "robinia_a_lod0",
+     "lod1": "robinia_a_lod1",
+     "height": 15.16,
+     "crownRadius": 7.19,
+     "maxRadius": 8.903,
+     "trunkRadius": 0.3,
+     "tris": [
+      9000,
+      1130
+     ],
+     "materials": [
+      "bark_willow",
+      "leaf_robinia"
+     ],
+     "impostor": {
+      "albedo": "imp_robinia_a_d.webp",
+      "normal": "imp_robinia_a_n.webp",
+      "frames": 8,
+      "frameWidth": 18.162,
+      "frameHeight": 27.243,
+      "centerY": 13.213
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "lime": {
+   "file": "lime.glb",
+   "variants": {
+    "a": {
+     "lod0": "lime_a_lod0",
+     "lod1": "lime_a_lod1",
+     "height": 12.95,
+     "crownRadius": 5.31,
+     "maxRadius": 6.45,
+     "trunkRadius": 0.3,
+     "tris": [
+      10314,
+      1518
+     ],
+     "materials": [
+      "bark",
+      "leaf_lime"
+     ],
+     "impostor": {
+      "albedo": "imp_lime_a_d.webp",
+      "normal": "imp_lime_a_n.webp",
+      "frames": 8,
+      "frameWidth": 13.158,
+      "frameHeight": 19.737,
+      "centerY": 9.572
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "maple": {
+   "file": "maple.glb",
+   "variants": {
+    "a": {
+     "lod0": "maple_a_lod0",
+     "lod1": "maple_a_lod1",
+     "height": 10.57,
+     "crownRadius": 4.39,
+     "maxRadius": 5.226,
+     "trunkRadius": 0.21,
+     "tris": [
+      7922,
+      1214
+     ],
+     "materials": [
+      "bark",
+      "leaf_maple"
+     ],
+     "impostor": {
+      "albedo": "imp_maple_a_d.webp",
+      "normal": "imp_maple_a_n.webp",
+      "frames": 8,
+      "frameWidth": 10.661,
+      "frameHeight": 15.992,
+      "centerY": 7.756
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "poplar": {
+   "file": "poplar.glb",
+   "variants": {
+    "a": {
+     "lod0": "poplar_a_lod0",
+     "lod1": "poplar_a_lod1",
+     "height": 25.83,
+     "crownRadius": 3.65,
+     "maxRadius": 4.896,
+     "trunkRadius": 0.42,
+     "tris": [
+      11058,
+      1590
+     ],
+     "materials": [
+      "bark",
+      "leaf_poplar"
+     ],
+     "impostor": {
+      "albedo": "imp_poplar_a_d.webp",
+      "normal": "imp_poplar_a_n.webp",
+      "frames": 8,
+      "frameWidth": 18.081,
+      "frameHeight": 27.121,
+      "centerY": 13.154
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "apple": {
+   "file": "apple.glb",
+   "variants": {
+    "a": {
+     "lod0": "apple_a_lod0",
+     "lod1": "apple_a_lod1",
+     "height": 4.58,
+     "crownRadius": 3.26,
+     "maxRadius": 4.05,
+     "trunkRadius": 0.17,
+     "tris": [
+      5784,
+      1134
+     ],
+     "materials": [
+      "bark",
+      "leaf_apple"
+     ],
+     "impostor": {
+      "albedo": "imp_apple_a_d.webp",
+      "normal": "imp_apple_a_n.webp",
+      "frames": 8,
+      "frameWidth": 8.262,
+      "frameHeight": 12.393,
+      "centerY": 6.011
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "cherry": {
+   "file": "cherry.glb",
+   "variants": {
+    "a": {
+     "lod0": "cherry_a_lod0",
+     "lod1": "cherry_a_lod1",
+     "height": 6.81,
+     "crownRadius": 3.63,
+     "maxRadius": 4.565,
+     "trunkRadius": 0.18,
+     "tris": [
+      6372,
+      1032
+     ],
+     "materials": [
+      "bark",
+      "leaf_cherry"
+     ],
+     "impostor": {
+      "albedo": "imp_cherry_a_d.webp",
+      "normal": "imp_cherry_a_n.webp",
+      "frames": 8,
+      "frameWidth": 9.313,
+      "frameHeight": 13.969,
+      "centerY": 6.775
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "walnut": {
+   "file": "walnut.glb",
+   "variants": {
+    "a": {
+     "lod0": "walnut_a_lod0",
+     "lod1": "walnut_a_lod1",
+     "height": 9.62,
+     "crownRadius": 6.79,
+     "maxRadius": 8.399,
+     "trunkRadius": 0.34,
+     "tris": [
+      7148,
+      1098
+     ],
+     "materials": [
+      "bark",
+      "leaf_walnut"
+     ],
+     "impostor": {
+      "albedo": "imp_walnut_a_d.webp",
+      "normal": "imp_walnut_a_n.webp",
+      "frames": 8,
+      "frameWidth": 17.134,
+      "frameHeight": 25.701,
+      "centerY": 12.465
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "spruce": {
+   "file": "spruce.glb",
+   "variants": {
+    "a": {
+     "lod0": "spruce_a_lod0",
+     "lod1": "spruce_a_lod1",
+     "height": 15.15,
+     "crownRadius": 3.81,
+     "maxRadius": 4.711,
+     "trunkRadius": 0.24,
+     "tris": [
+      4338,
+      796
+     ],
+     "materials": [
+      "bark_pine",
+      "leaf_spruce"
+     ],
+     "impostor": {
+      "albedo": "imp_spruce_a_d.webp",
+      "normal": "imp_spruce_a_n.webp",
+      "frames": 8,
+      "frameWidth": 10.605,
+      "frameHeight": 15.908,
+      "centerY": 7.715
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "bluespruce": {
+   "file": "bluespruce.glb",
+   "variants": {
+    "a": {
+     "lod0": "bluespruce_a_lod0",
+     "lod1": "bluespruce_a_lod1",
+     "height": 9.6,
+     "crownRadius": 2.74,
+     "maxRadius": 3.409,
+     "trunkRadius": 0.17,
+     "tris": [
+      3924,
+      722
+     ],
+     "materials": [
+      "bark_pine",
+      "leaf_bluespruce"
+     ],
+     "impostor": {
+      "albedo": "imp_bluespruce_a_d.webp",
+      "normal": "imp_bluespruce_a_n.webp",
+      "frames": 8,
+      "frameWidth": 6.954,
+      "frameHeight": 10.432,
+      "centerY": 5.059
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "thuja": {
+   "file": "thuja.glb",
+   "variants": {
+    "a": {
+     "lod0": "thuja_a_lod0",
+     "lod1": "thuja_a_lod1",
+     "height": 4.64,
+     "crownRadius": 0.82,
+     "maxRadius": 0.927,
+     "trunkRadius": 0.0,
+     "tris": [
+      4164,
+      768
+     ],
+     "materials": [
+      "bark",
+      "leaf_thuja"
+     ],
+     "impostor": {
+      "albedo": "imp_thuja_a_d.webp",
+      "normal": "imp_thuja_a_n.webp",
+      "frames": 8,
+      "frameWidth": 3.248,
+      "frameHeight": 4.872,
+      "centerY": 2.363
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "juniper": {
+   "file": "juniper.glb",
+   "variants": {
+    "a": {
+     "lod0": "juniper_a_lod0",
+     "lod1": "juniper_a_lod1",
+     "height": 6.34,
+     "crownRadius": 2.01,
+     "maxRadius": 2.591,
+     "trunkRadius": 0.0,
+     "tris": [
+      6320,
+      1440
+     ],
+     "materials": [
+      "bark",
+      "leaf_juniper"
+     ],
+     "impostor": {
+      "albedo": "imp_juniper_a_d.webp",
+      "normal": "imp_juniper_a_n.webp",
+      "frames": 8,
+      "frameWidth": 5.286,
+      "frameHeight": 7.928,
+      "centerY": 3.845
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "junipergate": {
+   "file": "junipergate.glb",
+   "variants": {
+    "a": {
+     "lod0": "junipergate_a_lod0",
+     "lod1": "junipergate_a_lod1",
+     "height": 6.13,
+     "crownRadius": 2.3,
+     "maxRadius": 2.878,
+     "trunkRadius": 0.45,
+     "tris": [
+      13154,
+      1838
+     ],
+     "materials": [
+      "bark",
+      "leaf_juniperd",
+      "leaf_juniperdin"
+     ],
+     "impostor": {
+      "albedo": "imp_junipergate_a_d.webp",
+      "normal": "imp_junipergate_a_n.webp",
+      "frames": 8,
+      "frameWidth": 5.871,
+      "frameHeight": 8.807,
+      "centerY": 4.271
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "lilac": {
+   "file": "lilac.glb",
+   "variants": {
+    "a": {
+     "lod0": "lilac_a_lod0",
+     "lod1": "lilac_a_lod1",
+     "height": 4.15,
+     "crownRadius": 1.95,
+     "maxRadius": 2.399,
+     "trunkRadius": 0.0,
+     "tris": [
+      3032,
+      766
+     ],
+     "materials": [
+      "bark",
+      "leaf_lilac"
+     ],
+     "impostor": {
+      "albedo": "imp_lilac_a_d.webp",
+      "normal": "imp_lilac_a_n.webp",
+      "frames": 8,
+      "frameWidth": 4.894,
+      "frameHeight": 7.341,
+      "centerY": 3.56
+     }
+    },
+    "b": {
+     "lod0": "lilac_b_lod0",
+     "lod1": "lilac_b_lod1",
+     "height": 3.67,
+     "crownRadius": 2.11,
+     "maxRadius": 2.538,
+     "trunkRadius": 0.0,
+     "tris": [
+      2772,
+      666
+     ],
+     "materials": [
+      "bark",
+      "leaf_elder"
+     ],
+     "impostor": {
+      "albedo": "imp_lilac_b_d.webp",
+      "normal": "imp_lilac_b_n.webp",
+      "frames": 8,
+      "frameWidth": 5.178,
+      "frameHeight": 7.766,
+      "centerY": 3.767
+     }
+    }
+   },
+   "kind": "tree"
+  },
+  "hedge": {
+   "file": "hedge.glb",
+   "variants": {
+    "a": {
+     "lod0": "hedge_a_lod0",
+     "lod1": "hedge_a_lod1",
+     "height": 2.14,
+     "crownRadius": 1.25,
+     "maxRadius": 1.43,
+     "trunkRadius": 0.0,
+     "tris": [
+      1412,
+      232
+     ],
+     "materials": [
+      "leaf_thuja"
+     ]
+    }
+   },
+   "kind": "shrub"
+  },
+  "forsythia": {
+   "file": "forsythia.glb",
+   "variants": {
+    "a": {
+     "lod0": "forsythia_a_lod0",
+     "lod1": "forsythia_a_lod1",
+     "height": 2.3,
+     "crownRadius": 1.44,
+     "maxRadius": 1.938,
+     "trunkRadius": 0.0,
+     "tris": [
+      2640,
+      586
+     ],
+     "materials": [
+      "bark",
+      "leaf_forsythia"
+     ],
+     "impostor": {
+      "albedo": "imp_forsythia_a_d.webp",
+      "normal": "imp_forsythia_a_n.webp",
+      "frames": 8,
+      "frameWidth": 3.954,
+      "frameHeight": 5.93,
+      "centerY": 2.876
+     }
+    }
+   },
+   "kind": "shrub"
+  },
+  "boxball": {
+   "file": "boxball.glb",
+   "variants": {
+    "a": {
+     "lod0": "boxball_a_lod0",
+     "lod1": "boxball_a_lod1",
+     "height": 1.0,
+     "crownRadius": 0.55,
+     "maxRadius": 0.59,
+     "trunkRadius": 0.0,
+     "tris": [
+      300,
+      92
+     ],
+     "materials": [
+      "leaf_box"
+     ]
+    }
+   },
+   "kind": "shrub"
+  },
+  "grass": {
+   "file": "grass.glb",
+   "variants": {
+    "lush": {
+     "lod0": "grass_lush_lod0",
+     "lod1": "grass_lush_lod1",
+     "height": 0.49,
+     "crownRadius": 0.52,
+     "maxRadius": 0.558,
+     "trunkRadius": 0.0,
+     "tris": [
+      72,
+      8
+     ],
+     "materials": [
+      "leaf_grass"
+     ]
+    },
+    "lush_tall": {
+     "lod0": "grass_lush_tall_lod0",
+     "lod1": "grass_lush_tall_lod1",
+     "height": 0.71,
+     "crownRadius": 0.81,
+     "maxRadius": 0.953,
+     "trunkRadius": 0.0,
+     "tris": [
+      66,
+      6
+     ],
+     "materials": [
+      "leaf_grass"
+     ]
+    },
+    "dry": {
+     "lod0": "grass_dry_lod0",
+     "lod1": "grass_dry_lod1",
+     "height": 0.18,
+     "crownRadius": 0.59,
+     "maxRadius": 0.625,
+     "trunkRadius": 0.0,
+     "tris": [
+      48,
+      8
+     ],
+     "materials": [
+      "leaf_grass"
+     ]
+    },
+    "meadow": {
+     "lod0": "grass_meadow_lod0",
+     "lod1": "grass_meadow_lod1",
+     "height": 0.97,
+     "crownRadius": 0.83,
+     "maxRadius": 0.891,
+     "trunkRadius": 0.0,
+     "tris": [
+      60,
+      6
+     ],
+     "materials": [
+      "leaf_grass"
+     ]
+    }
+   },
+   "kind": "ground"
+  },
+  "reed": {
+   "file": "reed.glb",
+   "variants": {
+    "a": {
+     "lod0": "reed_a_lod0",
+     "lod1": "reed_a_lod1",
+     "height": 2.2,
+     "crownRadius": 1.35,
+     "maxRadius": 1.656,
+     "trunkRadius": 0.0,
+     "tris": [
+      78,
+      8
+     ],
+     "materials": [
+      "leaf_grass"
+     ]
+    }
+   },
+   "kind": "ground"
+  },
+  "herbs": {
+   "file": "herbs.glb",
+   "variants": {
+    "nettle": {
+     "lod0": "herbs_nettle_lod0",
+     "lod1": "herbs_nettle_lod1",
+     "height": 1.07,
+     "crownRadius": 0.95,
+     "maxRadius": 1.041,
+     "trunkRadius": 0.0,
+     "tris": [
+      66,
+      8
+     ],
+     "materials": [
+      "leaf_herbs"
+     ]
+    },
+    "dock": {
+     "lod0": "herbs_dock_lod0",
+     "lod1": "herbs_dock_lod1",
+     "height": 0.43,
+     "crownRadius": 0.54,
+     "maxRadius": 0.6,
+     "trunkRadius": 0.0,
+     "tris": [
+      66,
+      10
+     ],
+     "materials": [
+      "leaf_herbs"
+     ]
+    },
+    "fern": {
+     "lod0": "herbs_fern_lod0",
+     "lod1": "herbs_fern_lod1",
+     "height": 0.61,
+     "crownRadius": 0.81,
+     "maxRadius": 0.838,
+     "trunkRadius": 0.0,
+     "tris": [
+      80,
+      20
+     ],
+     "materials": [
+      "leaf_herbs"
+     ]
+    },
+    "ivy": {
+     "lod0": "herbs_ivy_lod0",
+     "lod1": "herbs_ivy_lod1",
+     "height": 0.17,
+     "crownRadius": 0.86,
+     "maxRadius": 0.879,
+     "trunkRadius": 0.0,
+     "tris": [
+      22,
+      8
+     ],
+     "materials": [
+      "leaf_herbs"
+     ]
+    },
+    "ivywall": {
+     "lod0": "herbs_ivywall_lod0",
+     "lod1": "herbs_ivywall_lod1",
+     "height": 1.65,
+     "crownRadius": 0.93,
+     "maxRadius": 0.974,
+     "trunkRadius": 0.0,
+     "tris": [
+      48,
+      16
+     ],
+     "materials": [
+      "leaf_herbs"
+     ]
+    },
+    "dandelion": {
+     "lod0": "herbs_dandelion_lod0",
+     "lod1": "herbs_dandelion_lod1",
+     "height": 0.18,
+     "crownRadius": 0.37,
+     "maxRadius": 0.471,
+     "trunkRadius": 0.0,
+     "tris": [
+      48,
+      8
+     ],
+     "materials": [
+      "leaf_grass",
+      "leaf_herbs"
+     ]
+    },
+    "daisy": {
+     "lod0": "herbs_daisy_lod0",
+     "lod1": "herbs_daisy_lod1",
+     "height": 0.36,
+     "crownRadius": 0.38,
+     "maxRadius": 0.383,
+     "trunkRadius": 0.0,
+     "tris": [
+      76,
+      14
+     ],
+     "materials": [
+      "leaf_grass",
+      "leaf_herbs"
+     ]
+    },
+    "poppy": {
+     "lod0": "herbs_poppy_lod0",
+     "lod1": "herbs_poppy_lod1",
+     "height": 0.67,
+     "crownRadius": 0.41,
+     "maxRadius": 0.429,
+     "trunkRadius": 0.0,
+     "tris": [
+      48,
+      10
+     ],
+     "materials": [
+      "leaf_grass",
+      "leaf_herbs"
+     ]
+    }
+   },
+   "kind": "ground"
+  },
+  "forest": {
+   "file": "forest.glb",
+   "kind": "tree",
+   "variants": {
+    "mix": {
+     "height": 24.0,
+     "crownRadius": 24.0,
+     "trunkRadius": 0,
+     "materials": [],
+     "impostor": {
+      "albedo": "imp_forest_mix_d.webp",
+      "normal": "imp_forest_mix_n.webp",
+      "frames": 4,
+      "frameWidth": 48.0,
+      "frameHeight": 24.0,
+      "centerY": 12.0
+     }
+    },
+    "pine": {
+     "height": 24.0,
+     "crownRadius": 24.0,
+     "trunkRadius": 0,
+     "materials": [],
+     "impostor": {
+      "albedo": "imp_forest_pine_d.webp",
+      "normal": "imp_forest_pine_n.webp",
+      "frames": 4,
+      "frameWidth": 48.0,
+      "frameHeight": 24.0,
+      "centerY": 12.0
+     }
+    }
+   }
+  }
+ }
+}

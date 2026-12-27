@@ -1,0 +1,1073 @@
+{
+ "fps": 30,
+ "forward": "+Z",
+ "units": "m",
+ "notes": "Clips are in place. speed = m/s at playback rate 1 (scale timeScale by actualSpeed/speed). contacts = foot strike times in seconds (left first). lod0/lod1 = node names in the same file; show only one of them.",
+ "characters": {
+  "player": {
+   "file": "player.glb",
+   "height": 1.82,
+   "lod0": "player",
+   "lod1": "player_lod1",
+   "triangles": 31354,
+   "trianglesLod1": 2999,
+   "bytes": 2239832,
+   "eyeHeight": 1.705,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.0667,
+     "loop": true,
+     "speed": 1.4,
+     "contacts": [
+      0.0,
+      0.533
+     ],
+     "duty": 0.56
+    },
+    "walk_back": {
+     "duration": 1.0667,
+     "loop": true,
+     "speed": 1.1,
+     "contacts": [
+      0.0,
+      0.533
+     ]
+    },
+    "run": {
+     "duration": 0.7333,
+     "loop": true,
+     "speed": 3.5,
+     "contacts": [
+      0.0,
+      0.367
+     ],
+     "duty": 0.32
+    },
+    "sprint": {
+     "duration": 0.6,
+     "loop": true,
+     "speed": 6.0,
+     "contacts": [
+      0.0,
+      0.3
+     ],
+     "duty": 0.25
+    },
+    "strafe_l": {
+     "duration": 0.6,
+     "loop": true,
+     "speed": 1.7,
+     "contacts": [
+      0.0,
+      0.3
+     ],
+     "direction": "left"
+    },
+    "strafe_r": {
+     "duration": 0.6,
+     "loop": true,
+     "speed": 1.7,
+     "contacts": [
+      0.0,
+      0.3
+     ],
+     "direction": "right"
+    },
+    "jump_start": {
+     "duration": 0.3333,
+     "loop": false,
+     "speed": 0,
+     "takeoff": 0.3
+    },
+    "fall": {
+     "duration": 1.2,
+     "loop": true,
+     "speed": 0
+    },
+    "land": {
+     "duration": 0.6,
+     "loop": false,
+     "speed": 0,
+     "contacts": [
+      0.07
+     ]
+    },
+    "turn_l": {
+     "duration": 0.8,
+     "loop": true,
+     "speed": 0,
+     "turnRate": 1.9,
+     "contacts": [
+      0.0,
+      0.4
+     ]
+    },
+    "turn_r": {
+     "duration": 0.8,
+     "loop": true,
+     "speed": 0,
+     "turnRate": 1.9,
+     "contacts": [
+      0.0,
+      0.4
+     ]
+    },
+    "drive_idle": {
+     "duration": 4.0,
+     "loop": true,
+     "speed": 0,
+     "hipHeight": 0.5
+    },
+    "drive_left": {
+     "duration": 4.0,
+     "loop": true,
+     "speed": 0,
+     "wheelAngleDeg": 65
+    },
+    "drive_right": {
+     "duration": 4.0,
+     "loop": true,
+     "speed": 0,
+     "wheelAngleDeg": -65
+    },
+    "enter_car": {
+     "duration": 2.2,
+     "loop": false,
+     "speed": 0,
+     "startOffset": [
+      0.78,
+      0,
+      -0.1
+     ]
+    },
+    "exit_car": {
+     "duration": 2.2,
+     "loop": false,
+     "speed": 0,
+     "endOffset": [
+      0.78,
+      0,
+      -0.1
+     ]
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    }
+   },
+   "steeringWheel": {
+    "note": "hand targets of drive_* clips, three.js character space (x left, y up, z forward)",
+    "center": [
+     0,
+     0.84,
+     0.4
+    ],
+    "radius": 0.19,
+    "tiltDeg": 24.0,
+    "hipHeight": 0.5
+   }
+  },
+  "ped_babcia": {
+   "file": "ped_babcia.glb",
+   "height": 1.57,
+   "lod0": "ped_babcia",
+   "lod1": "ped_babcia_lod1",
+   "triangles": 13217,
+   "trianglesLod1": 3000,
+   "bytes": 1015920,
+   "eyeHeight": 1.455,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.2333,
+     "loop": true,
+     "speed": 0.85,
+     "contacts": [
+      0.0,
+      0.617
+     ],
+     "duty": 0.65
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "elderly woman with headscarf and shopping bag",
+   "bag": true
+  },
+  "ped_dziadek": {
+   "file": "ped_dziadek.glb",
+   "height": 1.7,
+   "lod0": "ped_dziadek",
+   "lod1": "ped_dziadek_lod1",
+   "triangles": 13589,
+   "trianglesLod1": 3000,
+   "bytes": 1244872,
+   "eyeHeight": 1.585,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.2,
+     "loop": true,
+     "speed": 0.9,
+     "contacts": [
+      0.0,
+      0.6
+     ],
+     "duty": 0.64
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "elderly man with flat cap"
+  },
+  "ped_kobieta": {
+   "file": "ped_kobieta.glb",
+   "height": 1.66,
+   "lod0": "ped_kobieta",
+   "lod1": "ped_kobieta_lod1",
+   "triangles": 13890,
+   "trianglesLod1": 3000,
+   "bytes": 1123660,
+   "eyeHeight": 1.545,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.0333,
+     "loop": true,
+     "speed": 1.2,
+     "contacts": [
+      0.0,
+      0.517
+     ],
+     "duty": 0.605
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "middle-aged woman in summer dress"
+  },
+  "ped_robotnik": {
+   "file": "ped_robotnik.glb",
+   "height": 1.77,
+   "lod0": "ped_robotnik",
+   "lod1": "ped_robotnik_lod1",
+   "triangles": 13041,
+   "trianglesLod1": 2999,
+   "bytes": 939196,
+   "eyeHeight": 1.655,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.1,
+     "loop": true,
+     "speed": 1.3,
+     "contacts": [
+      0.0,
+      0.55
+     ],
+     "duty": 0.56
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "middle-aged man in work clothes"
+  },
+  "ped_nastolatek": {
+   "file": "ped_nastolatek.glb",
+   "height": 1.68,
+   "lod0": "ped_nastolatek",
+   "lod1": "ped_nastolatek_lod1",
+   "triangles": 12640,
+   "trianglesLod1": 2999,
+   "bytes": 940884,
+   "eyeHeight": 1.565,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.0,
+     "loop": true,
+     "speed": 1.3,
+     "contacts": [
+      0.0,
+      0.5
+     ],
+     "duty": 0.57
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "teenager"
+  },
+  "ped_dziewczyna": {
+   "file": "ped_dziewczyna.glb",
+   "height": 1.69,
+   "lod0": "ped_dziewczyna",
+   "lod1": "ped_dziewczyna_lod1",
+   "triangles": 13392,
+   "trianglesLod1": 3000,
+   "bytes": 1021876,
+   "eyeHeight": 1.575,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.0,
+     "loop": true,
+     "speed": 1.3,
+     "contacts": [
+      0.0,
+      0.5
+     ],
+     "duty": 0.56
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "young woman in t-shirt and shorts"
+  },
+  "ped_mama": {
+   "file": "ped_mama.glb",
+   "height": 1.64,
+   "lod0": "ped_mama",
+   "lod1": "ped_mama_lod1",
+   "triangles": 13291,
+   "trianglesLod1": 3000,
+   "bytes": 929568,
+   "eyeHeight": 1.525,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.0667,
+     "loop": true,
+     "speed": 1.15,
+     "contacts": [
+      0.0,
+      0.533
+     ],
+     "duty": 0.595
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "woman in t-shirt and jeans"
+  },
+  "ped_chlopak": {
+   "file": "ped_chlopak.glb",
+   "height": 1.83,
+   "lod0": "ped_chlopak",
+   "lod1": "ped_chlopak_lod1",
+   "triangles": 13442,
+   "trianglesLod1": 2998,
+   "bytes": 960776,
+   "eyeHeight": 1.715,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.0667,
+     "loop": true,
+     "speed": 1.35,
+     "contacts": [
+      0.0,
+      0.533
+     ],
+     "duty": 0.56
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "young man in polo shirt and shorts"
+  },
+  "ped_pan": {
+   "file": "ped_pan.glb",
+   "height": 1.74,
+   "lod0": "ped_pan",
+   "lod1": "ped_pan_lod1",
+   "triangles": 14889,
+   "trianglesLod1": 2998,
+   "bytes": 1066304,
+   "eyeHeight": 1.625,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.1667,
+     "loop": true,
+     "speed": 1.0,
+     "contacts": [
+      0.0,
+      0.583
+     ],
+     "duty": 0.63
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "heavier man around sixty in a polo shirt"
+  },
+  "ped_elegant": {
+   "file": "ped_elegant.glb",
+   "height": 1.8,
+   "lod0": "ped_elegant",
+   "lod1": "ped_elegant_lod1",
+   "triangles": 13690,
+   "trianglesLod1": 2999,
+   "bytes": 902764,
+   "eyeHeight": 1.685,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.0667,
+     "loop": true,
+     "speed": 1.25,
+     "contacts": [
+      0.0,
+      0.533
+     ],
+     "duty": 0.56
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "man in a white shirt on the way to church"
+  },
+  "ped_pani": {
+   "file": "ped_pani.glb",
+   "height": 1.62,
+   "lod0": "ped_pani",
+   "lod1": "ped_pani_lod1",
+   "triangles": 13375,
+   "trianglesLod1": 3000,
+   "bytes": 1224476,
+   "eyeHeight": 1.505,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.1333,
+     "loop": true,
+     "speed": 1.0,
+     "contacts": [
+      0.0,
+      0.567
+     ],
+     "duty": 0.595
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "older woman in a summer dress with a bag",
+   "bag": true
+  },
+  "ped_uczennica": {
+   "file": "ped_uczennica.glb",
+   "height": 1.65,
+   "lod0": "ped_uczennica",
+   "lod1": "ped_uczennica_lod1",
+   "triangles": 14388,
+   "trianglesLod1": 2999,
+   "bytes": 1052636,
+   "eyeHeight": 1.535,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 0.9667,
+     "loop": true,
+     "speed": 1.25,
+     "contacts": [
+      0.0,
+      0.483
+     ],
+     "duty": 0.58
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "teenage girl in a top and skirt"
+  },
+  "wojt": {
+   "file": "wojt.glb",
+   "height": 1.77,
+   "lod0": "wojt",
+   "lod1": "wojt_lod1",
+   "triangles": 15290,
+   "trianglesLod1": 3000,
+   "bytes": 952548,
+   "eyeHeight": 1.655,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.1333,
+     "loop": true,
+     "speed": 1.15,
+     "contacts": [
+      0.0,
+      0.567
+     ],
+     "duty": 0.56
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "W\u00f3jt gminy Rak\u00f3w",
+   "special": true
+  },
+  "kasjerka": {
+   "file": "kasjerka.glb",
+   "height": 1.66,
+   "lod0": "kasjerka",
+   "lod1": "kasjerka_lod1",
+   "triangles": 14690,
+   "trianglesLod1": 2999,
+   "bytes": 1014892,
+   "eyeHeight": 1.545,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.0667,
+     "loop": true,
+     "speed": 1.1,
+     "contacts": [
+      0.0,
+      0.533
+     ],
+     "duty": 0.595
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "kasjerka w Dino",
+   "special": true
+  },
+  "zdzisiek": {
+   "file": "zdzisiek.glb",
+   "height": 1.79,
+   "lod0": "zdzisiek",
+   "lod1": "zdzisiek_lod1",
+   "triangles": 15590,
+   "trianglesLod1": 2998,
+   "bytes": 1133300,
+   "eyeHeight": 1.675,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.1667,
+     "loop": true,
+     "speed": 1.0,
+     "contacts": [
+      0.0,
+      0.583
+     ],
+     "duty": 0.63
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "Pan Zdzisiek, mistrz kark\u00f3wki",
+   "special": true
+  },
+  "mietek": {
+   "file": "mietek.glb",
+   "height": 1.76,
+   "lod0": "mietek",
+   "lod1": "mietek_lod1",
+   "triangles": 19569,
+   "trianglesLod1": 3000,
+   "bytes": 1363380,
+   "eyeHeight": 1.645,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.2,
+     "loop": true,
+     "speed": 0.9,
+     "contacts": [
+      0.0,
+      0.6
+     ],
+     "duty": 0.64
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "Pan Mietek, w\u0119dkarz",
+   "special": true
+  },
+  "halinka": {
+   "file": "halinka.glb",
+   "height": 1.62,
+   "lod0": "halinka",
+   "lod1": "halinka_lod1",
+   "triangles": 13090,
+   "trianglesLod1": 2999,
+   "bytes": 1114340,
+   "eyeHeight": 1.505,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.1333,
+     "loop": true,
+     "speed": 1.0,
+     "contacts": [
+      0.0,
+      0.567
+     ],
+     "duty": 0.595
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "Pani Halinka, wie wszystko o wszystkich",
+   "special": true
+  },
+  "seba": {
+   "file": "seba.glb",
+   "height": 1.81,
+   "lod0": "seba",
+   "lod1": "seba_lod1",
+   "triangles": 12333,
+   "trianglesLod1": 2999,
+   "bytes": 1026400,
+   "eyeHeight": 1.695,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.0667,
+     "loop": true,
+     "speed": 1.35,
+     "contacts": [
+      0.0,
+      0.533
+     ],
+     "duty": 0.56
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "Seba, z\u0142ota r\u0105czka",
+   "special": true
+  },
+  "jolka": {
+   "file": "jolka.glb",
+   "height": 1.63,
+   "lod0": "jolka",
+   "lod1": "jolka_lod1",
+   "triangles": 17392,
+   "trianglesLod1": 3000,
+   "bytes": 1147684,
+   "eyeHeight": 1.515,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.0333,
+     "loop": true,
+     "speed": 1.2,
+     "contacts": [
+      0.0,
+      0.517
+     ],
+     "duty": 0.61
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "Daria P., hurt prezerwatyw bez paragonu (posta\u0107 zmy\u015blona)",
+   "special": true
+  },
+  "bartek": {
+   "file": "bartek.glb",
+   "height": 1.76,
+   "lod0": "bartek",
+   "lod1": "bartek_lod1",
+   "triangles": 14690,
+   "trianglesLod1": 2999,
+   "bytes": 911072,
+   "eyeHeight": 1.645,
+   "clips": {
+    "idle": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0
+    },
+    "walk": {
+     "duration": 1.0667,
+     "loop": true,
+     "speed": 1.3,
+     "contacts": [
+      0.0,
+      0.533
+     ],
+     "duty": 0.56
+    },
+    "talk": {
+     "duration": 6.0,
+     "loop": true,
+     "speed": 0
+    },
+    "sit_bench": {
+     "duration": 8.0,
+     "loop": true,
+     "speed": 0,
+     "seatHeight": 0.45
+    },
+    "wave": {
+     "duration": 2.8,
+     "loop": false,
+     "speed": 0
+    }
+   },
+   "role": "Bartek, 32 lata, wsp\u00f3lnik od prezerwatyw (posta\u0107 zmy\u015blona)",
+   "special": true
+  }
+ }
+}
